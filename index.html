@@ -8,7 +8,9 @@
 <meta name="theme-color" content="#a61b1b">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" crossorigin="">
 <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script defer src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" crossorigin=""></script>
 <style>
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -50,19 +52,22 @@ button:focus-visible,a:focus-visible{outline:3px solid #0b57d0;outline-offset:2p
 .leaflet-popup-content h3{margin:0 24px 2px 0;font-size:16px;line-height:1.3}
 .leaflet-popup-scrolled{border:0;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
 .leaflet-container a.leaflet-popup-close-button{width:40px;height:40px;font-size:24px;line-height:40px;color:#333}
-.mk{outline:none}
-.pin{position:absolute;left:-14px;top:-14px;width:28px;height:28px;border-radius:50%;background:var(--c);color:#fff;border:2px solid #fff;box-shadow:0 1px 4px #0009;font:700 12px/24px sans-serif;text-align:center}
-.pin.multi{left:-22px;width:44px;border-radius:14px}
-.mid .pin{left:-10px;top:-10px;width:20px;height:20px;border-width:1px;font-size:10px;line-height:18px}
-.mid .pin.multi{left:-17px;width:34px}
-.far .pin,.far .pin.multi{left:-7px;top:-7px;width:14px;height:14px;border-width:1.5px;border-radius:50%;font-size:0}
+.mk{outline:none;border-radius:50%}
+.mk.rect{border-radius:7px}
+.pin,.clu,.hot{display:block;width:100%;height:100%;text-align:center;-webkit-user-select:none;user-select:none}
+.pin{border-radius:50%;background:var(--c);color:#fff;border:2px solid #fff;box-shadow:0 1px 4px #0009;font:700 16px/38px sans-serif}
+.clu{border-radius:50%;background:var(--c);color:#fff;border:3px double #fff;box-shadow:0 0 0 2px var(--c),0 2px 6px #000a;padding-top:6px;font:700 17px/18px sans-serif}
+.clu small{display:block;font:600 10px/11px sans-serif}
 .also p{margin:4px 0;font-size:12px;font-weight:700;color:#55504a}
 .also button{display:block;width:100%;min-height:44px;margin:0 0 6px;padding:6px 10px;border:2px solid #0b57d0;border-radius:8px;background:#fff;color:#0b57d0;font-family:inherit;font-size:14px;font-weight:600;line-height:1.3;text-align:left;cursor:pointer}
-.mk:focus-visible .pin,.mk:focus-visible .hot{outline:3px solid #0b57d0}
-.hot{position:absolute;left:-28px;top:-15px;width:56px;height:30px;border-radius:5px;background:#111;color:#ffd84d;border:2px solid #ffd84d;box-shadow:0 1px 5px #000a;font:700 12px/26px sans-serif;text-align:center}
-.hot .short,.far .hot .full{display:none}
-.far .hot .short{display:inline}
-.far .hot{left:-11px;top:-11px;width:22px;height:22px;font-size:13px;line-height:18px}
+.mk:focus-visible .pin,.mk:focus-visible .clu,.mk:focus-visible .hot{outline:3px solid #0b57d0}
+.hot{position:relative;border-radius:7px;background:#111;color:#ffd84d;border:2px solid #ffd84d;box-shadow:0 1px 5px #000a;font:700 14px/36px sans-serif;white-space:nowrap}
+.hot::after{content:"";position:absolute;left:50%;top:100%;margin-left:-7px;border:7px solid transparent;border-top-color:#111;border-bottom:0}
+.me{display:block;width:100%;height:100%;border-radius:50%;background:#1a73e8;border:3px solid #fff;box-shadow:0 0 0 1px #1a73e8,0 1px 5px #000a}
+.leaflet-control.locate{display:flex;align-items:center;justify-content:center;width:48px;height:48px;padding:0;border:2px solid #0b57d0;border-radius:50%;background:#fff;color:#0b57d0;box-shadow:0 1px 5px #0007;cursor:pointer;touch-action:manipulation}
+.locate[aria-busy=true]{background:#d5e3fc}
+.mapmsg{position:absolute;left:10px;right:70px;bottom:32px;z-index:1000;width:fit-content;padding:8px 12px;border-radius:8px;background:#1d1b19;color:#fff;font:14px/1.35 -apple-system,BlinkMacSystemFont,"Hiragino Sans",sans-serif;pointer-events:none}
+.mapmsg:empty{display:none}
 </style>
 </head>
 <body>
@@ -73,7 +78,7 @@ button:focus-visible,a:focus-visible{outline:3px solid #0b57d0;outline-offset:2p
 <div id="map" role="region" aria-label="Map of shops"></div>
 <main>
 <ul class="legend" id="legend" aria-label="Map legend"></ul>
-<p class="note">Zoom in to see pin numbers, which match the list. Shops at the same spot share a pin; tap it to switch between them.</p>
+<p class="note">Pin numbers match the list. Circles marked “shops” are groups: tap one to spread out its pins, then tap a pin for details. Tap the map to close the group.</p>
 <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
 <p id="count" role="status"></p>
 <p class="note">All times are JST. If a day or hours are not listed, check in store. “—” means no information. Distances are approximate, straight-line from the hotel.</p>
@@ -150,7 +155,7 @@ $("list").innerHTML=SHOPS.map(function(s,i){
   return '<li class="card" style="'+color(s)+'"><h2><button type="button" data-i="'+i+'"><span class="num">'+s.id+'</span><span>'+esc(s.title)+'</span></button></h2>'+info(s)+
     '<div class="foot"><span class="hint">Tap card to show on map</span>'+link(s)+'</div></li>';
 }).join("");
-var cards=$("list").children,map=null,hotelMarker,current=-1;
+var cards=$("list").children,map=null,group,current=-1;
 
 function shown(s){return current<0||s.cat===current}
 function count(){$("count").textContent="Showing "+SHOPS.filter(shown).length+" of "+SHOPS.length+" shops"}
@@ -162,43 +167,96 @@ function also(s){
   var o=sameSpot(s).filter(function(x){return x!==s});
   return o.length?'<div class="also"><p>Also at this spot:</p>'+o.map(function(x){return '<button type="button" data-shop="'+x.id+'">'+x.id+'. '+esc(x.title)+'</button>'}).join("")+'</div>':"";
 }
-// Pins stay at their true coordinates; only their size changes with zoom.
-function sizePins(){
-  var z=map.getZoom(),c=$("map").classList;
-  c.toggle("far",z<15);
-  c.toggle("mid",z>=15&&z<16);
+function icon(html,w,h,ay,py,cls){return L.divIcon({className:"mk "+(cls||""),iconSize:[w,h],iconAnchor:[w/2,ay],popupAnchor:[0,py],html:html})}
+function clusterIcon(c){
+  var ms=c.getAllChildMarkers(),cat=ms[0].shop.cat,same=ms.every(function(m){return m.shop.cat===cat});
+  return icon('<span class="clu" style="--c:'+(same?CATS[cat][1]:"#3a3632")+'">'+ms.length+'<small>shops</small></span>',48,48,24,0);
 }
-function labelPins(){
-  SHOPS.filter(shown).forEach(function(s){
-    var g=sameSpot(s),p=s.marker.getElement().querySelector(".pin");
-    p.textContent=g.map(function(x){return x.id}).join("·");
-    p.classList.toggle("multi",g.length>1);
-  });
+// Put only the shops matching the current filter on the map.
+function showPins(){
+  group.clearLayers();
+  var ms=SHOPS.filter(shown).map(function(s){return s.marker});
+  if(group.addLayers)group.addLayers(ms);else ms.forEach(function(m){group.addLayer(m)});
+}
+// Spread a tapped cluster, then pan just enough to keep every pin in view.
+function spread(e){
+  if(e.type==="clusterkeypress"&&e.originalEvent.key!=="Enter")return;
+  var c=e.layer,size=map.getSize(),pad=24;
+  c.spiderfy();
+  var b=L.bounds(c.getAllChildMarkers().map(function(m){return map.latLngToContainerPoint(m.getLatLng())})),d=b.getSize();
+  // Too many pins to fit on screen: zoom in to smaller clusters instead.
+  if(d.x+2*pad>size.x||d.y+2*pad>size.y){c.unspiderfy();c.zoomToBounds();return}
+  function shift(lo,hi,max){return lo<pad?lo-pad:hi>max-pad?hi-max+pad:0}
+  var x=shift(b.min.x,b.max.x,size.x),y=shift(b.min.y,b.max.y,size.y);
+  if(x||y)map.panBy([x,y]);
+}
+// Open a shop's popup, spreading its cluster first if it is inside one.
+function openShop(s){
+  var v=group.getVisibleParent?group.getVisibleParent(s.marker):s.marker;
+  if(v&&v!==s.marker)v.spiderfy();
+  s.marker.openPopup();
 }
 function fit(){
   var pts=SHOPS.filter(shown).map(function(s){return[s.lat,s.lon]});
   pts.push([HOTEL.lat,HOTEL.lon]);
-  // Left padding clears the zoom buttons; bottom padding clears the attribution.
-  map.fitBounds(pts,{paddingTopLeft:[68,26],paddingBottomRight:[36,44],maxZoom:17,animate:false});
+  // Padding clears the zoom buttons, hotel label, location button and attribution.
+  map.fitBounds(pts,{paddingTopLeft:[68,56],paddingBottomRight:[78,50],maxZoom:17,animate:false});
+}
+function addLocate(){
+  var dot,ring,busy=false,timer,msg=L.DomUtil.create("div","mapmsg",$("map")),btn;
+  msg.setAttribute("role","status");
+  function say(t,keep){
+    clearTimeout(timer);msg.textContent=t;
+    if(!keep)timer=setTimeout(function(){msg.textContent=""},7000);
+  }
+  function done(t){busy=false;btn.setAttribute("aria-busy","false");say(t)}
+  function found(p){
+    var ll=L.latLng(p.coords.latitude,p.coords.longitude),acc=p.coords.accuracy||0;
+    if(dot){dot.setLatLng(ll);ring.setLatLng(ll).setRadius(acc)}
+    else{
+      ring=L.circle(ll,{radius:acc,interactive:false,color:"#1a73e8",weight:1,fillOpacity:.15}).addTo(map);
+      dot=L.marker(ll,{interactive:false,keyboard:false,zIndexOffset:3000000,icon:L.divIcon({className:"",iconSize:[22,22],html:'<span class="me"></span>'})}).addTo(map);
+    }
+    map.closePopup();
+    map.setView(ll,Math.min(Math.max(map.getZoom(),16),map.getBoundsZoom(ll.toBounds(Math.max(acc*2,50)))),{animate:false});
+    done("Your location, accurate to about "+(acc<1000?Math.round(acc)+" m.":(acc/1000).toFixed(1)+" km."));
+  }
+  function failed(e){
+    done(e.code===1?"Location access is off. Allow it for this site in your browser or phone settings, then try again.":
+      e.code===3?"Finding your location took too long. Please try again.":
+      "Your location is not available right now. Please try again.");
+  }
+  var C=L.Control.extend({options:{position:"bottomright"},onAdd:function(){
+    btn=L.DomUtil.create("button","locate");
+    btn.type="button";btn.title="My location";btn.setAttribute("aria-label","My location");
+    btn.innerHTML='<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="2.5" fill="currentColor" stroke="none"/><path d="M12 1.5v4M12 18.5v4M1.5 12h4M18.5 12h4"/></svg>';
+    L.DomEvent.disableClickPropagation(btn);
+    btn.addEventListener("click",function(){
+      if(busy)return;
+      if(!navigator.geolocation){say("This browser cannot share your location.");return}
+      if(window.isSecureContext===false){say("Location only works when this page is opened over https.");return}
+      busy=true;btn.setAttribute("aria-busy","true");say("Finding your location…",true);
+      navigator.geolocation.getCurrentPosition(found,failed,{enableHighAccuracy:true,timeout:15000,maximumAge:15000});
+    });
+    return btn;
+  }});
+  map.addControl(new C());
 }
 
 $("chips").addEventListener("click",function(e){
   var b=e.target.closest("button");if(!b)return;
   current=+b.dataset.c;
   Array.prototype.forEach.call(this.children,function(x){x.setAttribute("aria-pressed",String(x===b))});
-  SHOPS.forEach(function(s,i){
-    cards[i].hidden=!shown(s);
-    if(map){if(shown(s))s.marker.addTo(map);else s.marker.remove()}
-  });
+  SHOPS.forEach(function(s,i){cards[i].hidden=!shown(s)});
   count();
-  if(map){map.closePopup();labelPins();fit()}
+  if(map){map.closePopup();showPins();fit()}
 });
 // Capture phase, so the map does not treat this as a map click and close the new popup.
 $("map").addEventListener("click",function(e){
   var b=e.target.closest("button[data-shop]");if(!b)return;
   e.stopPropagation();
   var s=SHOPS.filter(function(x){return x.id===+b.dataset.shop})[0];
-  s.marker.openPopup();
+  openShop(s);
   var n=s.marker.getPopup().getElement().querySelector("button[data-shop]");
   if(n)n.focus({preventScroll:true});
 },true);
@@ -209,25 +267,32 @@ $("list").addEventListener("click",function(e){
   if(!map)return;
   map.closePopup();
   map.setView([s.lat,s.lon],Math.max(map.getZoom(),17),{animate:false});
-  s.marker.openPopup();
+  openShop(s);
 });
 
 document.addEventListener("DOMContentLoaded",function(){
   if(!window.L){$("map").innerHTML='<p class="maperr">The map could not load. Check your connection and reload. The shop list and Google Maps links below still work.</p>';return}
   map=L.map("map",{maxZoom:19,zoomSnap:.5});
-  map.on("zoomend",sizePins);
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> contributors'}).addTo(map);
   fit();
   var po={minWidth:220,maxWidth:Math.min(280,innerWidth-70),maxHeight:Math.max(200,$("map").clientHeight-130),autoPanPadding:[8,8],offset:[0,-8]};
-  function icon(h){return L.divIcon({className:"mk",iconSize:[0,0],iconAnchor:[0,0],html:h})}
   SHOPS.forEach(function(s){
-    s.marker=L.marker([s.lat,s.lon],{title:s.id+". "+s.title,riseOnHover:true,icon:icon('<span class="pin" style="'+color(s)+'">'+s.id+'</span>')})
-      .bindPopup(function(){return '<h3>'+esc(s.title)+'</h3>'+also(s)+info(s)+link(s)},Object.assign({},po)).addTo(map);
+    s.marker=L.marker([s.lat,s.lon],{title:s.id+". "+s.title,riseOnHover:true,icon:icon('<span class="pin" style="'+color(s)+'">'+s.id+'</span>',42,42,21,-13)})
+      .bindPopup(function(){return '<h3>'+esc(s.title)+'</h3>'+also(s)+info(s)+link(s)},Object.assign({},po));
+    s.marker.shop=s;
   });
-  hotelMarker=L.marker([HOTEL.lat,HOTEL.lon],{title:"Hotel: "+HOTEL.title,zIndexOffset:10000,icon:icon('<span class="hot"><span class="full">🏨 Hotel</span><span class="short">H</span></span>')})
+  // Without the cluster plugin, fall back to plain pins. animate:false makes spreading
+  // immediate, which openShop() relies on.
+  group=L.markerClusterGroup?L.markerClusterGroup({
+    animate:false,spiderfyOnMaxZoom:true,zoomToBoundsOnClick:false,showCoverageOnHover:false,removeOutsideVisibleBounds:false,
+    maxClusterRadius:60,spiderfyDistanceMultiplier:1.5,spiderLegPolylineOptions:{weight:2,color:"#1d1b19",opacity:.6},iconCreateFunction:clusterIcon
+  }).on("clusterclick clusterkeypress",spread):L.featureGroup();
+  group.addTo(map);
+  showPins();
+  // Anchored by its pointer so the label sits north of the hotel, clear of nearby shops.
+  L.marker([HOTEL.lat,HOTEL.lon],{title:"Hotel: "+HOTEL.title,zIndexOffset:10000,icon:icon('<span class="hot">🏨 Hotel</span>',80,40,47,-39,"rect")})
     .bindPopup('<h3>'+esc(HOTEL.title)+'</h3><p>'+esc(HOTEL.address)+'</p>'+link(HOTEL),Object.assign({},po)).addTo(map);
-  sizePins();
-  labelPins();
+  addLocate();
 });
 })();
 </script>
