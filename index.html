@@ -273,7 +273,13 @@ $("list").addEventListener("click",function(e){
 document.addEventListener("DOMContentLoaded",function(){
   if(!window.L){$("map").innerHTML='<p class="maperr">The map could not load. Check your connection and reload. The shop list and Google Maps links below still work.</p>';return}
   map=L.map("map",{maxZoom:19,zoomSnap:.5});
-  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> contributors'}).addTo(map);
+  var osm=L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> contributors'}).addTo(map);
+  var gsi=L.tileLayer("https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png",{maxNativeZoom:18,maxZoom:20,attribution:'<a href="https://maps.gsi.go.jp/development/ichiran.html">国土地理院</a>'});
+  // collapsed:false skips Leaflet's hover handlers, which misbehave on touch. Start closed;
+  // Leaflet's button click opens it, and any tap outside closes it.
+  var layers=L.control.layers({"OSM":osm,"GSI pale":gsi},null,{collapsed:false}).addTo(map);
+  layers.collapse();
+  document.addEventListener("click",function(e){if(!layers.getContainer().contains(e.target))layers.collapse()},true);
   fit();
   var po={minWidth:220,maxWidth:Math.min(280,innerWidth-70),maxHeight:Math.max(200,$("map").clientHeight-130),autoPanPadding:[8,8],offset:[0,-8]};
   SHOPS.forEach(function(s){
