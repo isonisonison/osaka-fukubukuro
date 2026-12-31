@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Osaka Lucky Bag Map 2027 | 大阪 福袋マップ 2027</title>
+<meta name="description" content="Map and list of Osaka New Year lucky bag shops, January 2027.">
+<meta name="theme-color" content="#a61b1b">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#f6f3ef;color:#1d1b19;font:16px/1.45 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Segoe UI",Roboto,sans-serif;overflow-wrap:anywhere}
+header{background:#a61b1b;color:#fff;padding:calc(8px + env(safe-area-inset-top)) 14px 8px}
+h1{font-size:19px;line-height:1.25;margin:0}
+header p{margin:0;font-size:14px}
+#map{height:52vh;height:52svh;min-height:340px;max-height:560px;background:#e4e0da;z-index:0}
+.maperr{padding:24px;margin:0}
+main{max-width:760px;margin:auto;padding:8px 12px calc(28px + env(safe-area-inset-bottom))}
+.legend{display:flex;flex-wrap:wrap;gap:3px 12px;list-style:none;padding:0;margin:0 0 4px;font-size:13px}
+.legend li{display:flex;align-items:center;gap:5px}
+.dot{width:12px;height:12px;border-radius:50%;background:var(--c);flex:none}
+.sq{width:14px;height:14px;border-radius:3px;background:#111;color:#fff;font:700 10px/14px sans-serif;text-align:center}
+.note{font-size:13px;color:#55504a;margin:4px 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.chips button{min-height:44px;padding:8px 14px;border:2px solid #77716a;border-radius:22px;background:#fff;color:#1d1b19;font-family:inherit;font-size:15px;font-weight:600;line-height:1.2;cursor:pointer}
+.chips button[aria-pressed=true]{background:#1d1b19;border-color:#1d1b19;color:#fff}
+#count{font-weight:700;margin:8px 0}
+#list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.card{position:relative;background:#fff;border:1px solid #d9d3cb;border-left:6px solid var(--c);border-radius:10px;padding:10px 12px}
+.card h2{margin:0;font-size:17px;line-height:1.3}
+.card h2 button{display:flex;gap:8px;align-items:flex-start;width:100%;min-height:30px;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.card h2 button::after{content:"";position:absolute;inset:0;border-radius:8px}
+.card h2 button:focus-visible{outline:none}
+.card h2 button:focus-visible::after{outline:3px solid #0b57d0}
+.num{flex:none;min-width:26px;height:26px;border-radius:13px;background:var(--c);color:#fff;font:700 13px/26px sans-serif;text-align:center}
+.cat{color:var(--c);font-weight:700;font-size:13px}
+.info p{margin:4px 0}
+.info dl{margin:6px 0;display:grid;gap:4px}
+.info dt{font-size:12px;font-weight:700;color:#55504a}
+.info dd{margin:0}
+.info .dist{font-size:14px;color:#55504a}
+.foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
+.hint{font-size:13px;color:#55504a}
+a.gm,.leaflet-container a.gm{position:relative;z-index:1;display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border-radius:8px;background:#0b57d0;color:#fff;font-size:15px;font-weight:600;text-decoration:none}
+button:focus-visible,a:focus-visible{outline:3px solid #0b57d0;outline-offset:2px}
+.leaflet-popup-content{margin:12px 14px;font:14px/1.4 -apple-system,BlinkMacSystemFont,"Hiragino Sans",sans-serif;overflow-wrap:anywhere}
+.leaflet-popup-content h3{margin:0 24px 2px 0;font-size:16px;line-height:1.3}
+.leaflet-popup-scrolled{border:0;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+.leaflet-container a.leaflet-popup-close-button{width:40px;height:40px;font-size:24px;line-height:40px;color:#333}
+.mk{outline:none}
+.pin{position:absolute;left:-14px;top:-14px;width:28px;height:28px;border-radius:50%;background:var(--c);color:#fff;border:2px solid #fff;box-shadow:0 1px 4px #0009;font:700 12px/24px sans-serif;text-align:center}
+.pin.multi{left:-22px;width:44px;border-radius:14px}
+.mid .pin{left:-10px;top:-10px;width:20px;height:20px;border-width:1px;font-size:10px;line-height:18px}
+.mid .pin.multi{left:-17px;width:34px}
+.far .pin,.far .pin.multi{left:-7px;top:-7px;width:14px;height:14px;border-width:1.5px;border-radius:50%;font-size:0}
+.also p{margin:4px 0;font-size:12px;font-weight:700;color:#55504a}
+.also button{display:block;width:100%;min-height:44px;margin:0 0 6px;padding:6px 10px;border:2px solid #0b57d0;border-radius:8px;background:#fff;color:#0b57d0;font-family:inherit;font-size:14px;font-weight:600;line-height:1.3;text-align:left;cursor:pointer}
+.mk:focus-visible .pin,.mk:focus-visible .hot{outline:3px solid #0b57d0}
+.hot{position:absolute;left:-28px;top:-15px;width:56px;height:30px;border-radius:5px;background:#111;color:#ffd84d;border:2px solid #ffd84d;box-shadow:0 1px 5px #000a;font:700 12px/26px sans-serif;text-align:center}
+.hot .short,.far .hot .full{display:none}
+.far .hot .short{display:inline}
+.far .hot{left:-11px;top:-11px;width:22px;height:22px;font-size:13px;line-height:18px}
+</style>
+</head>
+<body>
+<header>
+<h1>Osaka Lucky Bag Map 2027</h1>
+<p lang="ja">大阪 福袋マップ 2027</p>
+</header>
+<div id="map" role="region" aria-label="Map of shops"></div>
+<main>
+<ul class="legend" id="legend" aria-label="Map legend"></ul>
+<p class="note">Zoom in to see pin numbers, which match the list. Shops at the same spot share a pin; tap it to switch between them.</p>
+<div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+<p id="count" role="status"></p>
+<p class="note">All times are JST. If a day or hours are not listed, check in store. “—” means no information. Distances are approximate, straight-line from the hotel.</p>
+<ul id="list"></ul>
+<noscript>This page needs JavaScript to show the shops.</noscript>
+</main>
+<script>
+(function(){
+"use strict";
+var G="https://www.google.com/maps/search/?api=1&query=";
+var CATS=[["Chiikawa","#c2185b"],["Audio","#6a1b9a"],["Dolls","#00756a"],["Anker/Electronics","#1565c0"],["Department stores","#a34a00"]];
+var HOTEL={title:"Holiday Inn Express Osaka City Centre – Midosuji",address:"4-1-12 Kitakyuhojimachi, Chuo-ku, Osaka",lat:34.679646,lon:135.500259,q:"Holiday%20Inn%20Express%20Osaka%20City%20Centre%20%E2%80%93%20Midosuji%204-1-12%20Kitakyuhojimachi%2C%20Chuo-ku%2C%20Osaka"};
+// id, title, category index, detail, price, hours, address, lat, lon, maps query
+var SHOPS=[
+[1,"Chiikawa Land Osaka Umeda",0,"ちいかわらんど大阪梅田店. Ticket only, all day Jan 2–5. Happy Bag 2027 for ¥11,000, regular goods and New Year gifts. It's in the south building; follow signs for 南館 37番.","¥11,000","Closed Jan 1; Jan 2–3 10:00–21:00.","大阪市北区芝田1-1-3 阪急三番街南館B1F",34.7048749,135.4984706,"%E3%81%A1%E3%81%84%E3%81%8B%E3%82%8F%E3%82%89%E3%82%93%E3%81%A9%20%E5%A4%A7%E9%98%AA%E6%A2%85%E7%94%B0%E5%BA%97"],
+[2,"Chiikawa Land Shinsaibashi PARCO",0,"ちいかわらんど心斎橋パルコ店. Ticket only, all day Jan 3–5. Same Happy Bag and New Year gifts.","¥11,000 (same Happy Bag as Chiikawa Land Osaka Umeda)","Closed Jan 1–2; Jan 3 9:45–20:00.","大阪市中央区心斎橋筋1-8-3 心斎橋PARCO 6F",34.6738654,135.5009718,"%E3%81%A1%E3%81%84%E3%81%8B%E3%82%8F%E3%82%89%E3%82%93%E3%81%A9%20%E5%BF%83%E6%96%8E%E6%A9%8B%E3%83%91%E3%83%AB%E3%82%B3%E5%BA%97"],
+[3,"Chiikawa Park Store Osaka",0,"ちいかわパークストア大阪. Separate free timed tickets, one per person per day. Jan 3 tickets are reported to open Jan 2 at 19:00 on the same Chiikawa LINE account (@786sasix). That release time comes from fan guides. Line up during your chosen slot; no separate floor ticket is needed. Bring original photo ID and your live LINE ticket.","—","Closed Jan 1–2; Jan 3 10:00–20:00.","大阪市北区梅田3-1-1 LUCUA SOUTH 11F",34.7017041,135.4963926,"%E3%81%A1%E3%81%84%E3%81%8B%E3%82%8F%E3%83%91%E3%83%BC%E3%82%AF%E3%82%B9%E3%83%88%E3%82%A2%E5%A4%A7%E9%98%AA%20LUCUA%20SOUTH"],
+[4,"Chiikawa Bakery OSAKA",0,"ちいかわベーカリーOSAKA. The bakery gives priority to holders of paid online entry tickets. The adjacent pop-up shop sells goods, bread and jam, normally without a priority ticket, though it may limit entry when busy.","—","Closed Jan 1; Jan 2–3 11:00–20:00 (last entry 19:35).","大阪市北区梅田3-2-2 KITTE大阪 3F",34.700731,135.4945859,"%E3%81%A1%E3%81%84%E3%81%8B%E3%82%8F%E3%83%99%E3%83%BC%E3%82%AB%E3%83%AA%E3%83%BCOSAKA%20KITTE%E5%A4%A7%E9%98%AA"],
+[5,"Kiddy Land Osaka Umeda",0,"キデイランド大阪梅田店. Character goods in the north building of the same complex as Chiikawa Land Umeda. No 2027 Chiikawa bag or New Year exclusive found here.","—","Hankyu Sanbangai is closed Jan 1 and opens normally Jan 2.","阪急三番街 北館",34.7060435,135.4982266,"%E3%82%AD%E3%83%87%E3%82%A4%E3%83%A9%E3%83%B3%E3%83%89%20%E5%A4%A7%E9%98%AA%E6%A2%85%E7%94%B0%E5%BA%97"],
+[6,"e☆Earphone Osaka Nipponbashi",1,"福耳袋: 梅 ¥11,180 (5 bags), 竹 ¥30,000 (2), 松 ¥50,000 (1), plus ¥100,000 manager and staff bags and aiuto collaborations at ¥50,000–¥300,000. Member lottery only, now closed. Winners collect Jan 1–11 with the winning email and ID. Still on: used cases and accessories on 2F through Jan 3, the New Year fortune draw いーいやみくじ Jan 1–11, and a Unique Melody holiday sale through Jan 11.","¥11,180 / ¥30,000 / ¥50,000; other bags ¥50,000–¥300,000, manager and staff bags ¥100,000","Jan 1 11:00–18:00; Jan 2–3 11:00–20:00.","大阪市浪速区日本橋5-9-19",34.6586541,135.5062479,"e%E2%98%86%E3%82%A4%E3%83%A4%E3%83%9B%E3%83%B3%20%E5%A4%A7%E9%98%AA%E6%97%A5%E6%9C%AC%E6%A9%8B%E6%9C%AC%E5%BA%97"],
+[7,"Bic Camera Namba audio",1,"Through Jan 3, earphones and headphones earn up to 15% in points. New Year 福箱 sell from Jan 1 at 10:00; see the Namba section for queue rules. No dedicated IEM bag confirmed at this branch.","—","Jan 1 10:00–19:00; Jan 2–3 10:00–21:00.","大阪市中央区千日前2-10-1",34.6667204,135.5026467,"%E3%83%93%E3%83%83%E3%82%AF%E3%82%AB%E3%83%A1%E3%83%A9%20%E3%81%AA%E3%82%93%E3%81%B0%E5%BA%97"],
+[8,"Yodobashi Umeda audio",1,"Yodobashi's 2027 夢のお年玉箱 online lottery included audio, such as a ¥12,000 ear-clip wireless earphone box. No in-store IEM bag confirmed for Jan 1–3.","Online lottery example: ¥12,000; in-store bag price: —","check in store","大阪市北区大深町1-1",34.7042068,135.4963616,"%E3%83%A8%E3%83%89%E3%83%90%E3%82%B7%E3%82%AB%E3%83%A1%E3%83%A9%20%E3%83%9E%E3%83%AB%E3%83%81%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E6%A2%85%E7%94%B0"],
+[9,"DOLK Osaka",2,"Doll bags: 30 cm girl ¥14,900; 40 cm boy or girl ¥15,900; 60 cm boy or girl ¥16,900; 70 cm boy ¥17,900; wigs ¥9,900. May include defective items; no returns. Jan 2: five customers inside at once, one bag per checkout, no coupons, and no opening or trying on inside. Go at opening to limit the wait.","¥9,900–¥17,900","Closed Jan 1; Jan 2 12:00–18:00; Jan 3 12:00–20:00.","大阪市浪速区日本橋4-9-9 水上ビル3F (stairs)",34.660221,135.506363,"DOLK%20%E5%A4%A7%E9%98%AA%E5%BA%97%20%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B4-9-9"],
+[10,"AZONE Labelshop Osaka",2,"New Year lottery doll えっくす☆きゅーと ころん, ¥17,600, for winners to buy Jan 1–3. Entries closed Dec 26; the shop said it may switch to general sale without notice. No other 福袋 found.","¥17,600","Jan 1–3 11:00–18:00.","大阪市浪速区日本橋4-15-18 コトブキビル4F",34.66099,135.5050066,"%E3%82%A2%E3%82%BE%E3%83%B3%E3%83%AC%E3%83%BC%E3%83%99%E3%83%AB%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%E5%A4%A7%E9%98%AA%E5%BA%97"],
+[11,"Volks Osaka Showroom",2,"ボークス and Doll Point. No 福袋 found. DDS Maomao is on display through Jan 3.","—","Jan 1 10:00–18:00; Jan 2–3 11:00–18:00.","大阪市浪速区日本橋4-9-18",34.6606831,135.5061922,"%E3%83%9C%E3%83%BC%E3%82%AF%E3%82%B9%E5%A4%A7%E9%98%AA%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%AB%E3%83%BC%E3%83%A0"],
+[12,"Animate Osaka Nipponbashi",2,"Limited original 福袋 ¥5,000 from Jan 1; contents not announced, and it may sell out early. OTOIRO bag ¥2,970, Jan 1–10: random white L T-shirt, clear file, rubber keyholder, badge and bonus sticker.","¥5,000; OTOIRO bag ¥2,970","Jan 1 10:00–18:00; Jan 2–3 10:00–20:00 (regular weekend hours).","大阪市浪速区日本橋西1-1-3 池田ビル2号館1–2F",34.6605127,135.5046982,"%E3%82%A2%E3%83%8B%E3%83%A1%E3%82%A4%E3%83%88%20%E5%A4%A7%E9%98%AA%E6%97%A5%E6%9C%AC%E6%A9%8B"],
+[13,"Lashinbang Osaka Nipponbashi",2,"Anime goods in the same building as Animate. No 福袋 found.","—","Jan 1 10:00–18:00; Jan 2–3 regular hours.","大阪市浪速区日本橋西1-1-3 3F",34.6605564,135.5045223,"%E3%82%89%E3%81%97%E3%82%93%E3%81%B0%E3%82%93%20%E5%A4%A7%E9%98%AA%E6%97%A5%E6%9C%AC%E6%A9%8B%E5%BA%97"],
+[14,"Kotobukiya Nipponbashi",2,"Figures and hobby goods, same building as AZONE. No 福袋 found.","—","Jan 1–3 11:00–18:00.","大阪市浪速区日本橋4-15-18",34.66099,135.5050066,"%E3%82%B3%E3%83%88%E3%83%96%E3%82%AD%E3%83%A4%20%E6%97%A5%E6%9C%AC%E6%A9%8B%E5%BA%97"],
+[15,"Mandarake Grand Chaos",2,"Secondhand anime goods, with secondhand dolls on 2F. A Sentai robot event starts Jan 1.","—","Jan 1–3 12:00–20:00.","大阪市浪速区日本橋4-12-6",34.6591397,135.5055617,"%E3%81%BE%E3%82%93%E3%81%A0%E3%82%89%E3%81%91%20%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E3%82%AB%E3%82%AA%E3%82%B9"],
+[16,"Joshin Super Kids Land",3,"Hobby and toy store. No branch-specific 福袋 confirmed. Joshin's online-only bags include an Anker noise-cancelling earphone bag for ¥8,980.","In store: —; online only: ¥8,980","Closed Jan 1; Jan 2–3 10:00–19:00.","大阪市浪速区日本橋4-12-4",34.6592857,135.5056097,"Joshin%20%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%82%AD%E3%83%83%E3%82%BA%E3%83%A9%E3%83%B3%E3%83%89%E6%9C%AC%E5%BA%97"],
+[17,"Surugaya Osaka Nipponbashi",2,"The chain announced 10% off used goods Jan 1–5 at 64 stores; participation of this branch is unconfirmed.","—","Regular 10:00–21:00, listed as open all year.","大阪市浪速区日本橋4-11-3",34.6601538,135.5056572,"%E9%A7%BF%E6%B2%B3%E5%B1%8B%20%E5%A4%A7%E9%98%AA%E6%97%A5%E6%9C%AC%E6%A9%8B%E6%9C%AC%E5%BA%97"],
+[18,"Jungle tokusatsu store",2,"Tokusatsu and robot goods. No Osaka 福袋 found.","—","Open Jan 1–3 from 11:00; regular weekend closing 20:00.","大阪市浪速区日本橋3-7-5",34.661728,135.5061353,"Jungle%20%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B3-7-5"],
+[19,"UT-PC & Mobile Osaka Nipponbashi",3,"Limited computer bags: junk ¥8,000, dynabook ¥22,027, ThinkPad ¥39,000. Go at opening.","¥8,000 / ¥22,027 / ¥39,000","Sale starts Jan 1 at 10:00.","大阪市浪速区日本橋5-12-7",34.656593,135.505539,"UT-PC%20%26%20Mobile%20%E5%A4%A7%E9%98%AA%E6%97%A5%E6%9C%AC%E6%A9%8B"],
+[20,"Kaka Planet Osaka",2,"Doll outfit and wig bags on 3F, Jan 2–4: choose boy or girl, outfit size and wig size. ¥20,000 or ¥25,000 for 1/6, 1/4, 1/3 and ID75 dolls (ID75 only ¥20,000). Bags start at 13:00 on Jan 2; no holds, mail order or discounts. Tiny Fox welcome set ¥50,000. Separate blind-doll sale: shuffled numbered tickets Jan 2, 11:30–11:45, one per person; line forms at 11:55; don't wait before 11:30. No outfit try-ons Jan 2–4.","¥20,000 or ¥25,000; Tiny Fox set ¥50,000","Jan 2 12:00–19:00; regular hours 12:00–20:00.","大阪市中央区東心斎橋1-4-28 池野ビル2F・3F (長堀橋駅7番出口)",34.673512,135.505737,"KAKA%20PLANET%20%E5%A4%A7%E9%98%AA%20%E4%B8%AD%E5%A4%AE%E5%8C%BA%E6%9D%B1%E5%BF%83%E6%96%8E%E6%A9%8B1-4-28"],
+[21,"Gee Store Osaka",2,"Cospatio costume bags: ¥50,000 (contents worth ¥85,000+) and ¥70,000 (¥130,000+), women's M–XXL, one per person. Jan 2 lottery tickets 11:00–11:30, results 12:00, buy by 14:00; no leftover sales. Pullip Nina ¥5,000 bag from Jan 2.","¥50,000 / ¥70,000; Pullip Nina bag ¥5,000","Closed Jan 1; Jan 2 11:00–16:00; Jan 3 11:00–18:00.","大阪市中央区難波千日前7-7",34.6632228,135.5047018,"%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E9%9B%A3%E6%B3%A2%E5%8D%83%E6%97%A5%E5%89%8D7-7%20Gee"],
+[22,"Bic Camera Namba",3,"Jan 1 福箱: join either the first-come line or the lottery line at the west entrance by 09:00. No advance entry; one item per person. Lottery results around 10:30 at the south entrance; buy by 15:00. Expect long lines.","—","Jan 1 10:00–19:00; Jan 2–3 10:00–21:00.","大阪市中央区千日前2-10-1",34.6667204,135.5026467,"%E3%83%93%E3%83%83%E3%82%AF%E3%82%AB%E3%83%A1%E3%83%A9%20%E3%81%AA%E3%82%93%E3%81%B0%E5%BA%97"],
+[23,"Sofmap Namba",3,"Electronics and hobby goods; no branch-specific 福袋 found.","—","Jan 1 10:00–19:00; Jan 2–3 11:00–20:00.","大阪市浪速区日本橋3-6-18",34.6626348,135.5051589,"%E3%82%BD%E3%83%95%E3%83%9E%E3%83%83%E3%83%97%20%E3%81%AA%E3%82%93%E3%81%B0%E5%BA%97"],
+[24,"Daimaru Shinsaibashi",4,"Jan 3: Vories bag ¥3,000, 50 bags, 5F from 10:00. Very limited restaurant-ticket bags, cash only: numbered tickets from 10:00, sales at 11:00.","Vories bag ¥3,000","Jan 3 10:00–20:00.","大阪市中央区心斎橋筋1-7-1",34.6731847,135.5009561,"%E5%A4%A7%E4%B8%B8%20%E5%BF%83%E6%96%8E%E6%A9%8B%E5%BA%97"],
+[25,"Shinsaibashi PARCO",4,"Winter sale from Jan 3, including a JoJo collaboration.","—","check in store","大阪市中央区心斎橋筋1-8-3",34.6738654,135.5009718,"%E5%BF%83%E6%96%8E%E6%A9%8B%E3%83%91%E3%83%AB%E3%82%B3"],
+[26,"Apple Shinsaibashi",3,"No lucky bag. Jan 2–5 New Year event with gift cards up to ¥48,000. Daruma AirTag case ¥3,800 in a random color, also at Apple Umeda.","Daruma AirTag case ¥3,800","Closed Jan 1; Jan 2–3 10:00–21:00.","大阪市中央区西心斎橋1-5-5",34.6720696,135.4999935,"Apple%20%E5%BF%83%E6%96%8E%E6%A9%8B"],
+[27,"Takashimaya Osaka",4,"Special lottery lucky bags on 1F, Jan 3–4, including experience bags and Year of the Sheep bags.","—","Jan 3 from 9:30.","大阪市中央区難波5-1-5",34.6646286,135.5017961,"%E5%A4%A7%E9%98%AA%E9%AB%98%E5%B3%B6%E5%B1%8B"],
+[28,"LUCUA and LUCUA 1100",4,"Food bags from Jan 2, including AKOMEYA and Maison Kayser. On Jan 2, opening entry is only through 5F and B1F.","—","Jan 2 10:30–20:30; Jan 3 regular hours.","大阪市北区梅田3-1-3",34.7032689,135.4962444,"%E3%83%AB%E3%82%AF%E3%82%A2%E5%A4%A7%E9%98%AA"],
+[29,"Hankyu Umeda",4,"Jan 3: Marufuku coffee bags ¥3,000–¥11,000 on 9F. The 9F food-bag venue is only for advance lottery winners from 10:30 to 13:00 (that lottery is closed), then open to everyone from about 13:00 to 19:00. In-store only.","¥3,000–¥11,000","Jan 3: B1–B2 from 9:30; floors 1–11 from 10:00.","大阪市北区角田町8-7",34.7027128,135.4984322,"%E9%98%AA%E6%80%A5%E7%99%BE%E8%B2%A8%E5%BA%97%20%E3%81%86%E3%82%81%E3%81%A0%E6%9C%AC%E5%BA%97"],
+[30,"Hanshin Umeda",4,"Department store lucky bags from Jan 3.","—","Jan 3 from 9:30.","大阪市北区梅田1-13-13",34.7011649,135.4986066,"%E9%98%AA%E7%A5%9E%E7%99%BE%E8%B2%A8%E5%BA%97%20%E6%A2%85%E7%94%B0%E6%9C%AC%E5%BA%97"],
+[31,"Daimaru Umeda",4,"Jan 3: Umeda Cheese Lab ¥2,500 (120 bags) and Morinaga ¥600. The 7F food venue closes at 13:00.","¥2,500 / ¥600","Jan 3 9:30–19:00.","大阪市北区梅田3-1-1",34.7019921,135.4967271,"%E5%A4%A7%E4%B8%B8%E6%A2%85%E7%94%B0%E5%BA%97"],
+[32,"namco Umeda Aikatsu pop-up",2,"Aikatsu pop-up Dec 26–Jan 17. No Aikatsu 福袋 found in Osaka.","—","Regular 10:00–21:00; holiday hours may differ.","大阪市北区小松原町3-3 OSビル3F",34.7027647,135.5002742,"namco%20%E6%A2%85%E7%94%B0%20OS%E3%83%93%E3%83%AB"],
+[33,"Magical Chiikawa Store Umeda (HEP FIVE)",0,"まじかるちいかわストア. HEP FIVE B1F.","—","Normally 11:00–21:00; holiday hours unconfirmed.","HEP FIVE B1F",34.7040592,135.500379,"%E3%81%BE%E3%81%98%E3%81%8B%E3%82%8B%E3%81%A1%E3%81%84%E3%81%8B%E3%82%8F%E3%82%B9%E3%83%88%E3%82%A2%20%E6%A2%85%E7%94%B0HEP%20FIVE%E5%BA%97"],
+[34,"Nagano Market UMEDA",0,"ナガノマーケット UMEDA. Needs a floor entry ticket issued from 08:00 on the day.","—","LUCUA SOUTH is closed Jan 1–2.","LUCUA SOUTH 11F",34.7017041,135.4963926,"%E3%83%8A%E3%82%AC%E3%83%8E%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%83%E3%83%88%20UMEDA%20LUCUA%20SOUTH"],
+[35,"Kintetsu Abeno Harukas",4,"Food, women's, children's and jewelry bags. Jan 2-only お年玉セール.","—","Jan 2 9:30–19:00.","大阪市阿倍野区阿倍野筋1-1-43",34.6458383,135.5136242,"%E3%81%82%E3%81%B9%E3%81%AE%E3%83%8F%E3%83%AB%E3%82%AB%E3%82%B9%E8%BF%91%E9%89%84%E6%9C%AC%E5%BA%97"],
+[36,"Anker Store Shinsaibashi",3,"Anker Happy Box. Sold from the store's first open day of the new year; numbered tickets; one per person.","¥15,000","check in store","大阪市中央区南船場3-6-20 田中心斎橋ビル1F",34.676441,135.50145,"Anker%20Store%20%E5%BF%83%E6%96%8E%E6%A9%8B"],
+[37,"Anker Store Crosst Osaka",3,"Anker Happy Box. Sold from the store's first open day of the new year; numbered tickets; one per person.","¥15,000","check in store","大阪市北区梅田3-1-1 クロスト大阪 B1F",34.7021561,135.4962005,"Anker%20Store%20%E3%82%AF%E3%83%AD%E3%82%B9%E3%83%88%E5%A4%A7%E9%98%AA"],
+[38,"Don Quijote Dotonbori",3,"Anker bags from Jan 1.","¥11,000–33,000","check in store","大阪市中央区宗右衛門町7-13",34.6692927,135.5027289,"%E3%83%89%E3%83%B3%E3%83%BB%E3%82%AD%E3%83%9B%E3%83%BC%E3%83%86%20%E9%81%93%E9%A0%93%E5%A0%80%E5%BA%97"]
+].map(function(a){return{id:a[0],title:a[1],cat:a[2],detail:a[3],price:a[4],hours:a[5],address:a[6],lat:a[7],lon:a[8],q:a[9]}});
+
+function $(i){return document.getElementById(i)}
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
+function km(s){
+  var r=Math.PI/180,a=Math.sin((s.lat-HOTEL.lat)*r/2),b=Math.sin((s.lon-HOTEL.lon)*r/2);
+  return (12742*Math.asin(Math.sqrt(a*a+Math.cos(s.lat*r)*Math.cos(HOTEL.lat*r)*b*b))).toFixed(1);
+}
+function link(s){return '<a class="gm" href="'+esc(G+s.q)+'" target="_blank" rel="noopener noreferrer" aria-label="Google Maps: '+esc(s.title)+' (opens in new tab)">Google Maps ↗</a>'}
+function info(s){
+  return '<div class="info"><span class="cat">'+esc(CATS[s.cat][0])+'</span><p>'+esc(s.detail||"—")+'</p><dl>'+
+    '<div><dt>Price</dt><dd>'+esc(s.price||"—")+'</dd></div>'+
+    '<div><dt>Jan 1–4 hours (JST)</dt><dd>'+esc(s.hours||"check in store")+'</dd></div>'+
+    '<div><dt>Address</dt><dd>'+esc(s.address||"—")+'</dd></div></dl>'+
+    '<p class="dist">≈ '+km(s)+' km straight-line from hotel</p></div>';
+}
+function color(s){return "--c:"+CATS[s.cat][1]}
+
+$("legend").innerHTML=CATS.map(function(c){return '<li><span class="dot" style="--c:'+c[1]+'"></span>'+c[0]+'</li>'}).join("")+'<li><span class="sq">H</span>Hotel</li>';
+$("chips").innerHTML=["All"].concat(CATS.map(function(c){return c[0]})).map(function(n,i){return '<button type="button" data-c="'+(i-1)+'" aria-pressed="'+(i===0)+'">'+n+'</button>'}).join("");
+$("list").innerHTML=SHOPS.map(function(s,i){
+  return '<li class="card" style="'+color(s)+'"><h2><button type="button" data-i="'+i+'"><span class="num">'+s.id+'</span><span>'+esc(s.title)+'</span></button></h2>'+info(s)+
+    '<div class="foot"><span class="hint">Tap card to show on map</span>'+link(s)+'</div></li>';
+}).join("");
+var cards=$("list").children,map=null,hotelMarker,current=-1;
+
+function shown(s){return current<0||s.cat===current}
+function count(){$("count").textContent="Showing "+SHOPS.filter(shown).length+" of "+SHOPS.length+" shops"}
+count();
+
+// Visible shops at exactly the same coordinates, including s itself.
+function sameSpot(s){return SHOPS.filter(function(o){return shown(o)&&o.lat===s.lat&&o.lon===s.lon})}
+function also(s){
+  var o=sameSpot(s).filter(function(x){return x!==s});
+  return o.length?'<div class="also"><p>Also at this spot:</p>'+o.map(function(x){return '<button type="button" data-shop="'+x.id+'">'+x.id+'. '+esc(x.title)+'</button>'}).join("")+'</div>':"";
+}
+// Pins stay at their true coordinates; only their size changes with zoom.
+function sizePins(){
+  var z=map.getZoom(),c=$("map").classList;
+  c.toggle("far",z<15);
+  c.toggle("mid",z>=15&&z<16);
+}
+function labelPins(){
+  SHOPS.filter(shown).forEach(function(s){
+    var g=sameSpot(s),p=s.marker.getElement().querySelector(".pin");
+    p.textContent=g.map(function(x){return x.id}).join("·");
+    p.classList.toggle("multi",g.length>1);
+  });
+}
+function fit(){
+  var pts=SHOPS.filter(shown).map(function(s){return[s.lat,s.lon]});
+  pts.push([HOTEL.lat,HOTEL.lon]);
+  // Left padding clears the zoom buttons; bottom padding clears the attribution.
+  map.fitBounds(pts,{paddingTopLeft:[68,26],paddingBottomRight:[36,44],maxZoom:17,animate:false});
+}
+
+$("chips").addEventListener("click",function(e){
+  var b=e.target.closest("button");if(!b)return;
+  current=+b.dataset.c;
+  Array.prototype.forEach.call(this.children,function(x){x.setAttribute("aria-pressed",String(x===b))});
+  SHOPS.forEach(function(s,i){
+    cards[i].hidden=!shown(s);
+    if(map){if(shown(s))s.marker.addTo(map);else s.marker.remove()}
+  });
+  count();
+  if(map){map.closePopup();labelPins();fit()}
+});
+// Capture phase, so the map does not treat this as a map click and close the new popup.
+$("map").addEventListener("click",function(e){
+  var b=e.target.closest("button[data-shop]");if(!b)return;
+  e.stopPropagation();
+  var s=SHOPS.filter(function(x){return x.id===+b.dataset.shop})[0];
+  s.marker.openPopup();
+  var n=s.marker.getPopup().getElement().querySelector("button[data-shop]");
+  if(n)n.focus({preventScroll:true});
+},true);
+$("list").addEventListener("click",function(e){
+  var b=e.target.closest("button[data-i]");if(!b)return;
+  var s=SHOPS[+b.dataset.i];
+  $("map").scrollIntoView({block:"start",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
+  if(!map)return;
+  map.closePopup();
+  map.setView([s.lat,s.lon],Math.max(map.getZoom(),17),{animate:false});
+  s.marker.openPopup();
+});
+
+document.addEventListener("DOMContentLoaded",function(){
+  if(!window.L){$("map").innerHTML='<p class="maperr">The map could not load. Check your connection and reload. The shop list and Google Maps links below still work.</p>';return}
+  map=L.map("map",{maxZoom:19,zoomSnap:.5});
+  map.on("zoomend",sizePins);
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> contributors'}).addTo(map);
+  fit();
+  var po={minWidth:220,maxWidth:Math.min(280,innerWidth-70),maxHeight:Math.max(200,$("map").clientHeight-130),autoPanPadding:[8,8],offset:[0,-8]};
+  function icon(h){return L.divIcon({className:"mk",iconSize:[0,0],iconAnchor:[0,0],html:h})}
+  SHOPS.forEach(function(s){
+    s.marker=L.marker([s.lat,s.lon],{title:s.id+". "+s.title,riseOnHover:true,icon:icon('<span class="pin" style="'+color(s)+'">'+s.id+'</span>')})
+      .bindPopup(function(){return '<h3>'+esc(s.title)+'</h3>'+also(s)+info(s)+link(s)},Object.assign({},po)).addTo(map);
+  });
+  hotelMarker=L.marker([HOTEL.lat,HOTEL.lon],{title:"Hotel: "+HOTEL.title,zIndexOffset:10000,icon:icon('<span class="hot"><span class="full">🏨 Hotel</span><span class="short">H</span></span>')})
+    .bindPopup('<h3>'+esc(HOTEL.title)+'</h3><p>'+esc(HOTEL.address)+'</p>'+link(HOTEL),Object.assign({},po)).addTo(map);
+  sizePins();
+  labelPins();
+});
+})();
+</script>
+</body>
+</html>
