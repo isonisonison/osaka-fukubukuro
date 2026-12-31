@@ -1,0 +1,1085 @@
+{
+  "hotel": {
+    "title": "Holiday Inn Express Osaka City Centre – Midosuji",
+    "address": "大阪府大阪市中央区北久宝寺町4-1-12",
+    "lat": 34.679646,
+    "lon": 135.500259,
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=%E3%83%9B%E3%83%AA%E3%83%87%E3%82%A4%E3%83%BB%E3%82%A4%E3%83%B3%20%E3%82%A8%E3%82%AF%E3%82%B9%E3%83%97%E3%83%AC%E3%82%B9%E5%A4%A7%E9%98%AA%E3%82%B7%E3%83%86%E3%82%A3%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E5%BE%A1%E5%A0%82%E7%AD%8B%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%97%E4%B9%85%E5%AE%9D%E5%AF%BA%E7%94%BA4-1-12",
+    "coord_source": {
+      "method": "GSI address search",
+      "gsi": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%97%E4%B9%85%E5%AE%9D%E5%AF%BA%E7%94%BA4-1-12",
+      "gsi_result": "大阪府大阪市中央区北久宝寺町四丁目１番１２号",
+      "crosscheck": "https://holiday-inn-express-osaka-city-center-midosuji.oh-hotel.jp/",
+      "distance_from_crosscheck_m": 2
+    },
+    "japanese_name": "ホリデイ・イン エクスプレス大阪シティセンター御堂筋",
+    "maps_query": "ホリデイ・イン エクスプレス大阪シティセンター御堂筋 大阪府大阪市中央区北久宝寺町4-1-12"
+  },
+  "categories": [
+    "Audio",
+    "Dolls",
+    "Anker/Electronics",
+    "Department stores"
+  ],
+  "shops": [
+    {
+      "id": 1,
+      "title": "e☆Earphone Osaka Nipponbashi",
+      "category": "Audio",
+      "detail": "福耳袋: 梅 ¥11,180 (5 bags), 竹 ¥30,000 (2), 松 ¥50,000 (1), plus ¥100,000 manager and staff bags and aiuto collaborations at ¥50,000–¥300,000. Member lottery only, now closed. Winners collect Jan 1–11 with the winning email and ID. Still on: used cases and accessories on 2F through Jan 3, the New Year fortune draw いーいやみくじ Jan 1–11, and a Unique Melody holiday sale through Jan 11.",
+      "price": "¥11,180 / ¥30,000 / ¥50,000; other bags ¥50,000–¥300,000, manager and staff bags ¥100,000",
+      "hours": "Jan 1 11:00–18:00; Jan 2–3 11:00–20:00.",
+      "address": "大阪市浪速区日本橋5-9-19",
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=e%E2%98%86%E3%82%A4%E3%83%A4%E3%83%9B%E3%83%B3%20%E5%A4%A7%E9%98%AA%E6%97%A5%E6%9C%AC%E6%A9%8B%E6%9C%AC%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B5-9-19",
+      "lat": 34.6586541,
+      "lon": 135.5062479,
+      "coord_source": {
+        "gsi": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B5-9-19",
+        "gsi_result": "大阪府大阪市浪速区日本橋五丁目９番１９号",
+        "gsi_lat": 34.65873,
+        "gsi_lon": 135.506241,
+        "method": "Nominatim OSM POI",
+        "osm": "https://www.openstreetmap.org/node/4666439951",
+        "osm_name": "eイヤホン",
+        "distance_from_gsi_m": 8
+      },
+      "japanese_name": "e☆イヤホン 大阪日本橋本店",
+      "maps_query": "e☆イヤホン 大阪日本橋本店 大阪府大阪市浪速区日本橋5-9-19"
+    },
+    {
+      "id": 2,
+      "title": "Bic Camera Namba audio",
+      "category": "Audio",
+      "detail": "Through Jan 3, earphones and headphones earn up to 15% in points. New Year 福箱 sell from Jan 1 at 10:00; see the Namba section for queue rules. No dedicated IEM bag confirmed at this branch.",
+      "price": "—",
+      "hours": "Jan 1 10:00–19:00; Jan 2–3 10:00–21:00.",
+      "address": "大阪市中央区千日前2-10-1",
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=%E3%83%93%E3%83%83%E3%82%AF%E3%82%AB%E3%83%A1%E3%83%A9%20%E3%81%AA%E3%82%93%E3%81%B0%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%83%E6%97%A5%E5%89%8D2-10-1",
+      "lat": 34.6667204,
+      "lon": 135.5026467,
+      "coord_source": {
+        "gsi": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%83%E6%97%A5%E5%89%8D2-10-1",
+        "gsi_result": "大阪府大阪市中央区千日前二丁目１０番１号",
+        "gsi_lat": 34.666668,
+        "gsi_lon": 135.503174,
+        "method": "Nominatim OSM POI",
+        "osm": "https://www.openstreetmap.org/node/5738431670",
+        "osm_name": "ビックカメラ",
+        "distance_from_gsi_m": 49
+      },
+      "japanese_name": "ビックカメラ なんば店",
+      "maps_query": "ビックカメラ なんば店 大阪府大阪市中央区千日前2-10-1"
+    },
+    {
+      "id": 3,
+      "title": "Yodobashi Umeda audio",
+      "category": "Audio",
+      "detail": "Yodobashi's 2027 夢のお年玉箱 online lottery included audio, such as a ¥12,000 ear-clip wireless earphone box. No in-store IEM bag confirmed for Jan 1–3.",
+      "price": "Online lottery example: ¥12,000; in-store bag price: —",
+      "hours": "check in store",
+      "address": "大阪市北区大深町1-1",
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=%E3%83%A8%E3%83%89%E3%83%90%E3%82%B7%E3%82%AB%E3%83%A1%E3%83%A9%20%E3%83%9E%E3%83%AB%E3%83%81%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E6%A2%85%E7%94%B0%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E5%A4%A7%E6%B7%B1%E7%94%BA1-1",
+      "address_source": "https://www.openstreetmap.org/node/6991502502",
+      "lat": 34.7042068,
+      "lon": 135.4963616,
+      "coord_source": {
+        "gsi": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E5%A4%A7%E6%B7%B1%E7%94%BA1-1",
+        "gsi_result": "大阪府大阪市北区大深町１番１号",
+        "gsi_lat": 34.70417,
+        "gsi_lon": 135.497269,
+        "method": "Nominatim OSM POI",
+        "osm": "https://www.openstreetmap.org/node/6991502502",
+        "osm_name": "ヨドバシカメラ",
+        "distance_from_gsi_m": 83
+      },
+      "japanese_name": "ヨドバシカメラ マルチメディア梅田",
+      "maps_query": "ヨドバシカメラ マルチメディア梅田 大阪府大阪市北区大深町1-1"
+    },
+    {
+      "id": 4,
+      "title": "DOLK Osaka",
+      "category": "Dolls",
+      "detail": "Doll bags: 30 cm girl ¥14,900; 40 cm boy or girl ¥15,900; 60 cm boy or girl ¥16,900; 70 cm boy ¥17,900; wigs ¥9,900. May include defective items; no returns. Jan 2: five customers inside at once, one bag per checkout, no coupons, and no opening or trying on inside. Go at opening to limit the wait.",
+      "price": "¥9,900–¥17,900",
+      "hours": "Closed Jan 1; Jan 2 12:00–18:00; Jan 3 12:00–20:00.",
+      "address": "大阪市浪速区日本橋4-9-9 水上ビル3F (stairs)",
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=DOLK%E5%A4%A7%E9%98%AA%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B4-9-9%20%E6%B0%B4%E4%B8%8A%E3%83%93%E3%83%AB3F",
+      "lat": 34.660221,
+      "lon": 135.506363,
+      "coord_source": {
+        "gsi": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B4-9-9",
+        "gsi_result": "大阪府大阪市浪速区日本橋四丁目９番９号",
+        "gsi_lat": 34.660221,
+        "gsi_lon": 135.506363,
+        "method": "GSI address search",
+        "note": "Exact address number resolved by GSI; no named OSM POI found for this shop."
+      },
+      "japanese_name": "DOLK大阪店",
+      "maps_query": "DOLK大阪店 大阪府大阪市浪速区日本橋4-9-9 水上ビル3F"
+    },
+    {
+      "id": 5,
+      "title": "AZONE Labelshop Osaka",
+      "category": "Dolls",
+      "detail": "New Year lottery doll えっくす☆きゅーと ころん, ¥17,600, for winners to buy Jan 1–3. Entries closed Dec 26; the shop said it may switch to general sale without notice. No other 福袋 found.",
+      "price": "¥17,600",
+      "hours": "Jan 1–3 11:00–18:00.",
+      "address": "大阪市浪速区日本橋4-15-18 コトブキビル4F",
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%82%BE%E3%83%B3%E3%83%AC%E3%83%BC%E3%83%99%E3%83%AB%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%20%E5%A4%A7%E9%98%AA%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B4-15-18%20%E3%82%B3%E3%83%88%E3%83%96%E3%82%AD%E3%83%93%E3%83%AB4F",
+      "lat": 34.66099,
+      "lon": 135.5050066,
+      "coord_source": {
+        "gsi": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B4-15-18",
+        "gsi_result": "大阪府大阪市浪速区日本橋四丁目１５番１８号",
+        "gsi_lat": 34.660976,
+        "gsi_lon": 135.504959,
+        "method": "Nominatim OSM POI",
+        "osm": "https://www.openstreetmap.org/node/2293447309",
+        "osm_name": "コトブキヤ",
+        "distance_from_gsi_m": 5,
+        "note": "Nominatim point is Kotobukiya, in the same building as AZONE according to the guide."
+      },
+      "japanese_name": "アゾンレーベルショップ 大阪店",
+      "maps_query": "アゾンレーベルショップ 大阪店 大阪府大阪市浪速区日本橋4-15-18 コトブキビル4F"
+    },
+    {
+      "id": 6,
+      "title": "Volks Osaka Showroom",
+      "category": "Dolls",
+      "detail": "ボークス and Doll Point. No 福袋 found. DDS Maomao is on display through Jan 3.",
+      "price": "—",
+      "hours": "Jan 1 10:00–18:00; Jan 2–3 11:00–18:00.",
+      "address": "大阪市浪速区日本橋4-9-18",
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=%E3%83%9C%E3%83%BC%E3%82%AF%E3%82%B9%E5%A4%A7%E9%98%AA%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%AB%E3%83%BC%E3%83%A0%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B4-9-18",
+      "lat": 34.6606831,
+      "lon": 135.5061922,
+      "coord_source": {
+        "gsi": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B4-9-18",
+        "gsi_result": "大阪府大阪市浪速区日本橋四丁目９番１８号",
+        "gsi_lat": 34.660786,
+        "gsi_lon": 135.506027,
+        "method": "Nominatim OSM POI",
+        "osm": "https://www.openstreetmap.org/way/247204564",
+        "osm_name": "ボークス",
+        "distance_from_gsi_m": 19
+      },
+      "japanese_name": "ボークス大阪ショールーム",
+      "maps_query": "ボークス大阪ショールーム 大阪府大阪市浪速区日本橋4-9-18"
+    },
+    {
+      "id": 7,
+      "title": "Animate Osaka Nipponbashi",
+      "category": "Dolls",
+      "detail": "Limited original 福袋 ¥5,000 from Jan 1; contents not announced, and it may sell out early. OTOIRO bag ¥2,970, Jan 1–10: random white L T-shirt, clear file, rubber keyholder, badge and bonus sticker.",
+      "price": "¥5,000; OTOIRO bag ¥2,970",
+      "hours": "Jan 1 10:00–18:00; Jan 2–3 10:00–20:00 (regular weekend hours).",
+      "address": "大阪市浪速区日本橋西1-1-3 池田ビル2号館1–2F",
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%83%8B%E3%83%A1%E3%82%A4%E3%83%88%20%E5%A4%A7%E9%98%AA%E6%97%A5%E6%9C%AC%E6%A9%8B%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B%E8%A5%BF1-1-3%20%E6%B1%A0%E7%94%B0%E3%83%93%E3%83%AB2%E5%8F%B7%E9%A4%A81%E2%80%932F",
+      "lat": 34.6605127,
+      "lon": 135.5046982,
+      "coord_source": {
+        "gsi": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B%E8%A5%BF1-1-3",
+        "gsi_result": "大阪府大阪市浪速区日本橋西一丁目１番３号",
+        "gsi_lat": 34.66048,
+        "gsi_lon": 135.504761,
+        "method": "Nominatim OSM POI",
+        "osm": "https://www.openstreetmap.org/node/4957598469",
+        "osm_name": "アニメイト",
+        "distance_from_gsi_m": 7
+      },
+      "japanese_name": "アニメイト 大阪日本橋",
+      "maps_query": "アニメイト 大阪日本橋 大阪府大阪市浪速区日本橋西1-1-3 池田ビル2号館1–2F"
+    },
+    {
+      "id": 8,
+      "title": "Lashinbang Osaka Nipponbashi",
+      "category": "Dolls",
+      "detail": "Anime goods in the same building as Animate. No 福袋 found.",
+      "price": "—",
+      "hours": "Jan 1 10:00–18:00; Jan 2–3 regular hours.",
+      "address": "大阪市浪速区日本橋西1-1-3 3F",
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=%E3%82%89%E3%81%97%E3%82%93%E3%81%B0%E3%82%93%20%E5%A4%A7%E9%98%AA%E6%97%A5%E6%9C%AC%E6%A9%8B%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B%E8%A5%BF1-1-3%203F",
+      "lat": 34.6605564,
+      "lon": 135.5045223,
+      "coord_source": {
+        "gsi": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B%E8%A5%BF1-1-3",
+        "gsi_result": "大阪府大阪市浪速区日本橋西一丁目１番３号",
+        "gsi_lat": 34.66048,
+        "gsi_lon": 135.504761,
+        "method": "Nominatim OSM POI",
+        "osm": "https://www.openstreetmap.org/node/2293447292",
+        "osm_name": "らしんばん",
+        "distance_from_gsi_m": 23
+      },
+      "japanese_name": "らしんばん 大阪日本橋店",
+      "maps_query": "らしんばん 大阪日本橋店 大阪府大阪市浪速区日本橋西1-1-3 3F"
+    },
+    {
+      "id": 9,
+      "title": "Kotobukiya Nipponbashi",
+      "category": "Dolls",
+      "detail": "Figures and hobby goods, same building as AZONE. No 福袋 found.",
+      "price": "—",
+      "hours": "Jan 1–3 11:00–18:00.",
+      "address": "大阪市浪速区日本橋4-15-18",
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=%E3%82%B3%E3%83%88%E3%83%96%E3%82%AD%E3%83%A4%20%E6%97%A5%E6%9C%AC%E6%A9%8B%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B4-15-18",
+      "lat": 34.66099,
+      "lon": 135.5050066,
+      "coord_source": {
+        "gsi": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B4-15-18",
+        "gsi_result": "大阪府大阪市浪速区日本橋四丁目１５番１８号",
+        "gsi_lat": 34.660976,
+        "gsi_lon": 135.504959,
+        "method": "Nominatim OSM POI",
+        "osm": "https://www.openstreetmap.org/node/2293447309",
+        "osm_name": "コトブキヤ",
+        "distance_from_gsi_m": 5
+      },
+      "japanese_name": "コトブキヤ 日本橋店",
+      "maps_query": "コトブキヤ 日本橋店 大阪府大阪市浪速区日本橋4-15-18"
+    },
+    {
+      "id": 10,
+      "title": "Mandarake Grand Chaos",
+      "category": "Dolls",
+      "detail": "Secondhand anime goods, with secondhand dolls on 2F. A Sentai robot event starts Jan 1.",
+      "price": "—",
+      "hours": "Jan 1–3 12:00–20:00.",
+      "address": "大阪市浪速区日本橋4-12-6",
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=%E3%81%BE%E3%82%93%E3%81%A0%E3%82%89%E3%81%91%20%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E3%82%AB%E3%82%AA%E3%82%B9%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B4-12-6",
+      "lat": 34.6591397,
+      "lon": 135.5055617,
+      "coord_source": {
+        "gsi": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B4-12-6",
+        "gsi_result": "大阪府大阪市浪速区日本橋四丁目１２番６号",
+        "gsi_lat": 34.659107,
+        "gsi_lon": 135.505692,
+        "method": "Nominatim OSM POI",
+        "osm": "https://www.openstreetmap.org/node/3947488761",
+        "osm_name": "まんだらけ",
+        "distance_from_gsi_m": 12
+      },
+      "japanese_name": "まんだらけ グランドカオス",
+      "maps_query": "まんだらけ グランドカオス 大阪府大阪市浪速区日本橋4-12-6"
+    },
+    {
+      "id": 11,
+      "title": "Joshin Super Kids Land",
+      "category": "Anker/Electronics",
+      "detail": "Hobby and toy store. No branch-specific 福袋 confirmed. Joshin's online-only bags include an Anker noise-cancelling earphone bag for ¥8,980.",
+      "price": "In store: —; online only: ¥8,980",
+      "hours": "Closed Jan 1; Jan 2–3 10:00–19:00.",
+      "address": "大阪市浪速区日本橋4-12-4",
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=Joshin%20%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%82%AD%E3%83%83%E3%82%BA%E3%83%A9%E3%83%B3%E3%83%89%E6%9C%AC%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B4-12-4",
+      "lat": 34.6592857,
+      "lon": 135.5056097,
+      "coord_source": {
+        "gsi": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B4-12-4",
+        "gsi_result": "大阪府大阪市浪速区日本橋四丁目１２番４号",
+        "gsi_lat": 34.65929,
+        "gsi_lon": 135.505707,
+        "method": "Nominatim OSM POI",
+        "osm": "https://www.openstreetmap.org/node/2293447264",
+        "osm_name": "Super Kids Land",
+        "distance_from_gsi_m": 9
+      },
+      "japanese_name": "Joshin スーパーキッズランド本店",
+      "maps_query": "Joshin スーパーキッズランド本店 大阪府大阪市浪速区日本橋4-12-4"
+    },
+    {
+      "id": 12,
+      "title": "Surugaya Osaka Nipponbashi",
+      "category": "Dolls",
+      "detail": "The chain announced 10% off used goods Jan 1–5 at 64 stores; participation of this branch is unconfirmed.",
+      "price": "—",
+      "hours": "Regular 10:00–21:00, listed as open all year.",
+      "address": "大阪市浪速区日本橋4-11-3",
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=%E9%A7%BF%E6%B2%B3%E5%B1%8B%20%E5%A4%A7%E9%98%AA%E6%97%A5%E6%9C%AC%E6%A9%8B%E6%9C%AC%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B4-11-3",
+      "lat": 34.6601538,
+      "lon": 135.5056572,
+      "coord_source": {
+        "gsi": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B4-11-3",
+        "gsi_result": "大阪府大阪市浪速区日本橋四丁目１１番３号",
+        "gsi_lat": 34.660118,
+        "gsi_lon": 135.505753,
+        "method": "Nominatim OSM POI",
+        "osm": "https://www.openstreetmap.org/node/2293447300",
+        "osm_name": "駿河屋",
+        "distance_from_gsi_m": 10
+      },
+      "japanese_name": "駿河屋 大阪日本橋本店",
+      "maps_query": "駿河屋 大阪日本橋本店 大阪府大阪市浪速区日本橋4-11-3"
+    },
+    {
+      "id": 13,
+      "title": "Jungle tokusatsu store",
+      "category": "Dolls",
+      "detail": "Tokusatsu and robot goods. No Osaka 福袋 found.",
+      "price": "—",
+      "hours": "Open Jan 1–3 from 11:00; regular weekend closing 20:00.",
+      "address": "大阪市浪速区日本橋3-7-5",
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=%E3%82%B8%E3%83%A3%E3%83%B3%E3%82%B0%E3%83%AB%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B3-7-5",
+      "lat": 34.661728,
+      "lon": 135.5061353,
+      "coord_source": {
+        "gsi": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B3-7-5",
+        "gsi_result": "大阪府大阪市浪速区日本橋三丁目７番５号",
+        "gsi_lat": 34.66177,
+        "gsi_lon": 135.505829,
+        "method": "Nominatim OSM POI",
+        "osm": "https://www.openstreetmap.org/node/4772788124",
+        "osm_name": "ジャングル",
+        "distance_from_gsi_m": 28
+      },
+      "japanese_name": "ジャングル",
+      "maps_query": "ジャングル 大阪府大阪市浪速区日本橋3-7-5"
+    },
+    {
+      "id": 14,
+      "title": "UT-PC & Mobile Osaka Nipponbashi",
+      "category": "Anker/Electronics",
+      "detail": "Limited computer bags: junk ¥8,000, dynabook ¥22,027, ThinkPad ¥39,000. Go at opening.",
+      "price": "¥8,000 / ¥22,027 / ¥39,000",
+      "hours": "Sale starts Jan 1 at 10:00.",
+      "address": "大阪市浪速区日本橋5-12-7",
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=UT-PC%20%26%20Mobile%20%E5%A4%A7%E9%98%AA%E6%97%A5%E6%9C%AC%E6%A9%8B%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B5-12-7",
+      "lat": 34.656593,
+      "lon": 135.505539,
+      "coord_source": {
+        "gsi": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B5-12-7",
+        "gsi_result": "大阪府大阪市浪速区日本橋五丁目１２番７号",
+        "gsi_lat": 34.656593,
+        "gsi_lon": 135.505539,
+        "method": "GSI address search",
+        "note": "Exact address number resolved by GSI; no named OSM POI found for this shop."
+      },
+      "japanese_name": "UT-PC & Mobile 大阪日本橋",
+      "maps_query": "UT-PC & Mobile 大阪日本橋 大阪府大阪市浪速区日本橋5-12-7"
+    },
+    {
+      "id": 15,
+      "title": "Kaka Planet Osaka",
+      "category": "Dolls",
+      "detail": "Doll outfit and wig bags on 3F, Jan 2–4: choose boy or girl, outfit size and wig size. ¥20,000 or ¥25,000 for 1/6, 1/4, 1/3 and ID75 dolls (ID75 only ¥20,000). Bags start at 13:00 on Jan 2; no holds, mail order or discounts. Tiny Fox welcome set ¥50,000. Separate blind-doll sale: shuffled numbered tickets Jan 2, 11:30–11:45, one per person; line forms at 11:55; don't wait before 11:30. No outfit try-ons Jan 2–4.",
+      "price": "¥20,000 or ¥25,000; Tiny Fox set ¥50,000",
+      "hours": "Jan 2 12:00–19:00; regular hours 12:00–20:00.",
+      "address": "大阪市中央区東心斎橋1-4-28 池野ビル2F・3F (長堀橋駅7番出口)",
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=KAKA%20PLANET%20%E5%A4%A7%E9%98%AA%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E6%9D%B1%E5%BF%83%E6%96%8E%E6%A9%8B1-4-28%20%E6%B1%A0%E9%87%8E%E3%83%93%E3%83%AB2F%E3%83%BB3F",
+      "lat": 34.673512,
+      "lon": 135.505737,
+      "coord_source": {
+        "gsi": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E6%9D%B1%E5%BF%83%E6%96%8E%E6%A9%8B1-4-28",
+        "gsi_result": "大阪府大阪市中央区東心斎橋一丁目４番２８号",
+        "gsi_lat": 34.673512,
+        "gsi_lon": 135.505737,
+        "method": "GSI address search",
+        "note": "Exact address number resolved by GSI; no named OSM POI found for this shop."
+      },
+      "japanese_name": "KAKA PLANET 大阪",
+      "maps_query": "KAKA PLANET 大阪 大阪府大阪市中央区東心斎橋1-4-28 池野ビル2F・3F"
+    },
+    {
+      "id": 16,
+      "title": "Gee Store Osaka",
+      "category": "Dolls",
+      "detail": "Cospatio costume bags: ¥50,000 (contents worth ¥85,000+) and ¥70,000 (¥130,000+), women's M–XXL, one per person. Jan 2 lottery tickets 11:00–11:30, results 12:00, buy by 14:00; no leftover sales. Pullip Nina ¥5,000 bag from Jan 2.",
+      "price": "¥50,000 / ¥70,000; Pullip Nina bag ¥5,000",
+      "hours": "Closed Jan 1; Jan 2 11:00–16:00; Jan 3 11:00–18:00.",
+      "address": "大阪市中央区難波千日前7-7",
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=%E3%82%B8%E3%83%BC%E3%82%B9%E3%83%88%E3%82%A2%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E9%9B%A3%E6%B3%A2%E5%8D%83%E6%97%A5%E5%89%8D7-7",
+      "lat": 34.6632228,
+      "lon": 135.5047018,
+      "coord_source": {
+        "gsi": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E9%9B%A3%E6%B3%A2%E5%8D%83%E6%97%A5%E5%89%8D7-7",
+        "gsi_result": "大阪府大阪市中央区難波千日前７番７号",
+        "gsi_lat": 34.663219,
+        "gsi_lon": 135.504715,
+        "method": "Nominatim OSM POI",
+        "osm": "https://www.openstreetmap.org/node/2293447314",
+        "osm_name": "ジーストア",
+        "distance_from_gsi_m": 1
+      },
+      "japanese_name": "ジーストア",
+      "maps_query": "ジーストア 大阪府大阪市中央区難波千日前7-7"
+    },
+    {
+      "id": 17,
+      "title": "Bic Camera Namba",
+      "category": "Anker/Electronics",
+      "detail": "Jan 1 福箱: join either the first-come line or the lottery line at the west entrance by 09:00. No advance entry; one item per person. Lottery results around 10:30 at the south entrance; buy by 15:00. Expect long lines.",
+      "price": "—",
+      "hours": "Jan 1 10:00–19:00; Jan 2–3 10:00–21:00.",
+      "address": "大阪市中央区千日前2-10-1",
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=%E3%83%93%E3%83%83%E3%82%AF%E3%82%AB%E3%83%A1%E3%83%A9%20%E3%81%AA%E3%82%93%E3%81%B0%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%83%E6%97%A5%E5%89%8D2-10-1",
+      "lat": 34.6667204,
+      "lon": 135.5026467,
+      "coord_source": {
+        "gsi": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%83%E6%97%A5%E5%89%8D2-10-1",
+        "gsi_result": "大阪府大阪市中央区千日前二丁目１０番１号",
+        "gsi_lat": 34.666668,
+        "gsi_lon": 135.503174,
+        "method": "Nominatim OSM POI",
+        "osm": "https://www.openstreetmap.org/node/5738431670",
+        "osm_name": "ビックカメラ",
+        "distance_from_gsi_m": 49
+      },
+      "japanese_name": "ビックカメラ なんば店",
+      "maps_query": "ビックカメラ なんば店 大阪府大阪市中央区千日前2-10-1"
+    },
+    {
+      "id": 18,
+      "title": "Sofmap Namba",
+      "category": "Anker/Electronics",
+      "detail": "Electronics and hobby goods; no branch-specific 福袋 found.",
+      "price": "—",
+      "hours": "Jan 1 10:00–19:00; Jan 2–3 11:00–20:00.",
+      "address": "大阪市浪速区日本橋3-6-18",
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=%E3%82%BD%E3%83%95%E3%83%9E%E3%83%83%E3%83%97%20%E3%81%AA%E3%82%93%E3%81%B0%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B3-6-18",
+      "address_source": "https://www.sofmap.com/tenpo/contents/?id=shops&sid=nanba",
+      "lat": 34.6626348,
+      "lon": 135.5051589,
+      "coord_source": {
+        "gsi": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B3-6-18",
+        "gsi_result": "大阪府大阪市浪速区日本橋三丁目６番１８号",
+        "gsi_lat": 34.662689,
+        "gsi_lon": 135.505112,
+        "method": "Nominatim OSM POI",
+        "osm": "https://www.openstreetmap.org/node/2293447324",
+        "osm_name": "ソフマップ",
+        "distance_from_gsi_m": 7
+      },
+      "japanese_name": "ソフマップ なんば店",
+      "maps_query": "ソフマップ なんば店 大阪府大阪市浪速区日本橋3-6-18"
+    },
+    {
+      "id": 19,
+      "title": "Daimaru Shinsaibashi",
+      "category": "Department stores",
+      "detail": "Jan 3: Vories bag ¥3,000, 50 bags, 5F from 10:00. Very limited restaurant-ticket bags, cash only: numbered tickets from 10:00, sales at 11:00.",
+      "price": "Vories bag ¥3,000",
+      "hours": "Jan 3 10:00–20:00.",
+      "address": "大阪市中央区心斎橋筋1-7-1",
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E4%B8%B8%20%E5%BF%83%E6%96%8E%E6%A9%8B%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%BF%83%E6%96%8E%E6%A9%8B%E7%AD%8B1-7-1",
+      "lat": 34.6731847,
+      "lon": 135.5009561,
+      "coord_source": {
+        "gsi": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%BF%83%E6%96%8E%E6%A9%8B%E7%AD%8B1-7-1",
+        "gsi_result": "大阪府大阪市中央区心斎橋筋一丁目７番１号",
+        "gsi_lat": 34.673428,
+        "gsi_lon": 135.501282,
+        "method": "OpenStreetMap POI (Overpass)",
+        "osm": "https://www.openstreetmap.org/way/161872478",
+        "osm_name": "大丸 心斎橋店 本館",
+        "distance_from_gsi_m": 40
+      },
+      "japanese_name": "大丸 心斎橋店",
+      "maps_query": "大丸 心斎橋店 大阪府大阪市中央区心斎橋筋1-7-1"
+    },
+    {
+      "id": 20,
+      "title": "Shinsaibashi PARCO",
+      "category": "Department stores",
+      "detail": "Winter sale from Jan 3, including a JoJo collaboration.",
+      "price": "—",
+      "hours": "check in store",
+      "address": "大阪市中央区心斎橋筋1-8-3",
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=%E5%BF%83%E6%96%8E%E6%A9%8B%E3%83%91%E3%83%AB%E3%82%B3%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%BF%83%E6%96%8E%E6%A9%8B%E7%AD%8B1-8-3",
+      "lat": 34.6738654,
+      "lon": 135.5009718,
+      "coord_source": {
+        "gsi": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%BF%83%E6%96%8E%E6%A9%8B%E7%AD%8B1-8-3",
+        "gsi_result": "大阪府大阪市中央区心斎橋筋一丁目８番３号",
+        "gsi_lat": 34.674038,
+        "gsi_lon": 135.501312,
+        "method": "Nominatim OSM POI",
+        "osm": "https://www.openstreetmap.org/way/161871808",
+        "osm_name": "心斎橋PARCO",
+        "distance_from_gsi_m": 37
+      },
+      "japanese_name": "心斎橋パルコ",
+      "maps_query": "心斎橋パルコ 大阪府大阪市中央区心斎橋筋1-8-3"
+    },
+    {
+      "id": 21,
+      "title": "Apple Shinsaibashi",
+      "category": "Anker/Electronics",
+      "detail": "No lucky bag. Jan 2–5 New Year event with gift cards up to ¥48,000. Daruma AirTag case ¥3,800 in a random color, also at Apple Umeda.",
+      "price": "Daruma AirTag case ¥3,800",
+      "hours": "Closed Jan 1; Jan 2–3 10:00–21:00.",
+      "address": "大阪市中央区西心斎橋1-5-5",
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=Apple%20%E5%BF%83%E6%96%8E%E6%A9%8B%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E8%A5%BF%E5%BF%83%E6%96%8E%E6%A9%8B1-5-5",
+      "lat": 34.6720696,
+      "lon": 135.4999935,
+      "coord_source": {
+        "gsi": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E8%A5%BF%E5%BF%83%E6%96%8E%E6%A9%8B1-5-5",
+        "gsi_result": "大阪府大阪市中央区西心斎橋一丁目５番５号",
+        "gsi_lat": 34.672295,
+        "gsi_lon": 135.500092,
+        "method": "Nominatim OSM POI",
+        "osm": "https://www.openstreetmap.org/node/2702753992",
+        "osm_name": "Apple Store",
+        "distance_from_gsi_m": 27
+      },
+      "japanese_name": "Apple 心斎橋",
+      "maps_query": "Apple 心斎橋 大阪府大阪市中央区西心斎橋1-5-5"
+    },
+    {
+      "id": 22,
+      "title": "Takashimaya Osaka",
+      "category": "Department stores",
+      "detail": "Special lottery lucky bags on 1F, Jan 3–4, including experience bags and Year of the Sheep bags.",
+      "price": "—",
+      "hours": "Jan 3 from 9:30.",
+      "address": "大阪市中央区難波5-1-5",
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E9%98%AA%E9%AB%98%E5%B3%B6%E5%B1%8B%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E9%9B%A3%E6%B3%A25-1-5",
+      "lat": 34.6646286,
+      "lon": 135.5017961,
+      "coord_source": {
+        "gsi": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E9%9B%A3%E6%B3%A25-1-5",
+        "gsi_result": "大阪府大阪市中央区難波五丁目１番５号",
+        "gsi_lat": 34.664597,
+        "gsi_lon": 135.50206,
+        "method": "Nominatim OSM POI",
+        "osm": "https://www.openstreetmap.org/node/447587574",
+        "osm_name": "高島屋",
+        "distance_from_gsi_m": 24
+      },
+      "japanese_name": "大阪高島屋",
+      "maps_query": "大阪高島屋 大阪府大阪市中央区難波5-1-5"
+    },
+    {
+      "id": 23,
+      "title": "LUCUA and LUCUA 1100",
+      "category": "Department stores",
+      "detail": "Food bags from Jan 2, including AKOMEYA and Maison Kayser. On Jan 2, opening entry is only through 5F and B1F.",
+      "price": "—",
+      "hours": "Jan 2 10:30–20:30; Jan 3 regular hours.",
+      "address": "大阪市北区梅田3-1-3",
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=%E3%83%AB%E3%82%AF%E3%82%A2%E5%A4%A7%E9%98%AA%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E6%A2%85%E7%94%B03-1-3",
+      "lat": 34.7032689,
+      "lon": 135.4962444,
+      "coord_source": {
+        "gsi": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E6%A2%85%E7%94%B03-1-3",
+        "gsi_result": "大阪府大阪市北区梅田三丁目１番",
+        "gsi_lat": 34.701881,
+        "gsi_lon": 135.496338,
+        "method": "Nominatim OSM POI",
+        "osm": "https://www.openstreetmap.org/way/1313244351",
+        "osm_name": "ルクア大阪",
+        "distance_from_gsi_m": 155
+      },
+      "japanese_name": "ルクア大阪",
+      "maps_query": "ルクア大阪 大阪府大阪市北区梅田3-1-3"
+    },
+    {
+      "id": 24,
+      "title": "Hankyu Umeda",
+      "category": "Department stores",
+      "detail": "Jan 3: Marufuku coffee bags ¥3,000–¥11,000 on 9F. The 9F food-bag venue is only for advance lottery winners from 10:30 to 13:00 (that lottery is closed), then open to everyone from about 13:00 to 19:00. In-store only.",
+      "price": "¥3,000–¥11,000",
+      "hours": "Jan 3: B1–B2 from 9:30; floors 1–11 from 10:00.",
+      "address": "大阪市北区角田町8-7",
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=%E9%98%AA%E6%80%A5%E7%99%BE%E8%B2%A8%E5%BA%97%20%E3%81%86%E3%82%81%E3%81%A0%E6%9C%AC%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E8%A7%92%E7%94%B0%E7%94%BA8-7",
+      "lat": 34.7027128,
+      "lon": 135.4984322,
+      "coord_source": {
+        "gsi": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E8%A7%92%E7%94%B0%E7%94%BA8-7",
+        "gsi_result": "大阪府大阪市北区角田町８番７号",
+        "gsi_lat": 34.702087,
+        "gsi_lon": 135.49852,
+        "method": "Nominatim OSM POI",
+        "osm": "https://www.openstreetmap.org/node/9840655056",
+        "osm_name": "阪急うめだ本店",
+        "distance_from_gsi_m": 70
+      },
+      "japanese_name": "阪急百貨店 うめだ本店",
+      "maps_query": "阪急百貨店 うめだ本店 大阪府大阪市北区角田町8-7"
+    },
+    {
+      "id": 25,
+      "title": "Hanshin Umeda",
+      "category": "Department stores",
+      "detail": "Department store lucky bags from Jan 3.",
+      "price": "—",
+      "hours": "Jan 3 from 9:30.",
+      "address": "大阪市北区梅田1-13-13",
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=%E9%98%AA%E7%A5%9E%E7%99%BE%E8%B2%A8%E5%BA%97%20%E6%A2%85%E7%94%B0%E6%9C%AC%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E6%A2%85%E7%94%B01-13-13",
+      "lat": 34.7011649,
+      "lon": 135.4986066,
+      "coord_source": {
+        "gsi": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E6%A2%85%E7%94%B01-13-13",
+        "gsi_result": "大阪府大阪市北区梅田一丁目１３番１３号",
+        "gsi_lat": 34.700691,
+        "gsi_lon": 135.497528,
+        "method": "Nominatim OSM POI",
+        "osm": "https://www.openstreetmap.org/node/5865318031",
+        "osm_name": "阪神梅田本店",
+        "distance_from_gsi_m": 112
+      },
+      "japanese_name": "阪神百貨店 梅田本店",
+      "maps_query": "阪神百貨店 梅田本店 大阪府大阪市北区梅田1-13-13"
+    },
+    {
+      "id": 26,
+      "title": "Daimaru Umeda",
+      "category": "Department stores",
+      "detail": "Jan 3: Umeda Cheese Lab ¥2,500 (120 bags) and Morinaga ¥600. The 7F food venue closes at 13:00.",
+      "price": "¥2,500 / ¥600",
+      "hours": "Jan 3 9:30–19:00.",
+      "address": "大阪市北区梅田3-1-1",
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E4%B8%B8%20%E6%A2%85%E7%94%B0%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E6%A2%85%E7%94%B03-1-1",
+      "lat": 34.7019921,
+      "lon": 135.4967271,
+      "coord_source": {
+        "gsi": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E6%A2%85%E7%94%B03-1-1",
+        "gsi_result": "大阪府大阪市北区梅田三丁目１番",
+        "gsi_lat": 34.701881,
+        "gsi_lon": 135.496338,
+        "method": "Nominatim OSM POI",
+        "osm": "https://www.openstreetmap.org/node/1740969658",
+        "osm_name": "大丸",
+        "distance_from_gsi_m": 38
+      },
+      "japanese_name": "大丸 梅田店",
+      "maps_query": "大丸 梅田店 大阪府大阪市北区梅田3-1-1"
+    },
+    {
+      "id": 27,
+      "title": "Kintetsu Abeno Harukas",
+      "category": "Department stores",
+      "detail": "Food, women's, children's and jewelry bags. Jan 2-only お年玉セール.",
+      "price": "—",
+      "hours": "Jan 2 9:30–19:00.",
+      "address": "大阪市阿倍野区阿倍野筋1-1-43",
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=%E3%81%82%E3%81%B9%E3%81%AE%E3%83%8F%E3%83%AB%E3%82%AB%E3%82%B9%E8%BF%91%E9%89%84%E6%9C%AC%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E9%98%BF%E5%80%8D%E9%87%8E%E5%8C%BA%E9%98%BF%E5%80%8D%E9%87%8E%E7%AD%8B1-1-43",
+      "lat": 34.6458383,
+      "lon": 135.5136242,
+      "coord_source": {
+        "gsi": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E9%98%BF%E5%80%8D%E9%87%8E%E5%8C%BA%E9%98%BF%E5%80%8D%E9%87%8E%E7%AD%8B1-1-43",
+        "gsi_result": "大阪府大阪市阿倍野区阿倍野筋一丁目１番４３号",
+        "gsi_lat": 34.64645,
+        "gsi_lon": 135.513275,
+        "method": "Nominatim OSM POI",
+        "osm": "https://www.openstreetmap.org/node/4807760601",
+        "osm_name": "近鉄百貨店",
+        "distance_from_gsi_m": 75
+      },
+      "japanese_name": "あべのハルカス近鉄本店",
+      "maps_query": "あべのハルカス近鉄本店 大阪府大阪市阿倍野区阿倍野筋1-1-43"
+    },
+    {
+      "id": 28,
+      "title": "Anker Store Shinsaibashi",
+      "category": "Anker/Electronics",
+      "detail": "Anker Happy Box. Sold from the store's first open day of the new year; numbered tickets; one per person.",
+      "price": "¥15,000",
+      "hours": "check in store",
+      "address": "大阪市中央区南船場3-6-20 田中心斎橋ビル1F",
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=Anker%20Store%20%E5%BF%83%E6%96%8E%E6%A9%8B%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%97%E8%88%B9%E5%A0%B43-6-20%20%E7%94%B0%E4%B8%AD%E5%BF%83%E6%96%8E%E6%A9%8B%E3%83%93%E3%83%AB1F",
+      "address_source": "https://www.ankerjapan.com/blogs/store/shinsaibashi",
+      "lat": 34.676441,
+      "lon": 135.50145,
+      "coord_source": {
+        "gsi": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%97%E8%88%B9%E5%A0%B43-6-20",
+        "gsi_result": "大阪府大阪市中央区南船場三丁目６番２０号",
+        "gsi_lat": 34.676441,
+        "gsi_lon": 135.50145,
+        "method": "GSI address search",
+        "note": "Exact address number resolved by GSI; no named OSM POI found for this shop."
+      },
+      "japanese_name": "Anker Store 心斎橋",
+      "maps_query": "Anker Store 心斎橋 大阪府大阪市中央区南船場3-6-20 田中心斎橋ビル1F"
+    },
+    {
+      "id": 29,
+      "title": "Anker Store Crosst Osaka",
+      "category": "Anker/Electronics",
+      "detail": "Anker Happy Box. Sold from the store's first open day of the new year; numbered tickets; one per person.",
+      "price": "¥15,000",
+      "hours": "check in store",
+      "address": "大阪市北区梅田3-1-1 クロスト大阪 B1F",
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=Anker%20Store%20%E3%82%AF%E3%83%AD%E3%82%B9%E3%83%88%E5%A4%A7%E9%98%AA%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E6%A2%85%E7%94%B03-1-1%20%E3%82%AF%E3%83%AD%E3%82%B9%E3%83%88%E5%A4%A7%E9%98%AA%20B1F",
+      "address_source": "https://corp.ankerjapan.com/news/396",
+      "lat": 34.7021561,
+      "lon": 135.4962005,
+      "coord_source": {
+        "gsi": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E6%A2%85%E7%94%B03-1-1",
+        "gsi_result": "大阪府大阪市北区梅田三丁目１番",
+        "gsi_lat": 34.701881,
+        "gsi_lon": 135.496338,
+        "method": "Nominatim OSM POI",
+        "osm": "https://www.openstreetmap.org/node/5437179381",
+        "osm_name": "クロスト",
+        "distance_from_gsi_m": 33
+      },
+      "japanese_name": "Anker Store クロスト大阪",
+      "maps_query": "Anker Store クロスト大阪 大阪府大阪市北区梅田3-1-1 クロスト大阪 B1F"
+    },
+    {
+      "id": 30,
+      "title": "Don Quijote Dotonbori",
+      "category": "Anker/Electronics",
+      "detail": "Anker bags from Jan 1.",
+      "price": "¥11,000–33,000",
+      "hours": "check in store",
+      "address": "大阪市中央区宗右衛門町7-13",
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=%E3%83%89%E3%83%B3%E3%83%BB%E3%82%AD%E3%83%9B%E3%83%BC%E3%83%86%20%E9%81%93%E9%A0%93%E5%A0%80%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%AE%97%E5%8F%B3%E8%A1%9B%E9%96%80%E7%94%BA7-13",
+      "address_source": "https://donki.com/store/shop_detail.php?add=1&shop_id=110",
+      "lat": 34.6692927,
+      "lon": 135.5027289,
+      "coord_source": {
+        "gsi": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%AE%97%E5%8F%B3%E8%A1%9B%E9%96%80%E7%94%BA7-13",
+        "gsi_result": "大阪府大阪市中央区宗右衛門町７番１３号",
+        "gsi_lat": 34.669415,
+        "gsi_lon": 135.502563,
+        "method": "Nominatim OSM POI",
+        "osm": "https://www.openstreetmap.org/way/161880871",
+        "osm_name": "ドン・キホーテ",
+        "distance_from_gsi_m": 20
+      },
+      "japanese_name": "ドン・キホーテ 道頓堀店",
+      "maps_query": "ドン・キホーテ 道頓堀店 大阪府大阪市中央区宗右衛門町7-13"
+    }
+  ],
+  "aikatsu": [
+    {
+      "title": "ラウンドワンスタジアム千日前店",
+      "type": "cabinet",
+      "detail": "アイカツ！アンコール (Aikatsu! Encore): 2 cabinets.",
+      "floor": null,
+      "price": "—",
+      "hours": "check in store",
+      "address": "大阪府大阪市中央区難波1丁目3番1号",
+      "lat": 34.6674995,
+      "lon": 135.5027776,
+      "status": "Official status on Dec 31, 2026: Series 2 cards available.",
+      "sources": {
+        "official": "https://dcd.aikatsu.com/encore/shoplist/list.php?free=&pref=27&city=%E5%A4%A7%E9%98%AA%E5%B8%82&p=1",
+        "cross_check": "https://x.com/r1_sennichimae/status/2113803207818502394"
+      },
+      "coord_source": {
+        "method": "OpenStreetMap point cross-checked with GSI address search",
+        "osm": "https://www.openstreetmap.org/way/220079661",
+        "gsi": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E9%9B%A3%E6%B3%A21-3-1",
+        "gsi_result": "大阪府大阪市中央区難波一丁目３番１号",
+        "distance_from_gsi_m": 35
+      },
+      "maps_query": "ラウンドワンスタジアム千日前店 大阪府大阪市中央区難波1丁目3番1号",
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=%E3%83%A9%E3%82%A6%E3%83%B3%E3%83%89%E3%83%AF%E3%83%B3%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A0%E5%8D%83%E6%97%A5%E5%89%8D%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E9%9B%A3%E6%B3%A21%E4%B8%81%E7%9B%AE3%E7%95%AA1%E5%8F%B7",
+      "id": "A1"
+    },
+    {
+      "title": "ビックカメラなんば店",
+      "type": "cabinet",
+      "detail": "アイカツ！アンコール (Aikatsu! Encore): 1 cabinet.",
+      "floor": null,
+      "price": "—",
+      "hours": "Jan 1 10:00–19:00; Jan 2–3 10:00–21:00.",
+      "address": "大阪府大阪市中央区千日前2-10-1 ビックカメラなんば",
+      "lat": 34.6667204,
+      "lon": 135.5026467,
+      "status": "Official status on Dec 31, 2026: Series 2 cards available.",
+      "sources": {
+        "official": "https://dcd.aikatsu.com/encore/shoplist/list.php?free=&pref=27&city=%E5%A4%A7%E9%98%AA%E5%B8%82&p=2",
+        "cross_check": "https://x.com/ituka_siori_/status/2138211604181500169",
+        "hours": "Osaka New Year guide (Bic Camera Namba)"
+      },
+      "coord_source": {
+        "method": "OpenStreetMap point cross-checked with GSI address search",
+        "osm": "https://www.openstreetmap.org/node/5738431670",
+        "gsi": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%83%E6%97%A5%E5%89%8D2-10-1",
+        "gsi_result": "大阪府大阪市中央区千日前二丁目１０番１号",
+        "distance_from_gsi_m": 49
+      },
+      "maps_query": "ビックカメラなんば店 大阪府大阪市中央区千日前2-10-1 ビックカメラなんば",
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=%E3%83%93%E3%83%83%E3%82%AF%E3%82%AB%E3%83%A1%E3%83%A9%E3%81%AA%E3%82%93%E3%81%B0%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%83%E6%97%A5%E5%89%8D2-10-1%20%E3%83%93%E3%83%83%E3%82%AF%E3%82%AB%E3%83%A1%E3%83%A9%E3%81%AA%E3%82%93%E3%81%B0",
+      "id": "A2"
+    },
+    {
+      "title": "タイトーステーション難波",
+      "type": "cabinet",
+      "detail": "アイカツ！アンコール (Aikatsu! Encore): 2 cabinets.",
+      "floor": "5F",
+      "price": "—",
+      "hours": "check in store",
+      "address": "大阪府大阪市中央区難波千日前15-12 タイトーステーション難波",
+      "lat": 34.6633461,
+      "lon": 135.5031948,
+      "status": "Official status on Dec 31, 2026: Series 2 cards available.",
+      "sources": {
+        "official": "https://dcd.aikatsu.com/encore/shoplist/list.php?free=&pref=27&city=%E5%A4%A7%E9%98%AA%E5%B8%82&p=2",
+        "cross_check": "https://x.com/Taito_Namba/status/2115984651366088759"
+      },
+      "coord_source": {
+        "method": "OpenStreetMap point cross-checked with GSI address search",
+        "osm": "https://www.openstreetmap.org/way/180244930",
+        "gsi": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E9%9B%A3%E6%B3%A2%E5%8D%83%E6%97%A5%E5%89%8D15-12",
+        "gsi_result": "大阪府大阪市中央区難波千日前１５番１２号",
+        "distance_from_gsi_m": 5
+      },
+      "maps_query": "タイトーステーション難波 大阪府大阪市中央区難波千日前15-12 タイトーステーション難波",
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=%E3%82%BF%E3%82%A4%E3%83%88%E3%83%BC%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E9%9B%A3%E6%B3%A2%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E9%9B%A3%E6%B3%A2%E5%8D%83%E6%97%A5%E5%89%8D15-12%20%E3%82%BF%E3%82%A4%E3%83%88%E3%83%BC%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E9%9B%A3%E6%B3%A2",
+      "id": "A3"
+    },
+    {
+      "title": "namco大阪日本橋店",
+      "type": "cabinet",
+      "detail": "アイカツ！アンコール (Aikatsu! Encore): 2 cabinets.",
+      "floor": null,
+      "price": "—",
+      "hours": "From Jan 2: regular hours (Jan 1 and exact times: check in store).",
+      "address": "大阪府大阪市浪速区難波中2-1-17 コスモビル1-3F",
+      "lat": 34.6630328,
+      "lon": 135.5043865,
+      "status": "Official status on Dec 31, 2026: Series 2 cards available.",
+      "sources": {
+        "official": "https://dcd.aikatsu.com/encore/shoplist/list.php?free=&pref=27&city=%E5%A4%A7%E9%98%AA%E5%B8%82&p=1",
+        "cross_check": "https://x.com/namco_pombashi2/status/2117471208161890622",
+        "hours": "https://x.com/namco_pombashi2/status/2137447526999761091"
+      },
+      "coord_source": {
+        "method": "OpenStreetMap point cross-checked with GSI address search",
+        "osm": "https://www.openstreetmap.org/node/2293447277",
+        "gsi": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E9%9B%A3%E6%B3%A2%E4%B8%AD2-1-17",
+        "gsi_result": "大阪府大阪市浪速区難波中二丁目１番１７号",
+        "distance_from_gsi_m": 7
+      },
+      "maps_query": "namco大阪日本橋店 大阪府大阪市浪速区難波中2-1-17 コスモビル1-3F",
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=namco%E5%A4%A7%E9%98%AA%E6%97%A5%E6%9C%AC%E6%A9%8B%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E9%9B%A3%E6%B3%A2%E4%B8%AD2-1-17%20%E3%82%B3%E3%82%B9%E3%83%A2%E3%83%93%E3%83%AB1-3F",
+      "id": "A4"
+    },
+    {
+      "title": "GiGO難波アビオン",
+      "type": "cabinet",
+      "detail": "アイカツ！アンコール (Aikatsu! Encore): 1 cabinet.",
+      "floor": null,
+      "price": "—",
+      "hours": "check in store",
+      "address": "大阪府大阪市浪速区難波中2-3-15 MMOビル1F・2F",
+      "lat": 34.6627559,
+      "lon": 135.5032503,
+      "status": "Official status on Dec 31, 2026: Series 2 cards available.",
+      "sources": {
+        "official": "https://dcd.aikatsu.com/encore/shoplist/list.php?free=&pref=27&city=%E5%A4%A7%E9%98%AA%E5%B8%82&p=1",
+        "cross_check": "https://x.com/Hyo60363573/status/2129956650723455097"
+      },
+      "coord_source": {
+        "method": "OpenStreetMap point cross-checked with GSI address search",
+        "osm": "https://www.openstreetmap.org/node/2296860546",
+        "gsi": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E9%9B%A3%E6%B3%A2%E4%B8%AD2-3-15",
+        "gsi_result": "大阪府大阪市浪速区難波中二丁目３番１５号",
+        "distance_from_gsi_m": 8
+      },
+      "maps_query": "GiGO難波アビオン 大阪府大阪市浪速区難波中2-3-15 MMOビル1F・2F",
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=GiGO%E9%9B%A3%E6%B3%A2%E3%82%A2%E3%83%93%E3%82%AA%E3%83%B3%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E9%9B%A3%E6%B3%A2%E4%B8%AD2-3-15%20MMO%E3%83%93%E3%83%AB1F%E3%83%BB2F",
+      "id": "A5"
+    },
+    {
+      "title": "namcoなんばパークス店",
+      "type": "cabinet",
+      "detail": "アイカツ！アンコール (Aikatsu! Encore): 2 cabinets.",
+      "floor": "6F",
+      "price": "—",
+      "hours": "check in store",
+      "address": "大阪府大阪市浪速区難波中2丁目10番70号 なんばパークス6F",
+      "lat": 34.6616826,
+      "lon": 135.5019491,
+      "status": "Official status on Dec 31, 2026: offline.",
+      "sources": {
+        "official": "https://dcd.aikatsu.com/encore/shoplist/list.php?free=&pref=27&city=%E5%A4%A7%E9%98%AA%E5%B8%82&p=1",
+        "cross_check": "https://x.com/akrkr71/status/2108776748859179344"
+      },
+      "coord_source": {
+        "method": "OpenStreetMap point cross-checked with GSI address search",
+        "osm": "https://www.openstreetmap.org/way/451572345",
+        "gsi": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E9%9B%A3%E6%B3%A2%E4%B8%AD2-10-70",
+        "gsi_result": "大阪府大阪市浪速区難波中二丁目１０番７０号",
+        "distance_from_gsi_m": 103
+      },
+      "maps_query": "namcoなんばパークス店 大阪府大阪市浪速区難波中2丁目10番70号 なんばパークス6F",
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=namco%E3%81%AA%E3%82%93%E3%81%B0%E3%83%91%E3%83%BC%E3%82%AF%E3%82%B9%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E9%9B%A3%E6%B3%A2%E4%B8%AD2%E4%B8%81%E7%9B%AE10%E7%95%AA70%E5%8F%B7%20%E3%81%AA%E3%82%93%E3%81%B0%E3%83%91%E3%83%BC%E3%82%AF%E3%82%B96F",
+      "id": "A6"
+    },
+    {
+      "title": "タイトーステーション大阪日本橋店",
+      "type": "cabinet",
+      "detail": "アイカツ！アンコール (Aikatsu! Encore): 2 cabinets.",
+      "floor": "5F",
+      "price": "—",
+      "hours": "check in store",
+      "address": "大阪府大阪市浪速区日本橋4-9-14 タイトーステーション大阪日本橋",
+      "lat": 34.6603671,
+      "lon": 135.5061649,
+      "status": "Official status on Dec 31, 2026: Series 2 cards available.",
+      "sources": {
+        "official": "https://dcd.aikatsu.com/encore/shoplist/list.php?free=&pref=27&city=%E5%A4%A7%E9%98%AA%E5%B8%82&p=2",
+        "cross_check": "https://x.com/Taito_Ponbashi/status/2107999207642870147"
+      },
+      "coord_source": {
+        "method": "OpenStreetMap point cross-checked with GSI address search",
+        "osm": "https://www.openstreetmap.org/way/247204550",
+        "gsi": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B4-9-14",
+        "gsi_result": "大阪府大阪市浪速区日本橋四丁目９番１４号",
+        "distance_from_gsi_m": 15
+      },
+      "maps_query": "タイトーステーション大阪日本橋店 大阪府大阪市浪速区日本橋4-9-14 タイトーステーション大阪日本橋",
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=%E3%82%BF%E3%82%A4%E3%83%88%E3%83%BC%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E5%A4%A7%E9%98%AA%E6%97%A5%E6%9C%AC%E6%A9%8B%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B4-9-14%20%E3%82%BF%E3%82%A4%E3%83%88%E3%83%BC%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E5%A4%A7%E9%98%AA%E6%97%A5%E6%9C%AC%E6%A9%8B",
+      "id": "A7"
+    },
+    {
+      "title": "namco梅田店",
+      "type": "cabinet",
+      "detail": "アイカツ！アンコール (Aikatsu! Encore): 4 cabinets.",
+      "floor": "2F",
+      "price": "—",
+      "hours": "check in store",
+      "address": "大阪府大阪市北区小松原町3番3号 OSビル2F",
+      "lat": 34.7027647,
+      "lon": 135.5002742,
+      "status": "Official status on Dec 31, 2026: offline.",
+      "sources": {
+        "official": "https://dcd.aikatsu.com/encore/shoplist/list.php?free=&pref=27&city=%E5%A4%A7%E9%98%AA%E5%B8%82&p=1",
+        "cross_check": "https://x.com/m58839264/status/2129252752417272210"
+      },
+      "coord_source": {
+        "method": "OpenStreetMap point cross-checked with GSI address search",
+        "osm": "https://www.openstreetmap.org/node/8878597301",
+        "gsi": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E5%B0%8F%E6%9D%BE%E5%8E%9F%E7%94%BA3-3",
+        "gsi_result": "大阪府大阪市北区小松原町３番３号",
+        "distance_from_gsi_m": 14
+      },
+      "maps_query": "namco梅田店 大阪府大阪市北区小松原町3番3号 OSビル2F",
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=namco%E6%A2%85%E7%94%B0%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E5%B0%8F%E6%9D%BE%E5%8E%9F%E7%94%BA3%E7%95%AA3%E5%8F%B7%20OS%E3%83%93%E3%83%AB2F",
+      "id": "A8"
+    },
+    {
+      "title": "ラウンドワン梅田",
+      "type": "cabinet",
+      "detail": "アイカツ！アンコール (Aikatsu! Encore): 1 cabinet.",
+      "floor": "5F",
+      "price": "—",
+      "hours": "check in store",
+      "address": "大阪府大阪市北区小松原町4-16",
+      "lat": 34.7033946,
+      "lon": 135.5010616,
+      "status": "Official status on Dec 31, 2026: Series 2 cards available.",
+      "sources": {
+        "official": "https://dcd.aikatsu.com/encore/shoplist/list.php?free=&pref=27&city=%E5%A4%A7%E9%98%AA%E5%B8%82&p=2",
+        "cross_check": "https://x.com/r1_umeda/status/2136587169460621697",
+        "floor": "https://x.com/r1_umeda/status/2136587169460621697"
+      },
+      "coord_source": {
+        "method": "OpenStreetMap point cross-checked with GSI address search",
+        "osm": "https://www.openstreetmap.org/node/1740967876",
+        "gsi": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E5%B0%8F%E6%9D%BE%E5%8E%9F%E7%94%BA4-16",
+        "gsi_result": "大阪府大阪市北区小松原町４番１６号",
+        "distance_from_gsi_m": 33
+      },
+      "maps_query": "ラウンドワン梅田 大阪府大阪市北区小松原町4-16",
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=%E3%83%A9%E3%82%A6%E3%83%B3%E3%83%89%E3%83%AF%E3%83%B3%E6%A2%85%E7%94%B0%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E5%B0%8F%E6%9D%BE%E5%8E%9F%E7%94%BA4-16",
+      "id": "A9"
+    },
+    {
+      "title": "モーリーファンタジーLINKS UMEDA店",
+      "type": "cabinet",
+      "detail": "アイカツ！アンコール (Aikatsu! Encore): 2 cabinets.",
+      "floor": "5F",
+      "price": "—",
+      "hours": "check in store",
+      "address": "大阪府大阪市北区大深町1-1 LINKSUMEDA5F",
+      "lat": 34.7047094,
+      "lon": 135.4965513,
+      "status": "Official status on Dec 31, 2026: Series 2 cards available.",
+      "sources": {
+        "official": "https://dcd.aikatsu.com/encore/shoplist/list.php?free=&pref=27&city=%E5%A4%A7%E9%98%AA%E5%B8%82&p=1",
+        "cross_check": "https://x.com/_axismama/status/2123953816093749690"
+      },
+      "coord_source": {
+        "method": "OpenStreetMap point cross-checked with GSI address search",
+        "osm": "https://www.openstreetmap.org/node/12287788426",
+        "gsi": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E5%A4%A7%E6%B7%B1%E7%94%BA1-1",
+        "gsi_result": "大阪府大阪市北区大深町１番１号",
+        "distance_from_gsi_m": 89
+      },
+      "maps_query": "モーリーファンタジーLINKS UMEDA店 大阪府大阪市北区大深町1-1 LINKSUMEDA5F",
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=%E3%83%A2%E3%83%BC%E3%83%AA%E3%83%BC%E3%83%95%E3%82%A1%E3%83%B3%E3%82%BF%E3%82%B8%E3%83%BCLINKS%20UMEDA%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E5%A4%A7%E6%B7%B1%E7%94%BA1-1%20LINKSUMEDA5F",
+      "id": "A10"
+    },
+    {
+      "title": "namco Umeda Aikatsu pop-up",
+      "type": "pop-up",
+      "detail": "Aikatsu pop-up Dec 26–Jan 17. No Aikatsu 福袋 found in Osaka.",
+      "floor": "3F",
+      "price": "—",
+      "hours": "Regular 10:00–21:00; holiday hours may differ.",
+      "address": "大阪府大阪市北区小松原町3-3 OSビル3F",
+      "lat": 34.7027647,
+      "lon": 135.5002742,
+      "status": "",
+      "sources": {
+        "primary": "Osaka New Year guide",
+        "official_arcade": "https://bandainamco-am.co.jp/game_center/loc/umeda/"
+      },
+      "coord_source": {
+        "gsi": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E5%B0%8F%E6%9D%BE%E5%8E%9F%E7%94%BA3-3",
+        "gsi_result": "大阪府大阪市北区小松原町３番３号",
+        "gsi_lat": 34.702641,
+        "gsi_lon": 135.500229,
+        "method": "Nominatim OSM POI",
+        "osm": "https://www.openstreetmap.org/node/8878597301",
+        "osm_name": "ナムコ",
+        "distance_from_gsi_m": 14
+      },
+      "maps_query": "namco梅田店 大阪府大阪市北区小松原町3-3 OSビル3F",
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=namco%E6%A2%85%E7%94%B0%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E5%B0%8F%E6%9D%BE%E5%8E%9F%E7%94%BA3-3%20OS%E3%83%93%E3%83%AB3F",
+      "id": "A11"
+    }
+  ],
+  "dropped_aikatsu": [
+    {
+      "name": "GiGOあべのアポロ",
+      "reason": "Outside the requested central Osaka areas."
+    },
+    {
+      "name": "GiGOあべのキューズモール",
+      "reason": "Outside the requested central Osaka areas."
+    },
+    {
+      "name": "namcoマグスミノエ店",
+      "reason": "Outside the requested central Osaka areas."
+    },
+    {
+      "name": "namcoイオンモール鶴見緑地店",
+      "reason": "Outside the requested central Osaka areas."
+    },
+    {
+      "name": "モーリーファンタジー喜連瓜破駅前店",
+      "reason": "Outside the requested central Osaka areas."
+    },
+    {
+      "name": "モーリーファンタジー大阪ドームシティ店",
+      "reason": "Outside the requested central Osaka areas."
+    },
+    {
+      "name": "イトーヨーカドーあべの店",
+      "reason": "Outside the requested central Osaka areas."
+    },
+    {
+      "name": "楽市楽座イオンモール大阪ドーム店",
+      "reason": "Outside the requested central Osaka areas."
+    },
+    {
+      "name": "モーリーファンタジー野田阪神店",
+      "reason": "Outside the requested central Osaka areas."
+    },
+    {
+      "name": "モーリーファンタジー鶴見緑地店",
+      "reason": "Outside the requested central Osaka areas."
+    },
+    {
+      "name": "ヨドバシカメラ マルチメディア梅田",
+      "reason": "Reported stopped by aikatsu.fans and not listed in the current official Osaka City search."
+    }
+  ],
+  "checked_at": "2026-12-31 JST"
+}

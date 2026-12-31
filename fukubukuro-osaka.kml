@@ -1,0 +1,546 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Osaka Lucky Bags and Aikatsu 2027</name>
+    <Style id="lucky">
+      <IconStyle>
+        <color>ffb06515</color>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="aikatsu">
+      <IconStyle>
+        <color>ff9b25e8</color>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/pink-stars.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="hotel">
+      <IconStyle>
+        <color>ff111111</color>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/shapes/lodging.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Folder>
+      <name>Lucky bags</name>
+      <Placemark>
+        <name>e☆Earphone Osaka Nipponbashi</name>
+        <description>福耳袋: 梅 ¥11,180 (5 bags), 竹 ¥30,000 (2), 松 ¥50,000 (1), plus ¥100,000 manager and staff bags and aiuto collaborations at ¥50,000–¥300,000. Member lottery only, now closed. Winners collect Jan 1–11 with the winning email and ID. Still on: used cases and accessories on 2F through Jan 3, the New Year fortune draw いーいやみくじ Jan 1–11, and a Unique Melody holiday sale through Jan 11.
+Price: ¥11,180 / ¥30,000 / ¥50,000; other bags ¥50,000–¥300,000, manager and staff bags ¥100,000
+Jan 1–4 hours (JST): Jan 1 11:00–18:00; Jan 2–3 11:00–20:00.
+Address: 大阪市浪速区日本橋5-9-19
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=e%E2%98%86%E3%82%A4%E3%83%A4%E3%83%9B%E3%83%B3%20%E5%A4%A7%E9%98%AA%E6%97%A5%E6%9C%AC%E6%A9%8B%E6%9C%AC%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B5-9-19</description>
+        <styleUrl>#lucky</styleUrl>
+        <Point>
+          <coordinates>135.5062479,34.6586541,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Bic Camera Namba audio</name>
+        <description>Through Jan 3, earphones and headphones earn up to 15% in points. New Year 福箱 sell from Jan 1 at 10:00; see the Namba section for queue rules. No dedicated IEM bag confirmed at this branch.
+Price: —
+Jan 1–4 hours (JST): Jan 1 10:00–19:00; Jan 2–3 10:00–21:00.
+Address: 大阪市中央区千日前2-10-1
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=%E3%83%93%E3%83%83%E3%82%AF%E3%82%AB%E3%83%A1%E3%83%A9%20%E3%81%AA%E3%82%93%E3%81%B0%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%83%E6%97%A5%E5%89%8D2-10-1</description>
+        <styleUrl>#lucky</styleUrl>
+        <Point>
+          <coordinates>135.5026467,34.6667204,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Yodobashi Umeda audio</name>
+        <description>Yodobashi's 2027 夢のお年玉箱 online lottery included audio, such as a ¥12,000 ear-clip wireless earphone box. No in-store IEM bag confirmed for Jan 1–3.
+Price: Online lottery example: ¥12,000; in-store bag price: —
+Jan 1–4 hours (JST): check in store
+Address: 大阪市北区大深町1-1
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=%E3%83%A8%E3%83%89%E3%83%90%E3%82%B7%E3%82%AB%E3%83%A1%E3%83%A9%20%E3%83%9E%E3%83%AB%E3%83%81%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E6%A2%85%E7%94%B0%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E5%A4%A7%E6%B7%B1%E7%94%BA1-1</description>
+        <styleUrl>#lucky</styleUrl>
+        <Point>
+          <coordinates>135.4963616,34.7042068,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>DOLK Osaka</name>
+        <description>Doll bags: 30 cm girl ¥14,900; 40 cm boy or girl ¥15,900; 60 cm boy or girl ¥16,900; 70 cm boy ¥17,900; wigs ¥9,900. May include defective items; no returns. Jan 2: five customers inside at once, one bag per checkout, no coupons, and no opening or trying on inside. Go at opening to limit the wait.
+Price: ¥9,900–¥17,900
+Jan 1–4 hours (JST): Closed Jan 1; Jan 2 12:00–18:00; Jan 3 12:00–20:00.
+Address: 大阪市浪速区日本橋4-9-9 水上ビル3F (stairs)
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=DOLK%E5%A4%A7%E9%98%AA%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B4-9-9%20%E6%B0%B4%E4%B8%8A%E3%83%93%E3%83%AB3F</description>
+        <styleUrl>#lucky</styleUrl>
+        <Point>
+          <coordinates>135.506363,34.660221,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>AZONE Labelshop Osaka</name>
+        <description>New Year lottery doll えっくす☆きゅーと ころん, ¥17,600, for winners to buy Jan 1–3. Entries closed Dec 26; the shop said it may switch to general sale without notice. No other 福袋 found.
+Price: ¥17,600
+Jan 1–4 hours (JST): Jan 1–3 11:00–18:00.
+Address: 大阪市浪速区日本橋4-15-18 コトブキビル4F
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=%E3%82%A2%E3%82%BE%E3%83%B3%E3%83%AC%E3%83%BC%E3%83%99%E3%83%AB%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%20%E5%A4%A7%E9%98%AA%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B4-15-18%20%E3%82%B3%E3%83%88%E3%83%96%E3%82%AD%E3%83%93%E3%83%AB4F</description>
+        <styleUrl>#lucky</styleUrl>
+        <Point>
+          <coordinates>135.5050066,34.66099,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Volks Osaka Showroom</name>
+        <description>ボークス and Doll Point. No 福袋 found. DDS Maomao is on display through Jan 3.
+Price: —
+Jan 1–4 hours (JST): Jan 1 10:00–18:00; Jan 2–3 11:00–18:00.
+Address: 大阪市浪速区日本橋4-9-18
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=%E3%83%9C%E3%83%BC%E3%82%AF%E3%82%B9%E5%A4%A7%E9%98%AA%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%AB%E3%83%BC%E3%83%A0%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B4-9-18</description>
+        <styleUrl>#lucky</styleUrl>
+        <Point>
+          <coordinates>135.5061922,34.6606831,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Animate Osaka Nipponbashi</name>
+        <description>Limited original 福袋 ¥5,000 from Jan 1; contents not announced, and it may sell out early. OTOIRO bag ¥2,970, Jan 1–10: random white L T-shirt, clear file, rubber keyholder, badge and bonus sticker.
+Price: ¥5,000; OTOIRO bag ¥2,970
+Jan 1–4 hours (JST): Jan 1 10:00–18:00; Jan 2–3 10:00–20:00 (regular weekend hours).
+Address: 大阪市浪速区日本橋西1-1-3 池田ビル2号館1–2F
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=%E3%82%A2%E3%83%8B%E3%83%A1%E3%82%A4%E3%83%88%20%E5%A4%A7%E9%98%AA%E6%97%A5%E6%9C%AC%E6%A9%8B%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B%E8%A5%BF1-1-3%20%E6%B1%A0%E7%94%B0%E3%83%93%E3%83%AB2%E5%8F%B7%E9%A4%A81%E2%80%932F</description>
+        <styleUrl>#lucky</styleUrl>
+        <Point>
+          <coordinates>135.5046982,34.6605127,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Lashinbang Osaka Nipponbashi</name>
+        <description>Anime goods in the same building as Animate. No 福袋 found.
+Price: —
+Jan 1–4 hours (JST): Jan 1 10:00–18:00; Jan 2–3 regular hours.
+Address: 大阪市浪速区日本橋西1-1-3 3F
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=%E3%82%89%E3%81%97%E3%82%93%E3%81%B0%E3%82%93%20%E5%A4%A7%E9%98%AA%E6%97%A5%E6%9C%AC%E6%A9%8B%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B%E8%A5%BF1-1-3%203F</description>
+        <styleUrl>#lucky</styleUrl>
+        <Point>
+          <coordinates>135.5045223,34.6605564,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Kotobukiya Nipponbashi</name>
+        <description>Figures and hobby goods, same building as AZONE. No 福袋 found.
+Price: —
+Jan 1–4 hours (JST): Jan 1–3 11:00–18:00.
+Address: 大阪市浪速区日本橋4-15-18
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=%E3%82%B3%E3%83%88%E3%83%96%E3%82%AD%E3%83%A4%20%E6%97%A5%E6%9C%AC%E6%A9%8B%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B4-15-18</description>
+        <styleUrl>#lucky</styleUrl>
+        <Point>
+          <coordinates>135.5050066,34.66099,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Mandarake Grand Chaos</name>
+        <description>Secondhand anime goods, with secondhand dolls on 2F. A Sentai robot event starts Jan 1.
+Price: —
+Jan 1–4 hours (JST): Jan 1–3 12:00–20:00.
+Address: 大阪市浪速区日本橋4-12-6
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=%E3%81%BE%E3%82%93%E3%81%A0%E3%82%89%E3%81%91%20%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E3%82%AB%E3%82%AA%E3%82%B9%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B4-12-6</description>
+        <styleUrl>#lucky</styleUrl>
+        <Point>
+          <coordinates>135.5055617,34.6591397,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Joshin Super Kids Land</name>
+        <description>Hobby and toy store. No branch-specific 福袋 confirmed. Joshin's online-only bags include an Anker noise-cancelling earphone bag for ¥8,980.
+Price: In store: —; online only: ¥8,980
+Jan 1–4 hours (JST): Closed Jan 1; Jan 2–3 10:00–19:00.
+Address: 大阪市浪速区日本橋4-12-4
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=Joshin%20%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%82%AD%E3%83%83%E3%82%BA%E3%83%A9%E3%83%B3%E3%83%89%E6%9C%AC%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B4-12-4</description>
+        <styleUrl>#lucky</styleUrl>
+        <Point>
+          <coordinates>135.5056097,34.6592857,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Surugaya Osaka Nipponbashi</name>
+        <description>The chain announced 10% off used goods Jan 1–5 at 64 stores; participation of this branch is unconfirmed.
+Price: —
+Jan 1–4 hours (JST): Regular 10:00–21:00, listed as open all year.
+Address: 大阪市浪速区日本橋4-11-3
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=%E9%A7%BF%E6%B2%B3%E5%B1%8B%20%E5%A4%A7%E9%98%AA%E6%97%A5%E6%9C%AC%E6%A9%8B%E6%9C%AC%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B4-11-3</description>
+        <styleUrl>#lucky</styleUrl>
+        <Point>
+          <coordinates>135.5056572,34.6601538,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Jungle tokusatsu store</name>
+        <description>Tokusatsu and robot goods. No Osaka 福袋 found.
+Price: —
+Jan 1–4 hours (JST): Open Jan 1–3 from 11:00; regular weekend closing 20:00.
+Address: 大阪市浪速区日本橋3-7-5
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=%E3%82%B8%E3%83%A3%E3%83%B3%E3%82%B0%E3%83%AB%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B3-7-5</description>
+        <styleUrl>#lucky</styleUrl>
+        <Point>
+          <coordinates>135.5061353,34.661728,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>UT-PC &amp; Mobile Osaka Nipponbashi</name>
+        <description>Limited computer bags: junk ¥8,000, dynabook ¥22,027, ThinkPad ¥39,000. Go at opening.
+Price: ¥8,000 / ¥22,027 / ¥39,000
+Jan 1–4 hours (JST): Sale starts Jan 1 at 10:00.
+Address: 大阪市浪速区日本橋5-12-7
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=UT-PC%20%26%20Mobile%20%E5%A4%A7%E9%98%AA%E6%97%A5%E6%9C%AC%E6%A9%8B%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B5-12-7</description>
+        <styleUrl>#lucky</styleUrl>
+        <Point>
+          <coordinates>135.505539,34.656593,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Kaka Planet Osaka</name>
+        <description>Doll outfit and wig bags on 3F, Jan 2–4: choose boy or girl, outfit size and wig size. ¥20,000 or ¥25,000 for 1/6, 1/4, 1/3 and ID75 dolls (ID75 only ¥20,000). Bags start at 13:00 on Jan 2; no holds, mail order or discounts. Tiny Fox welcome set ¥50,000. Separate blind-doll sale: shuffled numbered tickets Jan 2, 11:30–11:45, one per person; line forms at 11:55; don't wait before 11:30. No outfit try-ons Jan 2–4.
+Price: ¥20,000 or ¥25,000; Tiny Fox set ¥50,000
+Jan 1–4 hours (JST): Jan 2 12:00–19:00; regular hours 12:00–20:00.
+Address: 大阪市中央区東心斎橋1-4-28 池野ビル2F・3F (長堀橋駅7番出口)
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=KAKA%20PLANET%20%E5%A4%A7%E9%98%AA%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E6%9D%B1%E5%BF%83%E6%96%8E%E6%A9%8B1-4-28%20%E6%B1%A0%E9%87%8E%E3%83%93%E3%83%AB2F%E3%83%BB3F</description>
+        <styleUrl>#lucky</styleUrl>
+        <Point>
+          <coordinates>135.505737,34.673512,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Gee Store Osaka</name>
+        <description>Cospatio costume bags: ¥50,000 (contents worth ¥85,000+) and ¥70,000 (¥130,000+), women's M–XXL, one per person. Jan 2 lottery tickets 11:00–11:30, results 12:00, buy by 14:00; no leftover sales. Pullip Nina ¥5,000 bag from Jan 2.
+Price: ¥50,000 / ¥70,000; Pullip Nina bag ¥5,000
+Jan 1–4 hours (JST): Closed Jan 1; Jan 2 11:00–16:00; Jan 3 11:00–18:00.
+Address: 大阪市中央区難波千日前7-7
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=%E3%82%B8%E3%83%BC%E3%82%B9%E3%83%88%E3%82%A2%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E9%9B%A3%E6%B3%A2%E5%8D%83%E6%97%A5%E5%89%8D7-7</description>
+        <styleUrl>#lucky</styleUrl>
+        <Point>
+          <coordinates>135.5047018,34.6632228,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Bic Camera Namba</name>
+        <description>Jan 1 福箱: join either the first-come line or the lottery line at the west entrance by 09:00. No advance entry; one item per person. Lottery results around 10:30 at the south entrance; buy by 15:00. Expect long lines.
+Price: —
+Jan 1–4 hours (JST): Jan 1 10:00–19:00; Jan 2–3 10:00–21:00.
+Address: 大阪市中央区千日前2-10-1
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=%E3%83%93%E3%83%83%E3%82%AF%E3%82%AB%E3%83%A1%E3%83%A9%20%E3%81%AA%E3%82%93%E3%81%B0%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%83%E6%97%A5%E5%89%8D2-10-1</description>
+        <styleUrl>#lucky</styleUrl>
+        <Point>
+          <coordinates>135.5026467,34.6667204,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Sofmap Namba</name>
+        <description>Electronics and hobby goods; no branch-specific 福袋 found.
+Price: —
+Jan 1–4 hours (JST): Jan 1 10:00–19:00; Jan 2–3 11:00–20:00.
+Address: 大阪市浪速区日本橋3-6-18
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=%E3%82%BD%E3%83%95%E3%83%9E%E3%83%83%E3%83%97%20%E3%81%AA%E3%82%93%E3%81%B0%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B3-6-18</description>
+        <styleUrl>#lucky</styleUrl>
+        <Point>
+          <coordinates>135.5051589,34.6626348,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Daimaru Shinsaibashi</name>
+        <description>Jan 3: Vories bag ¥3,000, 50 bags, 5F from 10:00. Very limited restaurant-ticket bags, cash only: numbered tickets from 10:00, sales at 11:00.
+Price: Vories bag ¥3,000
+Jan 1–4 hours (JST): Jan 3 10:00–20:00.
+Address: 大阪市中央区心斎橋筋1-7-1
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=%E5%A4%A7%E4%B8%B8%20%E5%BF%83%E6%96%8E%E6%A9%8B%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%BF%83%E6%96%8E%E6%A9%8B%E7%AD%8B1-7-1</description>
+        <styleUrl>#lucky</styleUrl>
+        <Point>
+          <coordinates>135.5009561,34.6731847,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Shinsaibashi PARCO</name>
+        <description>Winter sale from Jan 3, including a JoJo collaboration.
+Price: —
+Jan 1–4 hours (JST): check in store
+Address: 大阪市中央区心斎橋筋1-8-3
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=%E5%BF%83%E6%96%8E%E6%A9%8B%E3%83%91%E3%83%AB%E3%82%B3%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%BF%83%E6%96%8E%E6%A9%8B%E7%AD%8B1-8-3</description>
+        <styleUrl>#lucky</styleUrl>
+        <Point>
+          <coordinates>135.5009718,34.6738654,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Apple Shinsaibashi</name>
+        <description>No lucky bag. Jan 2–5 New Year event with gift cards up to ¥48,000. Daruma AirTag case ¥3,800 in a random color, also at Apple Umeda.
+Price: Daruma AirTag case ¥3,800
+Jan 1–4 hours (JST): Closed Jan 1; Jan 2–3 10:00–21:00.
+Address: 大阪市中央区西心斎橋1-5-5
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=Apple%20%E5%BF%83%E6%96%8E%E6%A9%8B%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E8%A5%BF%E5%BF%83%E6%96%8E%E6%A9%8B1-5-5</description>
+        <styleUrl>#lucky</styleUrl>
+        <Point>
+          <coordinates>135.4999935,34.6720696,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Takashimaya Osaka</name>
+        <description>Special lottery lucky bags on 1F, Jan 3–4, including experience bags and Year of the Sheep bags.
+Price: —
+Jan 1–4 hours (JST): Jan 3 from 9:30.
+Address: 大阪市中央区難波5-1-5
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=%E5%A4%A7%E9%98%AA%E9%AB%98%E5%B3%B6%E5%B1%8B%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E9%9B%A3%E6%B3%A25-1-5</description>
+        <styleUrl>#lucky</styleUrl>
+        <Point>
+          <coordinates>135.5017961,34.6646286,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>LUCUA and LUCUA 1100</name>
+        <description>Food bags from Jan 2, including AKOMEYA and Maison Kayser. On Jan 2, opening entry is only through 5F and B1F.
+Price: —
+Jan 1–4 hours (JST): Jan 2 10:30–20:30; Jan 3 regular hours.
+Address: 大阪市北区梅田3-1-3
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=%E3%83%AB%E3%82%AF%E3%82%A2%E5%A4%A7%E9%98%AA%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E6%A2%85%E7%94%B03-1-3</description>
+        <styleUrl>#lucky</styleUrl>
+        <Point>
+          <coordinates>135.4962444,34.7032689,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Hankyu Umeda</name>
+        <description>Jan 3: Marufuku coffee bags ¥3,000–¥11,000 on 9F. The 9F food-bag venue is only for advance lottery winners from 10:30 to 13:00 (that lottery is closed), then open to everyone from about 13:00 to 19:00. In-store only.
+Price: ¥3,000–¥11,000
+Jan 1–4 hours (JST): Jan 3: B1–B2 from 9:30; floors 1–11 from 10:00.
+Address: 大阪市北区角田町8-7
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=%E9%98%AA%E6%80%A5%E7%99%BE%E8%B2%A8%E5%BA%97%20%E3%81%86%E3%82%81%E3%81%A0%E6%9C%AC%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E8%A7%92%E7%94%B0%E7%94%BA8-7</description>
+        <styleUrl>#lucky</styleUrl>
+        <Point>
+          <coordinates>135.4984322,34.7027128,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Hanshin Umeda</name>
+        <description>Department store lucky bags from Jan 3.
+Price: —
+Jan 1–4 hours (JST): Jan 3 from 9:30.
+Address: 大阪市北区梅田1-13-13
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=%E9%98%AA%E7%A5%9E%E7%99%BE%E8%B2%A8%E5%BA%97%20%E6%A2%85%E7%94%B0%E6%9C%AC%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E6%A2%85%E7%94%B01-13-13</description>
+        <styleUrl>#lucky</styleUrl>
+        <Point>
+          <coordinates>135.4986066,34.7011649,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Daimaru Umeda</name>
+        <description>Jan 3: Umeda Cheese Lab ¥2,500 (120 bags) and Morinaga ¥600. The 7F food venue closes at 13:00.
+Price: ¥2,500 / ¥600
+Jan 1–4 hours (JST): Jan 3 9:30–19:00.
+Address: 大阪市北区梅田3-1-1
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=%E5%A4%A7%E4%B8%B8%20%E6%A2%85%E7%94%B0%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E6%A2%85%E7%94%B03-1-1</description>
+        <styleUrl>#lucky</styleUrl>
+        <Point>
+          <coordinates>135.4967271,34.7019921,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Kintetsu Abeno Harukas</name>
+        <description>Food, women's, children's and jewelry bags. Jan 2-only お年玉セール.
+Price: —
+Jan 1–4 hours (JST): Jan 2 9:30–19:00.
+Address: 大阪市阿倍野区阿倍野筋1-1-43
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=%E3%81%82%E3%81%B9%E3%81%AE%E3%83%8F%E3%83%AB%E3%82%AB%E3%82%B9%E8%BF%91%E9%89%84%E6%9C%AC%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E9%98%BF%E5%80%8D%E9%87%8E%E5%8C%BA%E9%98%BF%E5%80%8D%E9%87%8E%E7%AD%8B1-1-43</description>
+        <styleUrl>#lucky</styleUrl>
+        <Point>
+          <coordinates>135.5136242,34.6458383,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Anker Store Shinsaibashi</name>
+        <description>Anker Happy Box. Sold from the store's first open day of the new year; numbered tickets; one per person.
+Price: ¥15,000
+Jan 1–4 hours (JST): check in store
+Address: 大阪市中央区南船場3-6-20 田中心斎橋ビル1F
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=Anker%20Store%20%E5%BF%83%E6%96%8E%E6%A9%8B%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%97%E8%88%B9%E5%A0%B43-6-20%20%E7%94%B0%E4%B8%AD%E5%BF%83%E6%96%8E%E6%A9%8B%E3%83%93%E3%83%AB1F</description>
+        <styleUrl>#lucky</styleUrl>
+        <Point>
+          <coordinates>135.50145,34.676441,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Anker Store Crosst Osaka</name>
+        <description>Anker Happy Box. Sold from the store's first open day of the new year; numbered tickets; one per person.
+Price: ¥15,000
+Jan 1–4 hours (JST): check in store
+Address: 大阪市北区梅田3-1-1 クロスト大阪 B1F
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=Anker%20Store%20%E3%82%AF%E3%83%AD%E3%82%B9%E3%83%88%E5%A4%A7%E9%98%AA%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E6%A2%85%E7%94%B03-1-1%20%E3%82%AF%E3%83%AD%E3%82%B9%E3%83%88%E5%A4%A7%E9%98%AA%20B1F</description>
+        <styleUrl>#lucky</styleUrl>
+        <Point>
+          <coordinates>135.4962005,34.7021561,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Don Quijote Dotonbori</name>
+        <description>Anker bags from Jan 1.
+Price: ¥11,000–33,000
+Jan 1–4 hours (JST): check in store
+Address: 大阪市中央区宗右衛門町7-13
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=%E3%83%89%E3%83%B3%E3%83%BB%E3%82%AD%E3%83%9B%E3%83%BC%E3%83%86%20%E9%81%93%E9%A0%93%E5%A0%80%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%AE%97%E5%8F%B3%E8%A1%9B%E9%96%80%E7%94%BA7-13</description>
+        <styleUrl>#lucky</styleUrl>
+        <Point>
+          <coordinates>135.5027289,34.6692927,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Aikatsu</name>
+      <Placemark>
+        <name>ラウンドワンスタジアム千日前店</name>
+        <description>アイカツ！アンコール (Aikatsu! Encore): 2 cabinets.
+Jan 1–4 hours (JST): check in store
+Official status on Dec 31, 2026: Series 2 cards available.
+Address: 大阪府大阪市中央区難波1丁目3番1号
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=%E3%83%A9%E3%82%A6%E3%83%B3%E3%83%89%E3%83%AF%E3%83%B3%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A0%E5%8D%83%E6%97%A5%E5%89%8D%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E9%9B%A3%E6%B3%A21%E4%B8%81%E7%9B%AE3%E7%95%AA1%E5%8F%B7</description>
+        <styleUrl>#aikatsu</styleUrl>
+        <Point>
+          <coordinates>135.5027776,34.6674995,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ビックカメラなんば店</name>
+        <description>アイカツ！アンコール (Aikatsu! Encore): 1 cabinet.
+Jan 1–4 hours (JST): Jan 1 10:00–19:00; Jan 2–3 10:00–21:00.
+Official status on Dec 31, 2026: Series 2 cards available.
+Address: 大阪府大阪市中央区千日前2-10-1 ビックカメラなんば
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=%E3%83%93%E3%83%83%E3%82%AF%E3%82%AB%E3%83%A1%E3%83%A9%E3%81%AA%E3%82%93%E3%81%B0%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%83%E6%97%A5%E5%89%8D2-10-1%20%E3%83%93%E3%83%83%E3%82%AF%E3%82%AB%E3%83%A1%E3%83%A9%E3%81%AA%E3%82%93%E3%81%B0</description>
+        <styleUrl>#aikatsu</styleUrl>
+        <Point>
+          <coordinates>135.5026467,34.6667204,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>タイトーステーション難波</name>
+        <description>アイカツ！アンコール (Aikatsu! Encore): 2 cabinets.
+Floor: 5F
+Jan 1–4 hours (JST): check in store
+Official status on Dec 31, 2026: Series 2 cards available.
+Address: 大阪府大阪市中央区難波千日前15-12 タイトーステーション難波
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=%E3%82%BF%E3%82%A4%E3%83%88%E3%83%BC%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E9%9B%A3%E6%B3%A2%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E9%9B%A3%E6%B3%A2%E5%8D%83%E6%97%A5%E5%89%8D15-12%20%E3%82%BF%E3%82%A4%E3%83%88%E3%83%BC%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E9%9B%A3%E6%B3%A2</description>
+        <styleUrl>#aikatsu</styleUrl>
+        <Point>
+          <coordinates>135.5031948,34.6633461,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>namco大阪日本橋店</name>
+        <description>アイカツ！アンコール (Aikatsu! Encore): 2 cabinets.
+Jan 1–4 hours (JST): From Jan 2: regular hours (Jan 1 and exact times: check in store).
+Official status on Dec 31, 2026: Series 2 cards available.
+Address: 大阪府大阪市浪速区難波中2-1-17 コスモビル1-3F
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=namco%E5%A4%A7%E9%98%AA%E6%97%A5%E6%9C%AC%E6%A9%8B%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E9%9B%A3%E6%B3%A2%E4%B8%AD2-1-17%20%E3%82%B3%E3%82%B9%E3%83%A2%E3%83%93%E3%83%AB1-3F</description>
+        <styleUrl>#aikatsu</styleUrl>
+        <Point>
+          <coordinates>135.5043865,34.6630328,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>GiGO難波アビオン</name>
+        <description>アイカツ！アンコール (Aikatsu! Encore): 1 cabinet.
+Jan 1–4 hours (JST): check in store
+Official status on Dec 31, 2026: Series 2 cards available.
+Address: 大阪府大阪市浪速区難波中2-3-15 MMOビル1F・2F
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=GiGO%E9%9B%A3%E6%B3%A2%E3%82%A2%E3%83%93%E3%82%AA%E3%83%B3%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E9%9B%A3%E6%B3%A2%E4%B8%AD2-3-15%20MMO%E3%83%93%E3%83%AB1F%E3%83%BB2F</description>
+        <styleUrl>#aikatsu</styleUrl>
+        <Point>
+          <coordinates>135.5032503,34.6627559,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>namcoなんばパークス店</name>
+        <description>アイカツ！アンコール (Aikatsu! Encore): 2 cabinets.
+Floor: 6F
+Jan 1–4 hours (JST): check in store
+Official status on Dec 31, 2026: offline.
+Address: 大阪府大阪市浪速区難波中2丁目10番70号 なんばパークス6F
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=namco%E3%81%AA%E3%82%93%E3%81%B0%E3%83%91%E3%83%BC%E3%82%AF%E3%82%B9%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E9%9B%A3%E6%B3%A2%E4%B8%AD2%E4%B8%81%E7%9B%AE10%E7%95%AA70%E5%8F%B7%20%E3%81%AA%E3%82%93%E3%81%B0%E3%83%91%E3%83%BC%E3%82%AF%E3%82%B96F</description>
+        <styleUrl>#aikatsu</styleUrl>
+        <Point>
+          <coordinates>135.5019491,34.6616826,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>タイトーステーション大阪日本橋店</name>
+        <description>アイカツ！アンコール (Aikatsu! Encore): 2 cabinets.
+Floor: 5F
+Jan 1–4 hours (JST): check in store
+Official status on Dec 31, 2026: Series 2 cards available.
+Address: 大阪府大阪市浪速区日本橋4-9-14 タイトーステーション大阪日本橋
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=%E3%82%BF%E3%82%A4%E3%83%88%E3%83%BC%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E5%A4%A7%E9%98%AA%E6%97%A5%E6%9C%AC%E6%A9%8B%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B4-9-14%20%E3%82%BF%E3%82%A4%E3%83%88%E3%83%BC%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E5%A4%A7%E9%98%AA%E6%97%A5%E6%9C%AC%E6%A9%8B</description>
+        <styleUrl>#aikatsu</styleUrl>
+        <Point>
+          <coordinates>135.5061649,34.6603671,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>namco梅田店</name>
+        <description>アイカツ！アンコール (Aikatsu! Encore): 4 cabinets.
+Floor: 2F
+Jan 1–4 hours (JST): check in store
+Official status on Dec 31, 2026: offline.
+Address: 大阪府大阪市北区小松原町3番3号 OSビル2F
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=namco%E6%A2%85%E7%94%B0%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E5%B0%8F%E6%9D%BE%E5%8E%9F%E7%94%BA3%E7%95%AA3%E5%8F%B7%20OS%E3%83%93%E3%83%AB2F</description>
+        <styleUrl>#aikatsu</styleUrl>
+        <Point>
+          <coordinates>135.5002742,34.7027647,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ラウンドワン梅田</name>
+        <description>アイカツ！アンコール (Aikatsu! Encore): 1 cabinet.
+Floor: 5F
+Jan 1–4 hours (JST): check in store
+Official status on Dec 31, 2026: Series 2 cards available.
+Address: 大阪府大阪市北区小松原町4-16
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=%E3%83%A9%E3%82%A6%E3%83%B3%E3%83%89%E3%83%AF%E3%83%B3%E6%A2%85%E7%94%B0%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E5%B0%8F%E6%9D%BE%E5%8E%9F%E7%94%BA4-16</description>
+        <styleUrl>#aikatsu</styleUrl>
+        <Point>
+          <coordinates>135.5010616,34.7033946,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>モーリーファンタジーLINKS UMEDA店</name>
+        <description>アイカツ！アンコール (Aikatsu! Encore): 2 cabinets.
+Floor: 5F
+Jan 1–4 hours (JST): check in store
+Official status on Dec 31, 2026: Series 2 cards available.
+Address: 大阪府大阪市北区大深町1-1 LINKSUMEDA5F
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=%E3%83%A2%E3%83%BC%E3%83%AA%E3%83%BC%E3%83%95%E3%82%A1%E3%83%B3%E3%82%BF%E3%82%B8%E3%83%BCLINKS%20UMEDA%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E5%A4%A7%E6%B7%B1%E7%94%BA1-1%20LINKSUMEDA5F</description>
+        <styleUrl>#aikatsu</styleUrl>
+        <Point>
+          <coordinates>135.4965513,34.7047094,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>namco Umeda Aikatsu pop-up</name>
+        <description>Aikatsu pop-up Dec 26–Jan 17. No Aikatsu 福袋 found in Osaka.
+Floor: 3F
+Jan 1–4 hours (JST): Regular 10:00–21:00; holiday hours may differ.
+Address: 大阪府大阪市北区小松原町3-3 OSビル3F
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=namco%E6%A2%85%E7%94%B0%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E5%B0%8F%E6%9D%BE%E5%8E%9F%E7%94%BA3-3%20OS%E3%83%93%E3%83%AB3F</description>
+        <styleUrl>#aikatsu</styleUrl>
+        <Point>
+          <coordinates>135.5002742,34.7027647,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Hotel</name>
+      <Placemark>
+        <name>Holiday Inn Express Osaka City Centre – Midosuji</name>
+        <description>Address: 大阪府大阪市中央区北久宝寺町4-1-12
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=%E3%83%9B%E3%83%AA%E3%83%87%E3%82%A4%E3%83%BB%E3%82%A4%E3%83%B3%20%E3%82%A8%E3%82%AF%E3%82%B9%E3%83%97%E3%83%AC%E3%82%B9%E5%A4%A7%E9%98%AA%E3%82%B7%E3%83%86%E3%82%A3%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E5%BE%A1%E5%A0%82%E7%AD%8B%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%97%E4%B9%85%E5%AE%9D%E5%AF%BA%E7%94%BA4-1-12</description>
+        <styleUrl>#hotel</styleUrl>
+        <Point>
+          <coordinates>135.500259,34.679646,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>
