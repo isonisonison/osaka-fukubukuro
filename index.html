@@ -1,382 +1,315 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Osaka Lucky Bag Map 2027 | 大阪 福袋マップ 2027</title>
-<meta name="description" content="Map and list of Osaka New Year lucky bag shops and Aikatsu locations, January 2027.">
+<title>Osaka Lucky Bags 2027 | 大阪 福袋リスト 2027</title>
+<meta name="description" content="List of Osaka New Year lucky bags and sales: prices, stock, January 1–3 hours and how to buy.">
 <meta name="theme-color" content="#a61b1b">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
-<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" crossorigin="">
-<script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
-<script defer src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" crossorigin=""></script>
 <style>
+:root{--red:#a61b1b;--ink:#221c1a;--muted:#665b56;--line:#e5dcd5;--bg:#faf6f1;--card:#fff}
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:#f6f3ef;color:#1d1b19;font:16px/1.45 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Segoe UI",Roboto,sans-serif;overflow-wrap:anywhere}
-header{background:#a61b1b;color:#fff;padding:calc(8px + env(safe-area-inset-top)) 14px 8px}
-h1{font-size:19px;line-height:1.25;margin:0}
-header p{margin:0;font-size:14px}
-#map{height:52vh;height:52svh;min-height:340px;max-height:560px;background:#e4e0da;z-index:0}
-.maperr{padding:24px;margin:0}
-main{max-width:760px;margin:auto;padding:8px 12px calc(28px + env(safe-area-inset-bottom))}
-section{margin-top:28px}
-section>h2{font-size:20px;line-height:1.3;margin:0 0 4px}
-.legend{display:flex;flex-wrap:wrap;gap:3px 12px;list-style:none;padding:0;margin:0 0 4px;font-size:13px}
-.legend li{display:flex;align-items:center;gap:5px}
-.dot{width:12px;height:12px;border-radius:50%;background:var(--c);flex:none}
-.dia{width:11px;height:11px;margin:0 2px;background:var(--c);transform:rotate(45deg);flex:none}
-.sq{width:14px;height:14px;border-radius:3px;background:#111;color:#fff;font:700 10px/14px sans-serif;text-align:center}
-.note{font-size:13px;color:#55504a;margin:4px 0 8px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
-.chips button,#aikToggle{min-height:44px;padding:8px 14px;border:2px solid #77716a;border-radius:22px;background:#fff;color:#1d1b19;font-family:inherit;font-size:15px;font-weight:600;line-height:1.2;cursor:pointer}
-.chips button[aria-pressed=true]{background:#1d1b19;border-color:#1d1b19;color:#fff}
-#aikToggle{display:flex;align-items:center;gap:10px;border-color:#c4147a;border-radius:10px;color:#c4147a;touch-action:manipulation}
-#aikToggle .dia{background:none;border:2px solid currentColor}
-#aikToggle .off,#aikToggle[aria-pressed=true] .on{display:inline}
-#aikToggle .on,#aikToggle[aria-pressed=true] .off{display:none}
-#aikToggle[aria-pressed=true]{background:#c4147a;color:#fff}
-#aikToggle[aria-pressed=true] .dia{background:currentColor}
-#aikToggle:disabled{opacity:.5;cursor:default}
-#count{font-weight:700;margin:8px 0}
-.list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
-.card{position:relative;background:#fff;border:1px solid #d9d3cb;border-left:6px solid var(--c);border-radius:10px;padding:10px 12px}
-.ct{margin:0;font-size:17px;line-height:1.3}
-.ct button{display:flex;gap:8px;align-items:flex-start;width:100%;min-height:30px;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
-.ct button::after{content:"";position:absolute;inset:0;border-radius:8px}
-.ct button:focus-visible{outline:none}
-.ct button:focus-visible::after{outline:3px solid #0b57d0}
-.num{flex:none;min-width:26px;height:26px;border-radius:13px;background:var(--c);color:#fff;font:700 13px/26px sans-serif;text-align:center}
-.num.a{min-width:34px;border-radius:5px}
-.cat{color:var(--c);font-weight:700;font-size:13px}
-.info p{margin:4px 0}
-.info dl{margin:6px 0;display:grid;gap:4px}
-.info dt{font-size:12px;font-weight:700;color:#55504a}
-.info dd{margin:0}
-.info .dist{font-size:14px;color:#55504a}
-.foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
-.hint{font-size:13px;color:#55504a}
-.save{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
-a.gm,.leaflet-container a.gm{position:relative;z-index:1;display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border-radius:8px;background:#0b57d0;color:#fff;font-size:15px;font-weight:600;text-decoration:none}
-button:focus-visible,a:focus-visible{outline:3px solid #0b57d0;outline-offset:2px}
-.leaflet-popup-content{margin:12px 14px;font:14px/1.4 -apple-system,BlinkMacSystemFont,"Hiragino Sans",sans-serif;overflow-wrap:anywhere}
-.leaflet-popup-content h3{margin:0 24px 2px 0;font-size:16px;line-height:1.3}
-.leaflet-popup-scrolled{border:0;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
-.leaflet-container a.leaflet-popup-close-button{width:40px;height:40px;font-size:24px;line-height:40px;color:#333}
-.mk{outline:none;border-radius:50%}
-.mk.rect{border-radius:7px}
-.pin,.clu,.hot,.aik{display:block;width:100%;height:100%;text-align:center;-webkit-user-select:none;user-select:none}
-.pin{border-radius:50%;background:var(--c);color:#fff;border:2px solid #fff;box-shadow:0 1px 4px #0009;font:700 16px/38px sans-serif}
-.clu{border-radius:50%;background:var(--c);color:#fff;border:3px double #fff;box-shadow:0 0 0 2px var(--c),0 2px 6px #000a;padding-top:6px;font:700 17px/18px sans-serif}
-.clu small,.aik small{display:block;font:600 10px/11px sans-serif}
-/* Aikatsu diamonds stand on a stem above their point, so they never cover a shop pin at the same spot. */
-.aik{position:relative;isolation:isolate;color:#fff;font:700 14px/48px sans-serif}
-.aik::before{content:"";position:absolute;z-index:-1;inset:8px;border:2px solid #fff;border-radius:5px;background:var(--c);box-shadow:0 1px 4px #0009;transform:rotate(45deg)}
-.aik::after{content:"";position:absolute;z-index:-2;left:50%;bottom:-24px;width:4px;height:28px;margin-left:-2px;border:solid #fff;border-width:0 1px;background:var(--c);pointer-events:none}
-.aik.many{padding-top:15px;font:700 17px/18px sans-serif}
-.aik.many::before{inset:10px;border:3px double #fff;box-shadow:0 0 0 2px var(--c),0 2px 6px #000a}
-.aik.many small{font-size:9px}
-.also p{margin:4px 0;font-size:12px;font-weight:700;color:#55504a}
-.also button{display:block;width:100%;min-height:44px;margin:0 0 6px;padding:6px 10px;border:2px solid #0b57d0;border-radius:8px;background:#fff;color:#0b57d0;font-family:inherit;font-size:14px;font-weight:600;line-height:1.3;text-align:left;cursor:pointer}
-.mk:focus-visible .pin,.mk:focus-visible .clu,.mk:focus-visible .hot,.mk:focus-visible .aik{outline:3px solid #0b57d0}
-.hot{position:relative;border-radius:7px;background:#111;color:#ffd84d;border:2px solid #ffd84d;box-shadow:0 1px 5px #000a;font:700 14px/36px sans-serif;white-space:nowrap}
-.hot::after{content:"";position:absolute;left:50%;top:100%;margin-left:-7px;border:7px solid transparent;border-top-color:#111;border-bottom:0}
-.me{display:block;width:100%;height:100%;border-radius:50%;background:#1a73e8;border:3px solid #fff;box-shadow:0 0 0 1px #1a73e8,0 1px 5px #000a}
-.leaflet-control.locate{display:flex;align-items:center;justify-content:center;width:48px;height:48px;padding:0;border:2px solid #0b57d0;border-radius:50%;background:#fff;color:#0b57d0;box-shadow:0 1px 5px #0007;cursor:pointer;touch-action:manipulation}
-.locate[aria-busy=true]{background:#d5e3fc}
-.mapmsg{position:absolute;left:10px;right:70px;bottom:32px;z-index:1000;width:fit-content;padding:8px 12px;border-radius:8px;background:#1d1b19;color:#fff;font:14px/1.35 -apple-system,BlinkMacSystemFont,"Hiragino Sans",sans-serif;pointer-events:none}
-.mapmsg:empty{display:none}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;overflow-wrap:anywhere}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid #2468c9;outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+header{background:var(--red);color:#fff;padding:20px 0 18px}
+h1{font-size:1.5rem;line-height:1.25;margin:0}
+header p{margin:4px 0 14px;font-size:.95rem}
+#q{display:block;width:100%;min-height:46px;padding:8px 14px;border:0;border-radius:8px;background:#fff;color:var(--ink);font-size:16px}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 0}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:4px 16px}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;min-height:40px;padding:6px 14px;border:1px solid #cfc3bb;border-radius:20px;background:#fff;font-size:.9rem;white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.dates{display:flex;align-items:center;gap:8px;padding-top:4px}
+.dates .chip{border-radius:8px;padding:6px 10px}
+.dates .chip[aria-pressed=true]{background:var(--red);border-color:var(--red)}
+#count{margin-left:auto;font-size:.9rem;font-weight:600;text-align:right;white-space:nowrap}
+.note{font-size:.85rem;color:var(--muted);margin:10px 0 0}
+main{min-height:60vh;padding-bottom:32px}
+.group h2{font-size:1.2rem;margin:26px 0 10px}
+.group h2 span{font-weight:400;font-size:.9rem;color:var(--muted);margin-left:6px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;align-items:start}
+.shop-card{min-width:0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+h3{font-size:1.1rem;line-height:1.3;margin:0}
+.ja{margin:2px 0 0;font-size:.92rem;color:var(--muted)}
+.stock{margin:10px 0;font-size:.88rem}
+.badge{display:inline-block;padding:2px 9px;border-radius:5px;font-weight:700;font-size:.8rem;background:#ece7e3;color:#4d4440}
+.stock p{margin:4px 0 0}
+.sold_out .badge{background:#c90f0f;color:#fff;font-size:1rem;padding:4px 12px}
+.partial .badge{background:#ffe1b8;color:#6b3a00}
+.low_stock .badge{background:#fff0a3;color:#574600}
+.preorder_closed .badge{background:#4b4f5c;color:#fff}
+.price{font-size:1.08rem;font-weight:700;margin:10px 0 4px}
+.selling{margin:0;font-size:.95rem}
+.gallery{display:flex;gap:8px;overflow-x:auto;margin:12px -16px 0;padding:3px 16px 8px;overscroll-behavior-x:contain}
+.gallery button{flex:none;padding:0;border:0;border-radius:8px;background:#eee7e1;overflow:hidden;line-height:0}
+.gallery img{display:block;height:140px;width:auto;max-width:240px;object-fit:cover}
+h4{font-size:.85rem;margin:14px 0 4px;color:var(--muted)}
+.hours{margin:0;font-size:.92rem}
+.hours div{display:flex;gap:10px;padding:5px 0;border-top:1px solid var(--line)}
+.hours dt{flex:0 0 46px;font-weight:600}
+.hours dd{margin:0;min-width:0}
+.hours .picked{background:#fdecec}
+.how,.addr{margin:0;font-size:.92rem}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.links a{display:inline-flex;align-items:center;min-height:40px;max-width:100%;padding:6px 12px;border:1px solid #cfc3bb;border-radius:8px;color:var(--ink);text-decoration:none;font-size:.85rem}
+.links a.x{background:#161616;border-color:#161616;color:#fff}
+.links a:hover{text-decoration:underline}
+#empty{text-align:center;padding:48px 0}
+#empty button,#error button{min-height:44px;padding:8px 18px;border:0;border-radius:8px;background:var(--red);color:#fff}
+#error{text-align:center;padding:48px 0}
+footer{border-top:1px solid var(--line);padding:18px 0 32px;font-size:.85rem;color:var(--muted)}
+footer p{margin:0 0 4px}
+dialog{width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#111;color:#fff}
+dialog[open]{display:flex;flex-direction:column}
+dialog::backdrop{background:#111}
+.lbtop,.lbnav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px}
+.lbtop p{margin:0;font-size:.9rem;min-width:0}
+.lbnav{justify-content:center;padding-bottom:max(14px,env(safe-area-inset-bottom))}
+dialog button{flex:none;min-height:44px;min-width:44px;padding:8px 16px;border:1px solid #777;border-radius:8px;background:#222;color:#fff}
+.lbimg{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;padding:0 8px}
+.lbimg img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+@media(min-width:720px){.chips{flex-wrap:wrap}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}h1{font-size:1.9rem}}
+@media(min-width:1060px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 </style>
 </head>
 <body>
-<header>
-<h1>Osaka Lucky Bag Map 2027</h1>
-<p lang="ja">大阪 福袋マップ 2027</p>
-</header>
-<div id="map" role="region" aria-label="Map of shops"></div>
-<main>
-<ul class="legend" id="legend" aria-label="Map legend"></ul>
-<p class="note">Pin numbers match the lists. Circles marked “shops” and diamonds marked “Aikatsu” are groups: tap one to spread out its pins, then tap a pin for details. Tap the map to close the group.</p>
-<button type="button" id="aikToggle" aria-pressed="true"><span class="dia" aria-hidden="true"></span><span>Aikatsu pins<span aria-hidden="true">: <span class="on">On</span><span class="off">Off</span></span></span></button>
-<div class="chips" id="chips" role="group" aria-label="Filter lucky bag shops by category"></div>
-<p id="count" role="status"></p>
-<p class="note">All times are JST. If a day or hours are not listed, check in store. “—” means no information. Distances are approximate, straight-line from the hotel.</p>
-<ul id="list" class="list" aria-label="Lucky bag shops"></ul>
-<section aria-labelledby="aikHead">
-<h2 id="aikHead">Aikatsu</h2>
-<p class="note">Arcade cabinets and a pop-up. The lucky bag filters do not change this list.</p>
-<ul id="aikList" class="list"></ul>
-</section>
-<section aria-labelledby="saveHead">
-<h2 id="saveHead">Save all to Google Maps</h2>
-<div class="save">
-<a class="gm" href="fukubukuro-osaka.kml" download="fukubukuro-osaka.kml">Download KML</a>
-<a class="gm" href="fukubukuro-osaka.csv" download="fukubukuro-osaka.csv">Download CSV</a>
+<header><div class="wrap">
+<h1>Osaka Lucky Bags 2027</h1>
+<p lang="ja">大阪 福袋・初売りリスト 1月1日〜3日</p>
+<input id="q" type="search" placeholder="Search shop, item or address" aria-label="Search by shop name in English or Japanese, item or address" autocomplete="off">
+</div></header>
+
+<div class="bar"><div class="wrap">
+<div class="chips" id="cats" role="group" aria-label="Category"></div>
+<div class="dates" role="group" aria-label="Open on date">
+<button class="chip" type="button" data-date="2027-01-02" aria-pressed="false">Open Jan 2</button>
+<button class="chip" type="button" data-date="2027-01-03" aria-pressed="false">Open Jan 3</button>
+<span id="count" role="status"></span>
 </div>
-<p>Import at google.com/mymaps → Create new map → Import → pick the file. It then shows in the Google Maps app under Saved → Maps.</p>
-</section>
-<noscript>This page needs JavaScript to show the shops.</noscript>
+</div></div>
+
+<main class="wrap">
+<p class="note">The date filters show only shops with known opening hours. Closed and unconfirmed shops are hidden. Tap the date again to see all dates.</p>
+<noscript><p>This list needs JavaScript to load.</p></noscript>
+<div id="list"></div>
+<div id="empty" hidden><p>No shops match these filters.</p><button type="button" id="reset">Clear filters</button></div>
+<div id="error" hidden><p>The shop list could not be loaded.</p><button type="button" id="retry">Try again</button></div>
 </main>
+
+<footer><div class="wrap" id="meta"></div></footer>
+
+<dialog id="lightbox" aria-label="Photo viewer">
+<div class="lbtop"><p id="lbcap" aria-live="polite"></p><button type="button" id="lbclose">Close</button></div>
+<div class="lbimg"><img id="lbimg" alt=""></div>
+<div class="lbnav" id="lbnav"><button type="button" id="lbprev">Previous</button><button type="button" id="lbnext">Next</button></div>
+</dialog>
+
 <script>
-(function(){
 "use strict";
-var G="https://www.google.com/maps/search/?api=1&query=";
-var CATS=[["Audio","#6a1b9a"],["Dolls","#00756a"],["Anker/Electronics","#1565c0"],["Department stores","#a34a00"]];
-var AIK_COLOR="#c4147a";
-var HOTEL={title:"Holiday Inn Express Osaka City Centre – Midosuji",address:"4-1-12 Kitakyuhojimachi, Chuo-ku, Osaka",lat:34.679646,lon:135.500259,q:"ホリデイ・イン エクスプレス大阪シティセンター御堂筋 大阪府大阪市中央区北久宝寺町4-1-12"};
-// id, title, category index, detail, price, hours, address, lat, lon, Japanese store name
-var SHOPS=[
-[1,"e☆Earphone Osaka Nipponbashi",0,"福耳袋: 梅 ¥11,180 (5 bags), 竹 ¥30,000 (2), 松 ¥50,000 (1), plus ¥100,000 manager and staff bags and aiuto collaborations at ¥50,000–¥300,000. Member lottery only, now closed. Winners collect Jan 1–11 with the winning email and ID. Still on: used cases and accessories on 2F through Jan 3, the New Year fortune draw いーいやみくじ Jan 1–11, and a Unique Melody holiday sale through Jan 11.","¥11,180 / ¥30,000 / ¥50,000; other bags ¥50,000–¥300,000, manager and staff bags ¥100,000","Jan 1 11:00–18:00; Jan 2–3 11:00–20:00.","大阪市浪速区日本橋5-9-19",34.6586541,135.5062479,"e☆イヤホン 大阪日本橋本店"],
-[2,"Bic Camera Namba audio",0,"Through Jan 3, earphones and headphones earn up to 15% in points. New Year 福箱 sell from Jan 1 at 10:00; see the Namba section for queue rules. No dedicated IEM bag confirmed at this branch.","—","Jan 1 10:00–19:00; Jan 2–3 10:00–21:00.","大阪市中央区千日前2-10-1",34.6667204,135.5026467,"ビックカメラ なんば店"],
-[3,"Yodobashi Umeda audio",0,"Yodobashi's 2027 夢のお年玉箱 online lottery included audio, such as a ¥12,000 ear-clip wireless earphone box. No in-store IEM bag confirmed for Jan 1–3.","Online lottery example: ¥12,000; in-store bag price: —","check in store","大阪市北区大深町1-1",34.7042068,135.4963616,"ヨドバシカメラ マルチメディア梅田"],
-[4,"DOLK Osaka",1,"Doll bags: 30 cm girl ¥14,900; 40 cm boy or girl ¥15,900; 60 cm boy or girl ¥16,900; 70 cm boy ¥17,900; wigs ¥9,900. May include defective items; no returns. Jan 2: five customers inside at once, one bag per checkout, no coupons, and no opening or trying on inside. Go at opening to limit the wait.","¥9,900–¥17,900","Closed Jan 1; Jan 2 12:00–18:00; Jan 3 12:00–20:00.","大阪市浪速区日本橋4-9-9 水上ビル3F (stairs)",34.660221,135.506363,"DOLK大阪店"],
-[5,"AZONE Labelshop Osaka",1,"New Year lottery doll えっくす☆きゅーと ころん, ¥17,600, for winners to buy Jan 1–3. Entries closed Dec 26; the shop said it may switch to general sale without notice. No other 福袋 found.","¥17,600","Jan 1–3 11:00–18:00.","大阪市浪速区日本橋4-15-18 コトブキビル4F",34.66099,135.5050066,"アゾンレーベルショップ 大阪店"],
-[6,"Volks Osaka Showroom",1,"ボークス and Doll Point. No 福袋 found. DDS Maomao is on display through Jan 3.","—","Jan 1 10:00–18:00; Jan 2–3 11:00–18:00.","大阪市浪速区日本橋4-9-18",34.6606831,135.5061922,"ボークス大阪ショールーム"],
-[7,"Animate Osaka Nipponbashi",1,"Limited original 福袋 ¥5,000 from Jan 1; contents not announced, and it may sell out early. OTOIRO bag ¥2,970, Jan 1–10: random white L T-shirt, clear file, rubber keyholder, badge and bonus sticker.","¥5,000; OTOIRO bag ¥2,970","Jan 1 10:00–18:00; Jan 2–3 10:00–20:00 (regular weekend hours).","大阪市浪速区日本橋西1-1-3 池田ビル2号館1–2F",34.6605127,135.5046982,"アニメイト 大阪日本橋"],
-[8,"Lashinbang Osaka Nipponbashi",1,"Anime goods in the same building as Animate. No 福袋 found.","—","Jan 1 10:00–18:00; Jan 2–3 regular hours.","大阪市浪速区日本橋西1-1-3 3F",34.6605564,135.5045223,"らしんばん 大阪日本橋店"],
-[9,"Kotobukiya Nipponbashi",1,"Figures and hobby goods, same building as AZONE. No 福袋 found.","—","Jan 1–3 11:00–18:00.","大阪市浪速区日本橋4-15-18",34.66099,135.5050066,"コトブキヤ 日本橋店"],
-[10,"Mandarake Grand Chaos",1,"Secondhand anime goods, with secondhand dolls on 2F. A Sentai robot event starts Jan 1.","—","Jan 1–3 12:00–20:00.","大阪市浪速区日本橋4-12-6",34.6591397,135.5055617,"まんだらけ グランドカオス"],
-[11,"Joshin Super Kids Land",2,"Hobby and toy store. No branch-specific 福袋 confirmed. Joshin's online-only bags include an Anker noise-cancelling earphone bag for ¥8,980.","In store: —; online only: ¥8,980","Closed Jan 1; Jan 2–3 10:00–19:00.","大阪市浪速区日本橋4-12-4",34.6592857,135.5056097,"Joshin スーパーキッズランド本店"],
-[12,"Surugaya Osaka Nipponbashi",1,"The chain announced 10% off used goods Jan 1–5 at 64 stores; participation of this branch is unconfirmed.","—","Regular 10:00–21:00, listed as open all year.","大阪市浪速区日本橋4-11-3",34.6601538,135.5056572,"駿河屋 大阪日本橋本店"],
-[13,"Jungle tokusatsu store",1,"Tokusatsu and robot goods. No Osaka 福袋 found.","—","Open Jan 1–3 from 11:00; regular weekend closing 20:00.","大阪市浪速区日本橋3-7-5",34.661728,135.5061353,"ジャングル"],
-[14,"UT-PC & Mobile Osaka Nipponbashi",2,"Limited computer bags: junk ¥8,000, dynabook ¥22,027, ThinkPad ¥39,000. Go at opening.","¥8,000 / ¥22,027 / ¥39,000","Sale starts Jan 1 at 10:00.","大阪市浪速区日本橋5-12-7",34.656593,135.505539,"UT-PC & Mobile 大阪日本橋"],
-[15,"Kaka Planet Osaka",1,"Doll outfit and wig bags on 3F, Jan 2–4: choose boy or girl, outfit size and wig size. ¥20,000 or ¥25,000 for 1/6, 1/4, 1/3 and ID75 dolls (ID75 only ¥20,000). Bags start at 13:00 on Jan 2; no holds, mail order or discounts. Tiny Fox welcome set ¥50,000. Separate blind-doll sale: shuffled numbered tickets Jan 2, 11:30–11:45, one per person; line forms at 11:55; don't wait before 11:30. No outfit try-ons Jan 2–4.","¥20,000 or ¥25,000; Tiny Fox set ¥50,000","Jan 2 12:00–19:00; regular hours 12:00–20:00.","大阪市中央区東心斎橋1-4-28 池野ビル2F・3F (長堀橋駅7番出口)",34.673512,135.505737,"KAKA PLANET 大阪"],
-[16,"Gee Store Osaka",1,"Cospatio costume bags: ¥50,000 (contents worth ¥85,000+) and ¥70,000 (¥130,000+), women's M–XXL, one per person. Jan 2 lottery tickets 11:00–11:30, results 12:00, buy by 14:00; no leftover sales. Pullip Nina ¥5,000 bag from Jan 2.","¥50,000 / ¥70,000; Pullip Nina bag ¥5,000","Closed Jan 1; Jan 2 11:00–16:00; Jan 3 11:00–18:00.","大阪市中央区難波千日前7-7",34.6632228,135.5047018,"ジーストア"],
-[17,"Bic Camera Namba",2,"Jan 1 福箱: join either the first-come line or the lottery line at the west entrance by 09:00. No advance entry; one item per person. Lottery results around 10:30 at the south entrance; buy by 15:00. Expect long lines.","—","Jan 1 10:00–19:00; Jan 2–3 10:00–21:00.","大阪市中央区千日前2-10-1",34.6667204,135.5026467,"ビックカメラ なんば店"],
-[18,"Sofmap Namba",2,"Electronics and hobby goods; no branch-specific 福袋 found.","—","Jan 1 10:00–19:00; Jan 2–3 11:00–20:00.","大阪市浪速区日本橋3-6-18",34.6626348,135.5051589,"ソフマップ なんば店"],
-[19,"Daimaru Shinsaibashi",3,"Jan 3: Vories bag ¥3,000, 50 bags, 5F from 10:00. Very limited restaurant-ticket bags, cash only: numbered tickets from 10:00, sales at 11:00.","Vories bag ¥3,000","Jan 3 10:00–20:00.","大阪市中央区心斎橋筋1-7-1",34.6731847,135.5009561,"大丸 心斎橋店"],
-[20,"Shinsaibashi PARCO",3,"Winter sale from Jan 3, including a JoJo collaboration.","—","check in store","大阪市中央区心斎橋筋1-8-3",34.6738654,135.5009718,"心斎橋パルコ"],
-[21,"Apple Shinsaibashi",2,"No lucky bag. Jan 2–5 New Year event with gift cards up to ¥48,000. Daruma AirTag case ¥3,800 in a random color, also at Apple Umeda.","Daruma AirTag case ¥3,800","Closed Jan 1; Jan 2–3 10:00–21:00.","大阪市中央区西心斎橋1-5-5",34.6720696,135.4999935,"Apple 心斎橋"],
-[22,"Takashimaya Osaka",3,"Special lottery lucky bags on 1F, Jan 3–4, including experience bags and Year of the Sheep bags.","—","Jan 3 from 9:30.","大阪市中央区難波5-1-5",34.6646286,135.5017961,"大阪高島屋"],
-[23,"LUCUA and LUCUA 1100",3,"Food bags from Jan 2, including AKOMEYA and Maison Kayser. On Jan 2, opening entry is only through 5F and B1F.","—","Jan 2 10:30–20:30; Jan 3 regular hours.","大阪市北区梅田3-1-3",34.7032689,135.4962444,"ルクア大阪"],
-[24,"Hankyu Umeda",3,"Jan 3: Marufuku coffee bags ¥3,000–¥11,000 on 9F. The 9F food-bag venue is only for advance lottery winners from 10:30 to 13:00 (that lottery is closed), then open to everyone from about 13:00 to 19:00. In-store only.","¥3,000–¥11,000","Jan 3: B1–B2 from 9:30; floors 1–11 from 10:00.","大阪市北区角田町8-7",34.7027128,135.4984322,"阪急百貨店 うめだ本店"],
-[25,"Hanshin Umeda",3,"Department store lucky bags from Jan 3.","—","Jan 3 from 9:30.","大阪市北区梅田1-13-13",34.7011649,135.4986066,"阪神百貨店 梅田本店"],
-[26,"Daimaru Umeda",3,"Jan 3: Umeda Cheese Lab ¥2,500 (120 bags) and Morinaga ¥600. The 7F food venue closes at 13:00.","¥2,500 / ¥600","Jan 3 9:30–19:00.","大阪市北区梅田3-1-1",34.7019921,135.4967271,"大丸 梅田店"],
-[27,"Kintetsu Abeno Harukas",3,"Food, women's, children's and jewelry bags. Jan 2-only お年玉セール.","—","Jan 2 9:30–19:00.","大阪市阿倍野区阿倍野筋1-1-43",34.6458383,135.5136242,"あべのハルカス近鉄本店"],
-[28,"Anker Store Shinsaibashi",2,"Anker Happy Box. Sold from the store's first open day of the new year; numbered tickets; one per person.","¥15,000","check in store","大阪市中央区南船場3-6-20 田中心斎橋ビル1F",34.676441,135.50145,"Anker Store 心斎橋"],
-[29,"Anker Store Crosst Osaka",2,"Anker Happy Box. Sold from the store's first open day of the new year; numbered tickets; one per person.","¥15,000","check in store","大阪市北区梅田3-1-1 クロスト大阪 B1F",34.7021561,135.4962005,"Anker Store クロスト大阪"],
-[30,"Don Quijote Dotonbori",2,"Anker bags from Jan 1.","¥11,000–33,000","check in store","大阪市中央区宗右衛門町7-13",34.6692927,135.5027289,"ドン・キホーテ 道頓堀店"]
-].map(function(a){return{id:a[0],title:a[1],cat:a[2],detail:a[3],price:a[4],hours:a[5],address:a[6],lat:a[7],lon:a[8],
-  // Maps query: Japanese store name + full address, without the trailing note in parentheses.
-  q:a[9]+" 大阪府"+a[6].replace(/ \([^)]*\)$/,"")}});
-
-var CARDS="Official status on Dec 31, 2026: Series 2 cards available.",OFFLINE="Official status on Dec 31, 2026: offline.";
-// id, title, detail, floor, hours, address, lat, lon, status, Japanese store name if not the title
-var AIKATSU=[
-["A1","ラウンドワンスタジアム千日前店","アイカツ！アンコール (Aikatsu! Encore): 2 cabinets.","","check in store","大阪府大阪市中央区難波1丁目3番1号",34.6674995,135.5027776,CARDS],
-["A2","ビックカメラなんば店","アイカツ！アンコール (Aikatsu! Encore): 1 cabinet.","","Jan 1 10:00–19:00; Jan 2–3 10:00–21:00.","大阪府大阪市中央区千日前2-10-1 ビックカメラなんば",34.6667204,135.5026467,CARDS],
-["A3","タイトーステーション難波","アイカツ！アンコール (Aikatsu! Encore): 2 cabinets.","5F","check in store","大阪府大阪市中央区難波千日前15-12 タイトーステーション難波",34.6633461,135.5031948,CARDS],
-["A4","namco大阪日本橋店","アイカツ！アンコール (Aikatsu! Encore): 2 cabinets.","","From Jan 2: regular hours (Jan 1 and exact times: check in store).","大阪府大阪市浪速区難波中2-1-17 コスモビル1-3F",34.6630328,135.5043865,CARDS],
-["A5","GiGO難波アビオン","アイカツ！アンコール (Aikatsu! Encore): 1 cabinet.","","check in store","大阪府大阪市浪速区難波中2-3-15 MMOビル1F・2F",34.6627559,135.5032503,CARDS],
-["A6","namcoなんばパークス店","アイカツ！アンコール (Aikatsu! Encore): 2 cabinets.","6F","check in store","大阪府大阪市浪速区難波中2丁目10番70号 なんばパークス6F",34.6616826,135.5019491,OFFLINE],
-["A7","タイトーステーション大阪日本橋店","アイカツ！アンコール (Aikatsu! Encore): 2 cabinets.","5F","check in store","大阪府大阪市浪速区日本橋4-9-14 タイトーステーション大阪日本橋",34.6603671,135.5061649,CARDS],
-["A8","namco梅田店","アイカツ！アンコール (Aikatsu! Encore): 4 cabinets.","2F","check in store","大阪府大阪市北区小松原町3番3号 OSビル2F",34.7027647,135.5002742,OFFLINE],
-["A9","ラウンドワン梅田","アイカツ！アンコール (Aikatsu! Encore): 1 cabinet.","5F","check in store","大阪府大阪市北区小松原町4-16",34.7033946,135.5010616,CARDS],
-["A10","モーリーファンタジーLINKS UMEDA店","アイカツ！アンコール (Aikatsu! Encore): 2 cabinets.","5F","check in store","大阪府大阪市北区大深町1-1 LINKSUMEDA5F",34.7047094,135.4965513,CARDS],
-["A11","namco Umeda Aikatsu pop-up","Aikatsu pop-up Dec 26–Jan 17. No Aikatsu 福袋 found in Osaka.","3F","Regular 10:00–21:00; holiday hours may differ.","大阪府大阪市北区小松原町3-3 OSビル3F",34.7027647,135.5002742,"","namco梅田店"]
-].map(function(a){return{aik:true,id:a[0],title:a[1],detail:a[2],floor:a[3],hours:a[4],address:a[5],lat:a[6],lon:a[7],status:a[8],q:(a[9]||a[1])+" "+a[5]}});
-var ALL=SHOPS.concat(AIKATSU);
-
-function $(i){return document.getElementById(i)}
-function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
-function km(s){
-  var r=Math.PI/180,a=Math.sin((s.lat-HOTEL.lat)*r/2),b=Math.sin((s.lon-HOTEL.lon)*r/2);
-  return (12742*Math.asin(Math.sqrt(a*a+Math.cos(s.lat*r)*Math.cos(HOTEL.lat*r)*b*b))).toFixed(1);
+// Open only when the text states it: "Open…", "From HH:MM", reopening tenants, or a time range.
+// Times in parentheses (usually "regular hours") never count on their own.
+function isOpen(hours) {
+  const t = String(hours || "").replace(/\([^)]*\)/g, " ").trim();
+  if (/^(closed|unconfirmed)/i.test(t)) return false;
+  return /^open\b/i.test(t) || /^from \d{1,2}:\d{2}/i.test(t) || /^tenants reopen/i.test(t) ||
+    /\d{1,2}:\d{2}\s*[–-]\s*\d{1,2}:\d{2}/.test(t);
 }
-function link(s){return '<a class="gm" href="'+esc(G+encodeURIComponent(s.q))+'" target="_blank" rel="noopener noreferrer" aria-label="Google Maps: '+esc(s.title)+' (opens in new tab)">Google Maps ↗</a>'}
-function row(k,v){return '<div><dt>'+k+'</dt><dd>'+esc(v)+'</dd></div>'}
-function info(s){
-  return '<div class="info" style="'+color(s)+'"><span class="cat">'+esc(s.aik?"Aikatsu":CATS[s.cat][0])+'</span><p>'+esc(s.detail||"—")+'</p><dl>'+
-    (s.aik?row("Floor",s.floor||"—"):row("Price",s.price||"—"))+
-    row("Jan 1–4 hours (JST)",s.hours||"check in store")+
-    row("Address",s.address||"—")+
-    (s.status?row("Status",s.status):"")+'</dl>'+
-    '<p class="dist">≈ '+km(s)+' km straight-line from hotel</p></div>';
+// Ignore case, full/half width and hiragana/katakana differences.
+function fold(s) {
+  return String(s).normalize("NFKC").toLowerCase()
+    .replace(/[ァ-ヶ]/g, c => String.fromCharCode(c.charCodeAt(0) - 0x60));
 }
-function color(s){return "--c:"+(s.aik?AIK_COLOR:CATS[s.cat][1])}
-function card(s,i,h){
-  return '<li class="card" style="'+color(s)+'"><'+h+' class="ct"><button type="button" data-i="'+i+'"><span class="num'+(s.aik?" a":"")+'">'+s.id+'</span><span>'+esc(s.title)+'</span></button></'+h+'>'+info(s)+
-    '<div class="foot"><span class="hint">Tap card to show on map</span>'+link(s)+'</div></li>';
+function webUrl(u) {
+  try { const p = new URL(u); return /^https?:$/.test(p.protocol) ? p : null; } catch { return null; }
 }
-
-$("legend").innerHTML=CATS.map(function(c){return '<li><span class="dot" style="--c:'+c[1]+'"></span>'+c[0]+'</li>'}).join("")+'<li><span class="dia" style="--c:'+AIK_COLOR+'"></span>Aikatsu</li><li><span class="sq">H</span>Hotel</li>';
-$("chips").innerHTML=["All"].concat(CATS.map(function(c){return c[0]})).map(function(n,i){return '<button type="button" data-c="'+(i-1)+'" aria-pressed="'+(i===0)+'">'+n+'</button>'}).join("");
-$("list").innerHTML=SHOPS.map(function(s,i){return card(s,i,"h2")}).join("");
-$("aikList").innerHTML=AIKATSU.map(function(s,i){return card(s,i,"h3")}).join("");
-var cards=$("list").children,map=null,group,aikGroup,aikOn=true,current=-1;
-
-function shown(s){return s.aik?aikOn:current<0||s.cat===current}
-function count(){$("count").textContent="Showing "+SHOPS.filter(shown).length+" of "+SHOPS.length+" shops"}
-count();
-
-// Visible places at exactly the same coordinates, in either layer, including s itself.
-function sameSpot(s){return ALL.filter(function(o){return shown(o)&&o.lat===s.lat&&o.lon===s.lon})}
-function also(s){
-  var o=sameSpot(s).filter(function(x){return x!==s});
-  return o.length?'<div class="also"><p>Also at this spot:</p>'+o.map(function(x){return '<button type="button" data-shop="'+x.id+'">'+x.id+'. '+esc(x.title)+'</button>'}).join("")+'</div>':"";
-}
-function icon(html,w,h,ay,py,cls){return L.divIcon({className:"mk "+(cls||""),iconSize:[w,h],iconAnchor:[w/2,ay],popupAnchor:[0,py],html:html})}
-function clusterIcon(c){
-  var ms=c.getAllChildMarkers(),cat=ms[0].shop.cat,same=ms.every(function(m){return m.shop.cat===cat});
-  return icon('<span class="clu" style="--c:'+(same?CATS[cat][1]:"#3a3632")+'">'+ms.length+'<small>shops</small></span>',48,48,24,0);
-}
-function aikClusterIcon(c){
-  return icon('<span class="aik many" style="--c:'+AIK_COLOR+'">'+c.getChildCount()+'<small>Aikatsu</small></span>',60,60,84,0,"rect");
-}
-// Without the cluster plugin, fall back to plain pins. animate:false makes spreading
-// immediate, which openShop() relies on.
-function makeGroup(iconFn){
-  return L.markerClusterGroup?L.markerClusterGroup({
-    animate:false,spiderfyOnMaxZoom:true,zoomToBoundsOnClick:false,showCoverageOnHover:false,removeOutsideVisibleBounds:false,
-    maxClusterRadius:60,spiderfyDistanceMultiplier:1.5,spiderLegPolylineOptions:{weight:2,color:"#1d1b19",opacity:.6},iconCreateFunction:iconFn
-  }).on("clusterclick clusterkeypress",spread):L.featureGroup();
-}
-function addPins(g,ms){if(g.addLayers)g.addLayers(ms);else ms.forEach(function(m){g.addLayer(m)})}
-// Put only the shops matching the current filter on the map.
-function showPins(){
-  group.clearLayers();
-  addPins(group,SHOPS.filter(shown).map(function(s){return s.marker}));
-}
-// Show or hide the Aikatsu layer. The lucky bag layer is untouched.
-function setAik(on){
-  aikOn=on;
-  $("aikToggle").setAttribute("aria-pressed",String(on));
-  if(map){if(on)map.addLayer(aikGroup);else map.removeLayer(aikGroup)}
-}
-// Close a spread group in the other layer, so spread pins never pile up on each other.
-function closeOther(s){var g=s.aik?group:aikGroup;if(g.unspiderfy)g.unspiderfy()}
-// Spread a tapped cluster, then pan just enough to keep every pin in view.
-function spread(e){
-  if(e.type==="clusterkeypress"&&e.originalEvent.key!=="Enter")return;
-  var c=e.layer,first=c.getAllChildMarkers()[0].shop,size=map.getSize(),pad=24,top=first.aik?76:pad;
-  closeOther(first);
-  c.spiderfy();
-  var b=L.bounds(c.getAllChildMarkers().map(function(m){return map.latLngToContainerPoint(m.getLatLng())})),d=b.getSize();
-  // Too many pins to fit on screen: zoom in to smaller clusters instead.
-  if(d.x+2*pad>size.x||d.y+top+pad>size.y){c.unspiderfy();c.zoomToBounds();return}
-  function shift(lo,hi,max,start){return lo<start?lo-start:hi>max-pad?hi-max+pad:0}
-  var x=shift(b.min.x,b.max.x,size.x,pad),y=shift(b.min.y,b.max.y,size.y,top);
-  if(x||y)map.panBy([x,y]);
-}
-// Open a place's popup, spreading its cluster first if it is inside one.
-function openShop(s){
-  if(s.aik&&!aikOn)setAik(true);
-  closeOther(s);
-  var g=s.aik?aikGroup:group,v=g.getVisibleParent?g.getVisibleParent(s.marker):s.marker;
-  if(v&&v!==s.marker)v.spiderfy();
-  s.marker.openPopup();
-}
-function fit(){
-  var pts=SHOPS.filter(shown).map(function(s){return[s.lat,s.lon]});
-  pts.push([HOTEL.lat,HOTEL.lon]);
-  // Padding clears the zoom buttons, raised pins, hotel label, location button and attribution.
-  map.fitBounds(pts,{paddingTopLeft:[68,80],paddingBottomRight:[78,50],maxZoom:17,animate:false});
-}
-function addLocate(){
-  var dot,ring,busy=false,timer,msg=L.DomUtil.create("div","mapmsg",$("map")),btn;
-  msg.setAttribute("role","status");
-  function say(t,keep){
-    clearTimeout(timer);msg.textContent=t;
-    if(!keep)timer=setTimeout(function(){msg.textContent=""},7000);
-  }
-  function done(t){busy=false;btn.setAttribute("aria-busy","false");say(t)}
-  function found(p){
-    var ll=L.latLng(p.coords.latitude,p.coords.longitude),acc=p.coords.accuracy||0;
-    if(dot){dot.setLatLng(ll);ring.setLatLng(ll).setRadius(acc)}
-    else{
-      ring=L.circle(ll,{radius:acc,interactive:false,color:"#1a73e8",weight:1,fillOpacity:.15}).addTo(map);
-      dot=L.marker(ll,{interactive:false,keyboard:false,zIndexOffset:3000000,icon:L.divIcon({className:"",iconSize:[22,22],html:'<span class="me"></span>'})}).addTo(map);
-    }
-    map.closePopup();
-    map.setView(ll,Math.min(Math.max(map.getZoom(),16),map.getBoundsZoom(ll.toBounds(Math.max(acc*2,50)))),{animate:false});
-    done("Your location, accurate to about "+(acc<1000?Math.round(acc)+" m.":(acc/1000).toFixed(1)+" km."));
-  }
-  function failed(e){
-    done(e.code===1?"Location access is off. Allow it for this site in your browser or phone settings, then try again.":
-      e.code===3?"Finding your location took too long. Please try again.":
-      "Your location is not available right now. Please try again.");
-  }
-  var C=L.Control.extend({options:{position:"bottomright"},onAdd:function(){
-    btn=L.DomUtil.create("button","locate");
-    btn.type="button";btn.title="My location";btn.setAttribute("aria-label","My location");
-    btn.innerHTML='<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="2.5" fill="currentColor" stroke="none"/><path d="M12 1.5v4M12 18.5v4M1.5 12h4M18.5 12h4"/></svg>';
-    L.DomEvent.disableClickPropagation(btn);
-    btn.addEventListener("click",function(){
-      if(busy)return;
-      if(!navigator.geolocation){say("This browser cannot share your location.");return}
-      if(window.isSecureContext===false){say("Location only works when this page is opened over https.");return}
-      busy=true;btn.setAttribute("aria-busy","true");say("Finding your location…",true);
-      navigator.geolocation.getCurrentPosition(found,failed,{enableHighAccuracy:true,timeout:15000,maximumAge:15000});
-    });
-    return btn;
-  }});
-  map.addControl(new C());
-}
-
-$("chips").addEventListener("click",function(e){
-  var b=e.target.closest("button");if(!b)return;
-  current=+b.dataset.c;
-  Array.prototype.forEach.call(this.children,function(x){x.setAttribute("aria-pressed",String(x===b))});
-  SHOPS.forEach(function(s,i){cards[i].hidden=!shown(s)});
-  count();
-  if(map){map.closePopup();showPins();fit()}
-});
-$("aikToggle").addEventListener("click",function(){setAik(!aikOn)});
-// Capture phase, so the map does not treat this as a map click and close the new popup.
-$("map").addEventListener("click",function(e){
-  var b=e.target.closest("button[data-shop]");if(!b)return;
-  e.stopPropagation();
-  var s=ALL.filter(function(x){return String(x.id)===b.dataset.shop})[0];
-  openShop(s);
-  var n=s.marker.getPopup().getElement().querySelector("button[data-shop]");
-  if(n)n.focus({preventScroll:true});
-},true);
-function listTap(items){
-  return function(e){
-    var b=e.target.closest("button[data-i]");if(!b)return;
-    var s=items[+b.dataset.i];
-    $("map").scrollIntoView({block:"start",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
-    if(!map)return;
-    if(s.aik&&!aikOn)setAik(true);
-    map.closePopup();
-    map.setView([s.lat,s.lon],Math.max(map.getZoom(),17),{animate:false});
-    openShop(s);
-  };
-}
-$("list").addEventListener("click",listTap(SHOPS));
-$("aikList").addEventListener("click",listTap(AIKATSU));
-
-document.addEventListener("DOMContentLoaded",function(){
-  if(!window.L){$("aikToggle").disabled=true;$("map").innerHTML='<p class="maperr">The map could not load. Check your connection and reload. The shop list and Google Maps links below still work.</p>';return}
-  map=L.map("map",{maxZoom:19,zoomSnap:.5});
-  var osm=L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> contributors'}).addTo(map);
-  var gsi=L.tileLayer("https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png",{maxNativeZoom:18,maxZoom:20,attribution:'<a href="https://maps.gsi.go.jp/development/ichiran.html">国土地理院</a>'});
-  // collapsed:false skips Leaflet's hover handlers, which misbehave on touch. Start closed;
-  // Leaflet's button click opens it, and any tap outside closes it.
-  var layers=L.control.layers({"OSM":osm,"GSI pale":gsi},null,{collapsed:false}).addTo(map);
-  layers.collapse();
-  document.addEventListener("click",function(e){if(!layers.getContainer().contains(e.target))layers.collapse()},true);
-  fit();
-  var po={minWidth:220,maxWidth:Math.min(280,innerWidth-70),maxHeight:Math.max(200,$("map").clientHeight-130),autoPanPadding:[8,8],offset:[0,-8]};
-  ALL.forEach(function(s){
-    s.marker=L.marker([s.lat,s.lon],{title:s.id+". "+s.title,riseOnHover:true,icon:s.aik?
-      icon('<span class="aik" style="'+color(s)+'">'+s.id+'</span>',48,48,72,-62,"rect"):
-      icon('<span class="pin" style="'+color(s)+'">'+s.id+'</span>',42,42,21,-13)})
-      .bindPopup(function(){return '<h3>'+esc(s.title)+'</h3>'+also(s)+info(s)+link(s)},Object.assign({},po));
-    s.marker.shop=s;
+function shopLinks(s) {
+  const out = new Map();
+  const add = (list, kind) => (list || []).forEach(u => {
+    const p = webUrl(u);
+    if (!p) return;
+    const seen = out.get(u);
+    if (!seen) out.set(u, { url: u, kind, host: p.hostname.replace(/^www\./, "") });
+    else if (seen.kind === "x" && kind === "hours") seen.alsoHours = true;
   });
-  group=makeGroup(clusterIcon).addTo(map);
-  showPins();
-  aikGroup=makeGroup(aikClusterIcon);
-  addPins(aikGroup,AIKATSU.map(function(s){return s.marker}));
-  setAik(aikOn);
-  // Anchored by its pointer so the label sits north of the hotel, clear of nearby shops.
-  L.marker([HOTEL.lat,HOTEL.lon],{title:"Hotel: "+HOTEL.title,zIndexOffset:10000,icon:icon('<span class="hot">🏨 Hotel</span>',80,40,47,-39,"rect")})
-    .bindPopup('<h3>'+esc(HOTEL.title)+'</h3><p>'+esc(HOTEL.address)+'</p>'+link(HOTEL),Object.assign({},po)).addTo(map);
-  addLocate();
+  add(s.x_urls, "x"); add(s.hours_x_urls, "hours"); add(s.source_urls, "source");
+  const links = [...out.values()], total = {}, n = {};
+  links.forEach(l => { total[l.kind] = (total[l.kind] || 0) + 1; });
+  links.forEach(l => {
+    n[l.kind] = (n[l.kind] || 0) + 1;
+    const num = total[l.kind] > 1 ? " " + n[l.kind] : "";
+    l.label = l.kind === "x" ? "X post" + num + (l.alsoHours ? " + hours" : "")
+      : l.kind === "hours" ? "X hours" + num : "Source: " + l.host;
+  });
+  return links;
+}
+/* page */
+const $ = id => document.getElementById(id);
+const STATUS = { unknown: "Stock unknown", partial: "Partly sold out", sold_out: "SOLD OUT", preorder_closed: "Preorder closed", low_stock: "Low stock" };
+const state = { cat: "", date: "", q: "" };
+let cards = [], groups = [];
+
+function el(tag, props, ...kids) {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(props || {})) k in n ? n[k] = v : n.setAttribute(k, v);
+  n.append(...kids);
+  return n;
+}
+function dayLabel(d) { return "Jan " + Number(d.slice(8)); }
+
+function buildCard(s, dates) {
+  const status = s.sold_out.status;
+  const card = el("article", { className: "shop-card" });
+  card.dataset.slug = s.slug;
+  card.append(
+    el("h3", { textContent: s.name_en }),
+    el("p", { className: "ja", lang: "ja", textContent: s.name_ja }),
+    el("div", { className: "stock " + (STATUS[status] ? status : "unknown") },
+      el("span", { className: "badge", textContent: STATUS[status] || STATUS.unknown }),
+      el("p", { textContent: s.sold_out.details || "" })),
+    el("p", { className: "price", textContent: "Price: " + s.price.display }),
+    el("p", { className: "selling", textContent: s.selling }));
+
+  const pics = (s.images || []).filter(i => /^images\/[^/]+$/.test(i.local_path));
+  if (pics.length) {
+    const g = el("div", { className: "gallery", role: "group", "aria-label": "Photos of " + s.name_en });
+    pics.forEach((p, i) => {
+      const alt = s.name_en + ", photo " + (i + 1) + " of " + pics.length;
+      const img = el("img", { loading: "lazy", decoding: "async", alt });
+      img.width = p.width; img.height = p.height;
+      img.src = p.local_path;
+      const b = el("button", { type: "button", "aria-label": "Enlarge " + alt }, img);
+      b.addEventListener("click", () => openBox(s.name_en, pics, i));
+      g.append(b);
+    });
+    card.append(g);
+  }
+
+  const hours = el("dl", { className: "hours" });
+  dates.forEach(d => {
+    const row = el("div", {}, el("dt", { textContent: dayLabel(d) }), el("dd", { textContent: s.hours[d] || "Unconfirmed" }));
+    row.dataset.day = d;
+    hours.append(row);
+  });
+  card.append(el("h4", { textContent: "Hours" }), hours,
+    el("h4", { textContent: "How to buy" }), el("p", { className: "how", textContent: s.how_to_buy }),
+    el("h4", { textContent: "Address" }), el("p", { className: "addr", lang: "ja", textContent: s.address }));
+
+  const links = shopLinks(s);
+  if (links.length) card.append(el("div", { className: "links" }, ...links.map(l =>
+    el("a", { href: l.url, target: "_blank", rel: "noopener noreferrer", className: l.kind === "source" ? "" : "x", textContent: l.label }))));
+  return card;
+}
+
+function apply() {
+  const words = fold(state.q).split(/\s+/).filter(Boolean);
+  let shown = 0;
+  groups.forEach(g => {
+    let n = 0;
+    g.items.forEach(c => {
+      const ok = (!state.cat || state.cat === g.name) &&
+        (!state.date || isOpen(c.shop.hours[state.date])) &&
+        words.every(w => c.text.includes(w));
+      c.node.hidden = !ok;
+      if (ok) n++;
+    });
+    g.node.hidden = !n;
+    g.count.textContent = n;
+    shown += n;
+  });
+  $("count").textContent = shown + (shown === 1 ? " shop" : " shops");
+  $("empty").hidden = shown > 0;
+  document.querySelectorAll("[data-cat]").forEach(b => b.setAttribute("aria-pressed", b.dataset.cat === state.cat));
+  document.querySelectorAll("[data-date]").forEach(b => b.setAttribute("aria-pressed", b.dataset.date === state.date));
+  document.querySelectorAll("[data-day]").forEach(r => r.classList.toggle("picked", r.dataset.day === state.date));
+}
+// After a filter tap part-way down the page, go back to the first result.
+function toTop() {
+  const y = document.querySelector("main").offsetTop - document.querySelector(".bar").offsetHeight;
+  if (scrollY > y) scrollTo(0, y);
+}
+
+const box = { pics: [], i: 0, name: "" };
+function showPic() {
+  const p = box.pics[box.i], img = $("lbimg"), cap = box.name + ", photo " + (box.i + 1) + " of " + box.pics.length;
+  img.width = p.width; img.height = p.height;
+  img.alt = cap; img.src = p.local_path;
+  $("lbcap").textContent = cap;
+}
+function openBox(name, pics, i) {
+  Object.assign(box, { name, pics, i });
+  $("lbnav").hidden = pics.length < 2;
+  showPic();
+  document.documentElement.style.overflow = "hidden";
+  $("lightbox").showModal();
+  $("lbclose").focus();
+}
+function step(d) {
+  if (box.pics.length < 2) return;
+  box.i = (box.i + d + box.pics.length) % box.pics.length;
+  showPic();
+}
+$("lbclose").onclick = () => $("lightbox").close();
+$("lbprev").onclick = () => step(-1);
+$("lbnext").onclick = () => step(1);
+$("lightbox").addEventListener("close", () => { document.documentElement.style.overflow = ""; });
+$("lightbox").addEventListener("click", e => { if (e.target.classList.contains("lbimg")) $("lightbox").close(); });
+$("lightbox").addEventListener("keydown", e => {
+  if (e.key === "ArrowLeft") step(-1);
+  if (e.key === "ArrowRight") step(1);
 });
-})();
+
+$("q").addEventListener("input", e => { state.q = e.target.value; apply(); });
+document.querySelectorAll("[data-date]").forEach(b => b.addEventListener("click", () => {
+  state.date = state.date === b.dataset.date ? "" : b.dataset.date;
+  apply(); toTop();
+}));
+$("reset").onclick = () => { state.cat = state.date = state.q = $("q").value = ""; apply(); };
+$("retry").onclick = load;
+
+function render(data) {
+  const chip = (label, value) => {
+    const b = el("button", { type: "button", className: "chip", textContent: label });
+    b.dataset.cat = value;
+    b.addEventListener("click", () => { state.cat = value; apply(); toTop(); });
+    return b;
+  };
+  $("cats").replaceChildren(chip("All", ""), ...data.categories.map(c => chip(c, c)));
+  groups = data.categories.map(name => {
+    const items = data.shops.filter(s => s.category === name).map(s => ({
+      shop: s, node: buildCard(s, data.dates), text: fold([s.name_en, s.name_ja, s.selling, s.address].join("\n"))
+    }));
+    const count = el("span");
+    const node = el("section", { className: "group" }, el("h2", {}, name, count),
+      el("div", { className: "grid" }, ...items.map(i => i.node)));
+    return { name, items, count, node };
+  });
+  $("list").replaceChildren(...groups.map(g => g.node));
+  $("meta").replaceChildren(
+    el("p", { textContent: "USD prices use ¥" + data.fx_jpy_per_usd + " per US$1." }),
+    el("p", { textContent: "Times are local to Osaka (" + data.timezone + ")." }));
+  apply();
+}
+async function load() {
+  $("error").hidden = true;
+  $("count").textContent = "Loading…";
+  try {
+    const r = await fetch("site-data.json", { cache: "no-cache" });
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    render(await r.json());
+  } catch (e) {
+    console.error(e);
+    $("count").textContent = "";
+    $("error").hidden = false;
+  }
+}
+load();
 </script>
 </body>
 </html>
